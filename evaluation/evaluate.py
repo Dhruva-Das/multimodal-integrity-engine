@@ -42,7 +42,11 @@ PEER_PAIRS = [
 
 
 def run_folder(
-    dataset: Path, files: list[str] | None, out: Path, template: Path | None = None
+    dataset: Path,
+    files: list[str] | None,
+    out: Path,
+    template: Path | None = None,
+    config: Path | None = None,
 ) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp)
@@ -56,6 +60,7 @@ def run_folder(
                 template_paths=[template] if template else [],
                 reference_dir=ROOT / "reference_corpus",
                 cache_dir=ROOT / ".cache",
+                config_path=config,
             )
         )
     return {"reports": {r["document_id"]: r for r in result.reports}, "summary": result.summary}
@@ -168,11 +173,12 @@ def asr_wer(dataset: Path, manifest: dict) -> dict:
     return out
 
 
-def ablation_metrics(dataset: Path, s5: dict, manifest: dict) -> dict:
+def ablation_metrics(dataset: Path, s5: dict, no_mask_run: dict | None) -> dict:
     from config.engine_config import EngineConfig
     from services.ingestion.discovery import discover
     from services.ingestion.extract_cache import ExtractCache
     from services.ingestion.extraction_runner import extract_all
+    from services.masking.mask_runner import apply_masks
     from services.normalization.segmenter import segment_document
 
     cfg = EngineConfig()
@@ -187,15 +193,30 @@ def ablation_metrics(dataset: Path, s5: dict, manifest: dict) -> dict:
     docs = [d for d in docs if not d.failed and d.sentences]
     ids = [d.doc_id for d in docs]
     positives = {frozenset(p) for p in PEER_PAIRS}
-    matrix = s5["summary"]["similarity_matrix"]
-    engine = {frozenset((a, b)) for a in matrix for b, v in matrix[a].items() if v > 0}
-    lexical = lexical_only_pairs(docs)
-    unmasked = chunk_only_pairs(docs, cfg)  # no template masking, like a naive chunk matcher
-    return {
-        "engine": pair_level(ids, positives, engine),
-        "chunk_only_cosine_0.80": pair_level(ids, positives, unmasked),
-        "lexical_only_containment_0.5": pair_level(ids, positives, lexical),
-    }
+
+    def flagged(summary: dict) -> set[frozenset]:
+        m = summary["similarity_matrix"]
+        return {frozenset((a, b)) for a in m for b, v in m[a].items() if v > 0}
+
+    rows = {"engine": pair_level(ids, positives, flagged(s5["summary"]))}
+    if no_mask_run is not None:
+        rows["engine_without_template_masks"] = pair_level(
+            ids, positives, flagged(no_mask_run["summary"])
+        )
+    rows["chunk_only_cosine_0.80_unmasked"] = pair_level(
+        ids, positives, chunk_only_pairs(docs, cfg)
+    )
+    rows["lexical_only_containment_0.5_unmasked"] = pair_level(
+        ids, positives, lexical_only_pairs(docs)
+    )
+    apply_masks(docs, cfg.masks)
+    rows["chunk_only_cosine_0.80_masked"] = pair_level(
+        ids, positives, chunk_only_pairs(docs, cfg, assessable_only=True)
+    )
+    rows["lexical_only_containment_0.5_masked"] = pair_level(
+        ids, positives, lexical_only_pairs(docs, assessable_only=True)
+    )
+    return rows
 
 
 def main() -> None:
@@ -238,7 +259,15 @@ def main() -> None:
         },
     }
     print("ablations")
-    results["pair_level"] = ablation_metrics(args.dataset, s5, manifest)
+    with tempfile.TemporaryDirectory() as tmp:
+        cfg_path = Path(tmp) / "no_template_masks.yaml"
+        cfg_path.write_text("masks:\n  min_docs_assessable: 100000\n", encoding="utf-8")
+        print("running S5 without template masks")
+        no_mask = run_folder(
+            args.dataset, None, args.out / "runs" / "S5_no_template_masks", config=cfg_path
+        )
+    results["no_template_masks_risk"] = risk_confusion({"S5": no_mask}, manifest)["S5"]
+    results["pair_level"] = ablation_metrics(args.dataset, s5, no_mask)
     print("asr")
     results["asr"] = asr_wer(args.dataset, manifest)
     cfg = load_engine_config()
