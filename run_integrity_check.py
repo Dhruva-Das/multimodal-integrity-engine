@@ -48,6 +48,16 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--offline", action="store_true", help="no web search, local reference corpus only"
     )
     p.add_argument("--no-cache", action="store_true", help="don't read or write .cache/")
+    p.add_argument(
+        "--verify",
+        action="store_true",
+        help="re-check borderline paraphrases with a cross-encoder (slower)",
+    )
+    p.add_argument(
+        "--annotate",
+        action="store_true",
+        help="also write highlighted copies of PDF/DOCX files to <output>/highlighted",
+    )
     p.add_argument("-v", "--verbose", action="store_true")
     return p.parse_args(argv)
 
@@ -83,6 +93,8 @@ def main(argv: list[str] | None = None) -> int:
             fast_asr=args.asr_fast,
             ai_enabled=not args.no_ai,
             offline=args.offline,
+            verify=args.verify,
+            annotate=args.annotate,
             cache_dir=None if args.no_cache else ROOT / ".cache",
         )
     )

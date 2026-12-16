@@ -29,6 +29,7 @@ from services.masking.mask_runner import apply_masks
 from services.matching.corpus import embed_documents
 from services.matching.matcher import MatchResult, run_matching
 from services.normalization.segmenter import segment_document
+from services.reporting.annotator import write_highlighted_copy
 from services.reporting.json_report import build_json_report
 from services.reporting.markdown_report import build_markdown_report
 from services.reporting.summary_report import build_summary, matrix_csv, summary_markdown
@@ -57,6 +58,8 @@ class RunOptions:
     fast_asr: bool = False
     ai_enabled: bool = True
     offline: bool = False
+    verify: bool = False
+    annotate: bool = False
     cache_dir: Path | None = Path(".cache")
 
 
@@ -160,6 +163,7 @@ def run_pipeline(opts: RunOptions) -> BatchResult:
     t0 = t = time.perf_counter()
     cfg = load_engine_config(opts.config_path or settings.ENGINE_CONFIG_PATH)
     cfg.ai.enabled = cfg.ai.enabled and opts.ai_enabled
+    cfg.evidence.verify = cfg.evidence.verify or opts.verify
 
     found = discover(opts.input_dir, cfg.discover)
     cache = ExtractCache(opts.cache_dir / "extract" if opts.cache_dir else None)
@@ -240,6 +244,8 @@ def run_pipeline(opts: RunOptions) -> BatchResult:
         stem = report_stem(d.doc_id)
         write_json(opts.output_dir / f"{stem}.json", report)
         write_text(opts.output_dir / f"{stem}.md", build_markdown_report(report))
+        if opts.annotate:
+            write_highlighted_copy(d, matches, opts.output_dir / "highlighted", stem)
 
     shared = [
         {
