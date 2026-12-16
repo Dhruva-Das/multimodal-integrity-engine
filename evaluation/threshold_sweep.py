@@ -52,10 +52,14 @@ def sweep(calib_dir: Path, cfg: EngineConfig) -> dict:
     for tau in TAUS:
         th = cfg.model_thresholds.model_copy(update={"sent_paraphrase": tau})
         row = {"tau": tau}
-        for subset in ["all", *sorted({f[5] for f in feats})]:
+        for subset in ["all", "semantic_only", *sorted({f[5] for f in feats})]:
             tp = fp = fn = 0
             for cos, cont, lev, n, y, s in feats:
-                if subset != "all" and s != subset:
+                # semantic_only: pairs with little shared wording, where the cosine
+                # threshold is what actually decides (lexical labels ignore tau)
+                if subset == "semantic_only" and cont >= 0.5:
+                    continue
+                if subset not in ("all", "semantic_only") and s != subset:
                     continue
                 label = label_pair(cos, 0.0, cont, lev, th, cfg.lexical, n)
                 pred = label is not None and label.counted
@@ -64,11 +68,12 @@ def sweep(calib_dir: Path, cfg: EngineConfig) -> dict:
                 fn += (not pred) and y == 1
             row[subset] = prf(tp, fp, fn)
         results.append(row)
-    best = max(results, key=lambda r: r["all"]["f0_5"])
+    best = max(results, key=lambda r: r["semantic_only"]["f0_5"])
     return {
         "pairs": len(pairs),
         "by_set": {s: sum(1 for f in feats if f[5] == s) for s in {f[5] for f in feats}},
         "sweep": results,
-        "best_tau_by_f0_5": best["tau"],
+        "semantic_only_pairs": sum(1 for f in feats if f[1] < 0.5),
+        "best_tau_by_f0_5_semantic_only": best["tau"],
         "current_tau": cfg.model_thresholds.sent_paraphrase,
     }
