@@ -13,6 +13,9 @@ src = ["server", "tests"]
 select = ["E", "F", "W", "I", "B", "UP"]
 ignore = ["E501"]
 
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.File", "fastapi.Form", "fastapi.Query", "fastapi.Depends"]
+
 [tool.ruff.lint.isort]
 known-first-party = ["config", "models", "routes", "services", "utils", "middleware"]
 

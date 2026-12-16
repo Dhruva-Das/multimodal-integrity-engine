@@ -8,7 +8,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from config import settings
 from middleware.auth import TokenAuthMiddleware
-from routes import health, root
+from routes import batches, health, root
+from services.job_runner import LocalJobRunner
 
 logging.basicConfig(
     level=logging.INFO,
@@ -21,7 +22,10 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info("%s %s starting", settings.APP_NAME, settings.APP_VERSION)
+    app.state.job_runner = LocalJobRunner(settings.DATA_DIR)
+    app.state.job_runner.start()
     yield
+    app.state.job_runner.stop()
     logger.info("shutting down")
 
 
@@ -44,6 +48,7 @@ app.add_middleware(TokenAuthMiddleware)
 
 app.include_router(root.router)
 app.include_router(health.router)
+app.include_router(batches.router)
 
 
 if __name__ == "__main__":
