@@ -1,0 +1,110 @@
+"""Per-sentence evidence: best counterpart of each query sentence in each source.
+
+The counterpart can be one source sentence or two adjacent ones (sentences get
+split or merged when people paraphrase). Order is ignored on purpose, so a
+paraphrase with shuffled sentences still lines up sentence by sentence.
+"""
+
+from __future__ import annotations
+
+from config.engine_config import EvidenceConfig, LexicalConfig, ModelThresholds
+from models.enums import MatchLabel, Modality, SourceKind
+from models.match_models import SentenceEvidence
+from services.matching.candidates import CandidateMap
+from services.matching.corpus import EmbeddedDoc
+from services.matching.labeler import label_pair
+from services.representation.encoder import Encoder
+from utils.text_metrics import char_ngrams, containment, jaccard, lev_ratio, word_ngrams, words
+
+
+def _lexical(a: str, b: str, audio: bool) -> tuple[float, float, float]:
+    ta, tb = a.split(), b.split()
+    cont = containment(word_ngrams(ta, 3), word_ngrams(tb, 3))
+    if audio:
+        # ASR spelling noise breaks word n-grams; char 5-grams survive it
+        cont = max(cont, containment(char_ngrams(a), char_ngrams(b)) - 0.05)
+    return cont, jaccard(set(words(a)), set(words(b))), lev_ratio(a, b)
+
+
+def collect_evidence(
+    candidates: CandidateMap,
+    queries: dict[str, EmbeddedDoc],
+    sources: dict[str, EmbeddedDoc],
+    encoder: Encoder,
+    th: ModelThresholds,
+    lex: LexicalConfig,
+) -> list[SentenceEvidence]:
+    out: list[SentenceEvidence] = []
+    for (q_id, sid, src_id), cand in candidates.items():
+        q, src = queries[q_id], sources[src_id]
+        sent = q.doc.sentences[sid]
+        if not sent.assessable:
+            continue
+        options = [[t] for t in sorted(cand.counterparts) if src.doc.sentences[t].assessable]
+        if not options:
+            continue
+        qv = q.sent_vecs[sid]
+        sims = {o[0]: float(qv @ src.sent_vecs[o[0]]) for o in options}
+        best_t = max(sims, key=sims.get)
+        best_ids, best_cos = [best_t], sims[best_t]
+
+        # try the best sentence joined with a neighbour (split / merged sentences)
+        pairs = [
+            p
+            for p in ((best_t - 1, best_t), (best_t, best_t + 1))
+            if 0 <= p[0]
+            and p[1] < len(src.doc.sentences)
+            and all(src.doc.sentences[i].assessable for i in p)
+        ]
+        if pairs:
+            texts = [" ".join(src.doc.sentences[i].text for i in p) for p in pairs]
+            pv = encoder.encode(texts)
+            for p, v in zip(pairs, pv, strict=True):
+                cos = float(qv @ v)
+                if cos > best_cos + 0.02:
+                    best_ids, best_cos = list(p), cos
+
+        audio = Modality.AUDIO in (q.doc.modality, src.doc.modality)
+        counterpart_text = " ".join(src.doc.sentences[i].match_text for i in best_ids)
+        cont, jac, lev = _lexical(sent.match_text, counterpart_text, audio)
+        label = label_pair(best_cos, cand.cos_window, cont, lev, th, lex)
+        if label is None:
+            continue
+        out.append(
+            SentenceEvidence(
+                query_doc=q_id,
+                query_sid=sid,
+                source_doc=src_id,
+                source_sids=best_ids,
+                source_kind=SourceKind.EXTERNAL if src.external else SourceKind.PEER,
+                label=label,
+                cos=round(best_cos, 4),
+                cos_window=round(cand.cos_window, 4),
+                containment=round(cont, 4),
+                jaccard=round(jac, 4),
+                lev_ratio=round(lev, 4),
+            )
+        )
+    return out
+
+
+def apply_evidence_minimum(
+    evidence: list[SentenceEvidence], queries: dict[str, EmbeddedDoc], cfg: EvidenceConfig
+) -> list[SentenceEvidence]:
+    """Drop document pairs whose only overlap is an incidental sentence or two."""
+    by_pair: dict[tuple[str, str], list[SentenceEvidence]] = {}
+    for ev in evidence:
+        by_pair.setdefault((ev.query_doc, ev.source_doc), []).append(ev)
+    kept = []
+    for (q_id, _), evs in by_pair.items():
+        sents = queries[q_id].doc.sentences
+        counted = [e for e in evs if e.label.counted]
+        words_counted = sum(sents[e.query_sid].n_words for e in counted)
+        long_verbatim = any(
+            e.label is MatchLabel.VERBATIM
+            and sents[e.query_sid].n_words >= cfg.min_single_verbatim_words
+            for e in counted
+        )
+        if words_counted >= cfg.min_pair_words or long_verbatim:
+            kept.extend(evs)
+    return kept
