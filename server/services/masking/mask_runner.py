@@ -24,9 +24,30 @@ class MaskReport:
     template_file_masked: int = 0
 
 
-def _mask_citations(doc: Document) -> None:
+def _paragraph_key(s) -> tuple:
+    loc = s.location
+    return (loc.page_start, loc.paragraph_start)
+
+
+def _mask_citations(doc: Document, max_paragraph_words: int = 70) -> None:
+    flagged: set[tuple] = set()
     for s in doc.sentences:
         if s.mask is None and (s.section == "references" or is_citation_line(s.text)):
+            s.mask = MaskLabel.BIBLIOGRAPHY
+            flagged.add(_paragraph_key(s))
+    # a reference entry split into fragments by the sentence splitter: mask the rest of
+    # its paragraph too, as long as the paragraph is reference-sized
+    words: dict[tuple, int] = {}
+    for s in doc.sentences:
+        words[_paragraph_key(s)] = words.get(_paragraph_key(s), 0) + s.n_words
+    for s in doc.sentences:
+        key = _paragraph_key(s)
+        if (
+            s.mask is None
+            and key in flagged
+            and key[1] is not None
+            and words[key] <= max_paragraph_words
+        ):
             s.mask = MaskLabel.BIBLIOGRAPHY
 
 

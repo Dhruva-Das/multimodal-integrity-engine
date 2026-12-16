@@ -26,7 +26,7 @@ def is_citation_line(text: str) -> bool:
     has_year = bool(_YEAR.search(text))
     if _NUMBERED.match(text) or _DOI.search(text):
         return True
-    if _URL.search(text) and (has_year or _RETRIEVED.search(text)):
+    if _URL.search(text) and (has_year or _RETRIEVED.search(text)) and len(text.split()) < 30:
         return True
     if not has_year:
         return False
