@@ -1,0 +1,108 @@
+{
+  "documents": [
+    {
+      "document_id": "sub_01.pdf",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 20.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 27.3,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_03.pdf",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 20.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 27.8,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_04.pdf",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 25.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 24.5,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_09.docx",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 15.0,
+      "ai_band": "LOW",
+      "excluded_pct": 26.3,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_10.docx",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 15.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 25.9,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    }
+  ],
+  "risk_counts": {
+    "LOW": 5
+  },
+  "similarity_matrix": {
+    "sub_01.pdf": {},
+    "sub_03.pdf": {},
+    "sub_04.pdf": {},
+    "sub_09.docx": {},
+    "sub_10.docx": {}
+  },
+  "clusters": [],
+  "shared_passages": [
+    {
+      "label": "TEMPLATE",
+      "df": 5,
+      "documents": [
+        "sub_01.pdf",
+        "sub_03.pdf",
+        "sub_04.pdf",
+        "sub_09.docx",
+        "sub_10.docx"
+      ],
+      "reason": "shared opening passage in 5 documents",
+      "preview": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order ne",
+      "verify": false
+    }
+  ],
+  "skipped_files": [],
+  "run": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "documents": 5,
+    "elapsed_s": 40.7,
+    "template_files": [],
+    "reference_docs": 47,
+    "web": null
+  }
+}

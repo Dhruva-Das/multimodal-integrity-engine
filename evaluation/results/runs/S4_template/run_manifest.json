@@ -1,0 +1,212 @@
+{
+  "engine_version": "0.1.0",
+  "config_hash": "5461ea6fdad9",
+  "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+  "ai_model": "tabularisai/ai-text-detection",
+  "documents": 5,
+  "elapsed_s": 39.5,
+  "template_files": [
+    "case_prompt.txt"
+  ],
+  "reference_docs": 47,
+  "web": null,
+  "generated_at": "2026-12-16T23:25:57",
+  "inputs": [
+    {
+      "file": "sub_01.pdf",
+      "sha256": "f0fb7a043e3383d2dcd76adf899496b1baf8b2362106b9d0aab2800772c21b52",
+      "status": "ok"
+    },
+    {
+      "file": "sub_03.pdf",
+      "sha256": "33b677d3e0e0ac407c12f152ad27c8e6c660ad023bc6940f25f41af60e06d8cb",
+      "status": "ok"
+    },
+    {
+      "file": "sub_04.pdf",
+      "sha256": "53bff280d19fbdf0b95b8da49e375cd8f4a90ca8af3f1d93624c2edddb5ba7b4",
+      "status": "ok"
+    },
+    {
+      "file": "sub_09.docx",
+      "sha256": "93d3844d8ddc8fd624694bbffd178f5642ad95e5629e1a03152d77b6c818b90e",
+      "status": "ok"
+    },
+    {
+      "file": "sub_10.docx",
+      "sha256": "b6bf51aa405ca93fb1eb139f4918369d6ea4980059cad1c8ba36d3b7d4cf643a",
+      "status": "ok"
+    }
+  ],
+  "config": {
+    "discover": {
+      "allow_ext": [
+        ".pdf",
+        ".docx",
+        ".mp4",
+        ".mov",
+        ".m4a",
+        ".m4v",
+        ".mp3",
+        ".wav"
+      ],
+      "skip_ext": [
+        ".json",
+        ".md",
+        ".csv",
+        ".txt",
+        ".yaml",
+        ".yml"
+      ],
+      "sniff_unknown": true
+    },
+    "limits": {
+      "max_file_mb": 50.0,
+      "max_pages": 300,
+      "max_media_minutes": 15.0,
+      "doc_timeout_s": 30.0,
+      "per_page_timeout_s": 2.0,
+      "media_timeout_factor": 3.0
+    },
+    "pdf": {
+      "fallback_char_ratio": 0.5,
+      "garbled_frac": 0.01,
+      "min_chars_per_page": 20,
+      "ocr": "auto",
+      "ocr_dpi": 250,
+      "furniture_band": 0.09,
+      "furniture_min_page_frac": 0.4,
+      "furniture_min_pages": 3,
+      "furniture_max_strip_frac": 0.2,
+      "furniture_min_strip_chars": 200,
+      "furniture_max_words": 25
+    },
+    "docx": {
+      "include_footnotes": true,
+      "include_textboxes": true,
+      "est_words_per_page": 450
+    },
+    "media": {
+      "silent_peak_dbfs": -55.0,
+      "normalize_peak_dbfs": -3.0,
+      "min_speech_s": 0.3,
+      "min_speech_ratio": 0.02,
+      "asr_model_cpu": "small",
+      "asr_model_cpu_fast": "base",
+      "asr_model_gpu": "large-v3-turbo",
+      "compute_type_cpu": "int8",
+      "beam_size": 5,
+      "low_conf_avg_logprob": -0.8,
+      "max_filtered_frac": 0.2
+    },
+    "segment": {
+      "window_max_sentences": 3,
+      "window_min_words": 15,
+      "window_max_words": 60,
+      "window_max_tokens": 128,
+      "whole_doc_window_below_words": 15,
+      "chunk_target_tokens": 240,
+      "chunk_min_tokens": 120,
+      "chunk_max_tokens": 254,
+      "chunk_overlap_sentences": 2,
+      "sentence_max_words": 60,
+      "sentence_min_words": 4
+    },
+    "embedder": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": null,
+      "batch_size": 64
+    },
+    "thresholds": {
+      "all-MiniLM-L6-v2": {
+        "seed": 0.7,
+        "sent_paraphrase": 0.8,
+        "sent_with_context": 0.72,
+        "window_context": 0.8,
+        "suspect": 0.7
+      },
+      "all-mpnet-base-v2": {
+        "seed": 0.68,
+        "sent_paraphrase": 0.78,
+        "sent_with_context": 0.7,
+        "window_context": 0.78,
+        "suspect": 0.68
+      }
+    },
+    "lexical": {
+      "min_words_verbatim": 8,
+      "min_words_paraphrase": 12,
+      "lexical_min_cos": 0.5,
+      "verbatim_containment": 0.8,
+      "verbatim_lev": 0.9,
+      "near_containment": 0.5,
+      "audio_char5_containment": 0.5,
+      "audio_word3_shared": 2
+    },
+    "evidence": {
+      "min_pair_words": 20,
+      "min_single_verbatim_words": 12,
+      "passage_gap_sentences": 1,
+      "isolated_paraphrase_min_cos": 0.88,
+      "paraphrase_source_window": 8,
+      "verify": false,
+      "cross_encoder": "cross-encoder/stsb-distilroberta-base",
+      "cross_encoder_promote": 0.8
+    },
+    "masks": {
+      "template_file_containment": 0.6,
+      "template_file_lev": 0.85,
+      "min_docs_assessable": 4,
+      "df_min_abs": 4,
+      "df_min_frac": 0.15,
+      "group_containment": 0.6,
+      "member_set_jaccard": 0.8,
+      "position_frac": 0.2,
+      "position_quorum": 0.8,
+      "max_block_frac": 0.85,
+      "min_unmasked_words": 40,
+      "dominance": 0.8,
+      "boilerplate_max_words": 40,
+      "quote_min_chars": 40,
+      "quote_heavy_frac": 0.3,
+      "template_heavy_frac": 0.5
+    },
+    "external": {
+      "kb_dir": "reference_corpus",
+      "online": "auto",
+      "providers": [
+        "wikipedia",
+        "tavily",
+        "mock"
+      ],
+      "max_queries_per_doc": 5,
+      "results_per_query": 5,
+      "request_timeout_s": 15.0,
+      "cache_dir": ".cache/web"
+    },
+    "ai": {
+      "enabled": true,
+      "classifier": "tabularisai/ai-text-detection",
+      "zero_shot": true,
+      "zero_shot_model": "Qwen/Qwen2.5-0.5B",
+      "disagreement": 0.4,
+      "window_tokens": 512,
+      "stride": 384,
+      "min_tokens_score": 50,
+      "min_tokens_band": 200,
+      "band_low": 30.0,
+      "band_elevated": 70.0
+    },
+    "risk": {
+      "high_overall": 35.0,
+      "high_passage_words": 80,
+      "high_passage_min_overall": 15.0,
+      "high_overall_with_ai": 20.0,
+      "medium_overall": 10.0,
+      "medium_passage_words": 40,
+      "medium_ai_min_tokens": 300,
+      "cluster_edge_pct": 20.0,
+      "ring_min_size": 3
+    }
+  }
+}

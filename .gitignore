@@ -42,5 +42,4 @@ server/ML_MODELS/*
 !server/ML_MODELS/.gitkeep
 /data/
 
-# Evaluation output from local runs
-evaluation/results/
+# Evaluation output: results/ is committed (EVALUATION.md cites it); scratch runs go elsewhere

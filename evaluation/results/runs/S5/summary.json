@@ -1,0 +1,294 @@
+{
+  "documents": [
+    {
+      "document_id": "pitch_01.mp4",
+      "risk": "HIGH",
+      "peer_pct": 100.0,
+      "external_pct": 0.0,
+      "overall_pct": 100.0,
+      "ai_probability": 15.0,
+      "ai_band": "INSUFFICIENT_TEXT",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "pitch_02.mp4",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 25.0,
+      "ai_band": "INSUFFICIENT_TEXT",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "pitch_03.mp4",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "SILENT_AUDIO"
+      ]
+    },
+    {
+      "document_id": "sub_01.pdf",
+      "risk": "HIGH",
+      "peer_pct": 98.2,
+      "external_pct": 0.0,
+      "overall_pct": 98.2,
+      "ai_probability": 20.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 27.3,
+      "status": "ok",
+      "flags": [
+        "RING_MEMBER"
+      ],
+      "issues": []
+    },
+    {
+      "document_id": "sub_02.pdf",
+      "risk": "HIGH",
+      "peer_pct": 16.4,
+      "external_pct": 0.0,
+      "overall_pct": 16.4,
+      "ai_probability": 15.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 21.1,
+      "status": "ok",
+      "flags": [
+        "RING_MEMBER"
+      ],
+      "issues": []
+    },
+    {
+      "document_id": "sub_03.pdf",
+      "risk": "MEDIUM",
+      "peer_pct": 16.2,
+      "external_pct": 0.0,
+      "overall_pct": 16.2,
+      "ai_probability": 20.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 27.8,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_04.pdf",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 25.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 24.5,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_05.pdf",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "EMPTY_FILE"
+      ]
+    },
+    {
+      "document_id": "sub_06.pdf",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 5.0,
+      "ai_band": "LOW",
+      "excluded_pct": 19.8,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_07.docx",
+      "risk": "HIGH",
+      "peer_pct": 49.1,
+      "external_pct": 0.0,
+      "overall_pct": 49.1,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_08.docx",
+      "risk": "HIGH",
+      "peer_pct": 51.3,
+      "external_pct": 0.0,
+      "overall_pct": 51.3,
+      "ai_probability": 5.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_09.docx",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 15.0,
+      "ai_band": "LOW",
+      "excluded_pct": 26.3,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_10.docx",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 15.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 25.9,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_11.docx",
+      "risk": "MEDIUM",
+      "peer_pct": 0.0,
+      "external_pct": 26.2,
+      "overall_pct": 26.2,
+      "ai_probability": 20.0,
+      "ai_band": "LOW",
+      "excluded_pct": 23.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_12.docx",
+      "risk": "HIGH",
+      "peer_pct": 98.2,
+      "external_pct": 0.0,
+      "overall_pct": 98.2,
+      "ai_probability": 20.0,
+      "ai_band": "INCONCLUSIVE",
+      "excluded_pct": 27.3,
+      "status": "ok",
+      "flags": [
+        "RING_MEMBER"
+      ],
+      "issues": []
+    }
+  ],
+  "risk_counts": {
+    "HIGH": 6,
+    "LOW": 5,
+    "UNABLE_TO_ASSESS": 2,
+    "MEDIUM": 2
+  },
+  "similarity_matrix": {
+    "pitch_01.mp4": {
+      "sub_03.pdf": 100.0
+    },
+    "pitch_02.mp4": {},
+    "sub_01.pdf": {
+      "sub_02.pdf": 23.1,
+      "sub_12.docx": 98.2
+    },
+    "sub_02.pdf": {
+      "sub_01.pdf": 16.4,
+      "sub_12.docx": 16.4
+    },
+    "sub_03.pdf": {
+      "pitch_01.mp4": 16.2
+    },
+    "sub_04.pdf": {},
+    "sub_06.pdf": {},
+    "sub_07.docx": {
+      "sub_08.docx": 49.1
+    },
+    "sub_08.docx": {
+      "sub_07.docx": 51.3
+    },
+    "sub_09.docx": {},
+    "sub_10.docx": {},
+    "sub_11.docx": {},
+    "sub_12.docx": {
+      "sub_01.pdf": 98.2,
+      "sub_02.pdf": 23.1
+    }
+  },
+  "clusters": [
+    [
+      "pitch_01.mp4",
+      "sub_03.pdf"
+    ],
+    [
+      "sub_01.pdf",
+      "sub_02.pdf",
+      "sub_12.docx"
+    ],
+    [
+      "sub_07.docx",
+      "sub_08.docx"
+    ]
+  ],
+  "shared_passages": [
+    {
+      "label": "TEMPLATE",
+      "df": 9,
+      "documents": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_04.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "reason": "shared opening passage in 9 documents",
+      "preview": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order ne",
+      "verify": false
+    }
+  ],
+  "skipped_files": [],
+  "run": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "documents": 15,
+    "elapsed_s": 82.7,
+    "template_files": [],
+    "reference_docs": 47,
+    "web": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "document_id": "sub_05.pdf",
+  "total_integrity_risk": "UNABLE_TO_ASSESS",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "Not assessed: file is empty (0 bytes). Ask the submitter to upload the file again.",
+  "status": "failed",
+  "file_type": "pdf",
+  "overall_match_percentage": 0.0,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 0,
+    "assessable": 0,
+    "matched": 0
+  },
+  "breakdown_by_label": {},
+  "suspect_matches": [],
+  "ai_assessment": null,
+  "risk_rationale": [
+    "could not be processed: EMPTY_FILE"
+  ],
+  "flags": [],
+  "issues": [
+    {
+      "code": "EMPTY_FILE",
+      "severity": "error",
+      "message": "file is empty (0 bytes)",
+      "hint": "Ask the submitter to upload the file again"
+    }
+  ],
+  "processing": {
+    "extractor": null
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "extractor": null
+  }
+}

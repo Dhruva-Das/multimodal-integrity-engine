@@ -1,0 +1,117 @@
+{
+  "document_id": "sub_03.pdf",
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 16.2,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 20.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [
+    {
+      "matched_file": "pitch_01.mp4",
+      "similarity_score": 1.0,
+      "query_passage": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre-sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions.",
+      "matched_passage": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre -sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories just in time, according to a University of California report. This limits the industry's flexibility in responding to market disruptions.",
+      "location": {
+        "query_page": 2,
+        "query_paragraph": 3,
+        "query_lines": [
+          20,
+          25
+        ],
+        "matched_timestamp": "00:00:00 - 00:00:32"
+      },
+      "match_id": "M-sub_03.pdf-01",
+      "match_type": "VERBATIM",
+      "words": 70,
+      "reordered": false,
+      "chunk_similarity": 0.75,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "pdf",
+        "paragraph": 3,
+        "lines": [
+          20,
+          25
+        ],
+        "display": "p.2 ¶3 l.20–25"
+      },
+      "matched_location": {
+        "timestamp": "00:00:00 - 00:00:32",
+        "display": "00:00:00 - 00:00:32"
+      },
+      "reason": "70-word passage copied word for word from pitch_01.mp4: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**The produce sector is highly streamlined and specialized. Many perishable produce items are** pre-sold **and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions.**",
+        "matched": "**The produce sector is highly streamlined and specialized. Many perishable produce items are** ~~pre -sold~~ → pre-sold **and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories just in time, according to a University of California report. This limits the industry's flexibility in responding to market disruptions.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "modality_pair": "pdf→audio"
+    }
+  ],
+  "external_matches": [],
+  "explanations": "16.2% of this document's assessable text (70 of 431 words) matches other sources (peer 16.2%, external 0.0%). Main sources: pitch_01.mp4 (70 words). Largest overlap: p.2 ¶3 l.20–25 matches 00:00:00 - 00:00:32 in pitch_01.mp4 (copied word for word). 27.8% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict MEDIUM: overall match 16.2% >= 10%; 70-word matched passage >= 40.",
+  "status": "ok",
+  "file_type": "pdf",
+  "overall_match_percentage": 16.2,
+  "excluded": {
+    "excluded_percentage": 27.8,
+    "template": 166
+  },
+  "word_counts": {
+    "total": 597,
+    "assessable": 431,
+    "matched": 70
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 16.2
+  },
+  "suspect_matches": [
+    {
+      "query_sentence": "Challenges for the produce industry are further compounded by ongoing agricultural labor concerns.",
+      "source": "pitch_01.mp4",
+      "cosine": 0.4784,
+      "window_cosine": 0.9651
+    }
+  ],
+  "ai_assessment": {
+    "band": "INCONCLUSIVE",
+    "tokens_scored": 555,
+    "classifier_score": 0.001,
+    "zero_shot_criterion": 0.298,
+    "zero_shot_prob": 0.536,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": "the classifier (0.00) and the zero-shot test (0.54) disagree, so no verdict is given",
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 16.2% >= 10%",
+    "70-word matched passage >= 40"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "n_pages": 2,
+    "extractor": "pdfminer.six+pypdfium2"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "33b677d3e0e0ac407c12f152ad27c8e6c660ad023bc6940f25f41af60e06d8cb",
+    "extractor": "pdfminer.six+pypdfium2"
+  }
+}

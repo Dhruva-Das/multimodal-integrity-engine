@@ -1,0 +1,192 @@
+{
+  "document_id": "sub_02.pdf",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 16.4,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 15.0
+  },
+  "peer_matches": [
+    {
+      "matched_file": "sub_01.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "matched_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "location": {
+        "query_page": 3,
+        "query_paragraph": 1,
+        "query_lines": [
+          1,
+          7
+        ],
+        "matched_page": 2,
+        "matched_paragraph": 2,
+        "matched_lines": [
+          14,
+          20
+        ]
+      },
+      "match_id": "M-sub_02.pdf-01",
+      "match_type": "VERBATIM",
+      "words": 102,
+      "reordered": false,
+      "chunk_similarity": 0.75,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          7
+        ],
+        "display": "p.3 ¶1 l.1–7"
+      },
+      "matched_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          14,
+          20
+        ],
+        "display": "p.2 ¶2 l.14–20"
+      },
+      "reason": "102-word passage copied word for word from sub_01.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**",
+        "matched": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_12.docx",
+      "similarity_score": 1.0,
+      "query_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "matched_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "location": {
+        "query_page": 3,
+        "query_paragraph": 1,
+        "query_lines": [
+          1,
+          7
+        ],
+        "matched_page": 2,
+        "matched_paragraph": 8
+      },
+      "match_id": "M-sub_02.pdf-02",
+      "match_type": "VERBATIM",
+      "words": 102,
+      "reordered": false,
+      "chunk_similarity": 0.75,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          7
+        ],
+        "display": "p.3 ¶1 l.1–7"
+      },
+      "matched_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 8,
+        "display": "p.2 ¶8"
+      },
+      "reason": "102-word passage copied word for word from sub_12.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**",
+        "matched": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf"
+      ],
+      "modality_pair": "pdf→docx"
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "16.4% of this document's assessable text (102 of 622 words) matches other sources (peer 16.4%, external 0.0%). Main sources: sub_01.pdf (102 words), sub_12.docx (102 words). Largest overlap: p.3 ¶1 l.1–7 matches p.2 ¶2 l.14–20 in sub_01.pdf (copied word for word). 21.1% of the text was excluded as template. AI-generation likelihood 15% (inconclusive); advisory only. Verdict HIGH: 102-word matched passage and overall 16.4% >= 15%.",
+  "status": "ok",
+  "file_type": "pdf",
+  "overall_match_percentage": 16.4,
+  "excluded": {
+    "excluded_percentage": 21.1,
+    "template": 166
+  },
+  "word_counts": {
+    "total": 788,
+    "assessable": 622,
+    "matched": 102
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 16.4
+  },
+  "suspect_matches": [
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_12.docx",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    }
+  ],
+  "ai_assessment": {
+    "band": "INCONCLUSIVE",
+    "tokens_scored": 786,
+    "classifier_score": 0.0011,
+    "zero_shot_criterion": -0.354,
+    "zero_shot_prob": 0.4087,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": "the classifier (0.00) and the zero-shot test (0.41) disagree, so no verdict is given",
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "102-word matched passage and overall 16.4% >= 15%"
+  ],
+  "flags": [
+    "RING_MEMBER"
+  ],
+  "issues": [],
+  "processing": {
+    "n_pages": 4,
+    "extractor": "pdfminer.six+pypdfium2"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "6d13def51e9ee3f565c54ced09dfba6ff3360247fefce5d1c84b9fcbd79d9a0b",
+    "extractor": "pdfminer.six+pypdfium2"
+  }
+}

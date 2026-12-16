@@ -1,0 +1,113 @@
+{
+  "document_id": "pitch_01.mp4",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 100.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 15.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [
+    {
+      "matched_file": "sub_03.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre -sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories just in time, according to a University of California report. This limits the industry's flexibility in responding to market disruptions.",
+      "matched_passage": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre-sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions.",
+      "location": {
+        "query_timestamp": "00:00:00 - 00:00:32",
+        "matched_page": 2,
+        "matched_paragraph": 3,
+        "matched_lines": [
+          20,
+          25
+        ]
+      },
+      "match_id": "M-pitch_01.mp4-01",
+      "match_type": "VERBATIM",
+      "words": 71,
+      "reordered": false,
+      "chunk_similarity": 0.75,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "timestamp": "00:00:00 - 00:00:32",
+        "display": "00:00:00 - 00:00:32"
+      },
+      "matched_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "pdf",
+        "paragraph": 3,
+        "lines": [
+          20,
+          25
+        ],
+        "display": "p.2 ¶3 l.20–25"
+      },
+      "reason": "71-word passage copied word for word from sub_03.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**The produce sector is highly streamlined and specialized. Many perishable produce items are** pre -sold **and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories just in time, according to a University of California report. This limits the industry's flexibility in responding to market disruptions.**",
+        "matched": "**The produce sector is highly streamlined and specialized. Many perishable produce items are** ~~pre-sold~~ → pre -sold **and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "modality_pair": "audio→pdf"
+    }
+  ],
+  "external_matches": [],
+  "explanations": "100.0% of this document's assessable text (71 of 71 words) matches other sources (peer 100.0%, external 0.0%). Main sources: sub_03.pdf (71 words). Largest overlap: 00:00:00 - 00:00:32 matches p.2 ¶3 l.20–25 in sub_03.pdf (copied word for word). AI-generation likelihood 15% (insufficient_text); advisory only. Verdict HIGH: overall match 100.0% >= 35%.",
+  "status": "ok",
+  "file_type": "audio",
+  "overall_match_percentage": 100.0,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 71,
+    "assessable": 71,
+    "matched": 71
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 100.0
+  },
+  "suspect_matches": [],
+  "ai_assessment": {
+    "band": "INSUFFICIENT_TEXT",
+    "tokens_scored": 89,
+    "classifier_score": 0.0034,
+    "zero_shot_criterion": -0.861,
+    "zero_shot_prob": 0.3168,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": "89 tokens is too short for a reliable verdict; score shown for reference",
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 100.0% >= 35%"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "duration": 31.36,
+    "language": "en",
+    "speech_seconds": 30.98,
+    "asr_mean_logprob": -0.147,
+    "asr_low_confidence": false,
+    "asr_filtered_frac": 0.0,
+    "extractor": "faster-whisper/small"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "b54185497f31424a44c6b96721c12e02f1251df02e8acf2d90cd3877cc245fb0",
+    "extractor": "faster-whisper/small"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "document_id": "sub_07.docx",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 49.1,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 10.0
+  },
+  "peer_matches": [
+    {
+      "matched_file": "sub_08.docx",
+      "similarity_score": 0.95,
+      "query_passage": "Companies rely on a complex, global network of transportation services, primarily container shipping, to move intermediate goods between multiple countries for processing before they are shipped globally as final goods. The pandemic has disrupted regular trade flows when various Asian countries issued COVID-19 lockdowns at factories and ports and reopening at different times, congesting seaports globally when goods eventually leave Asia. … From March through July 2021, retail sales (excluding automobiles and gasoline) were 20% higher than for the same period in 2019.",
+      "matched_passage": "Companies rely on a complex , global network of transportation services, primarly shipping of containers or movement of 2 intermidate goods before they shipped globally. The pandemic has disrupted regular trade flows when Asian countries issued a COVID-19 lockdowns in ports and factories and reopening in different times , congestion seaports globally when goods eventually leave Asia. … In 2021 from March to July sales were 20% high than 2019.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 1,
+        "matched_page": 2,
+        "matched_paragraph": 3
+      },
+      "match_id": "M-sub_07.docx-01",
+      "match_type": "PARAPHRASE",
+      "words": 82,
+      "reordered": false,
+      "chunk_similarity": 0.91,
+      "lexical": {
+        "containment_3gram": 0.27,
+        "jaccard": 0.63,
+        "levenshtein_ratio": 0.66
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "p.1 ¶1–2"
+      },
+      "matched_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 3,
+        "display": "p.2 ¶3–4"
+      },
+      "reason": "82-word passage paraphrased from sub_08.docx: meaning matches (cosine 0.95) while word overlap is low (Jaccard 0.63, Levenshtein 0.66).",
+      "highlights": {
+        "query": "**Companies rely on a complex,** **global network of transportation services,** primarily container **shipping,** to move intermediate **goods** between multiple countries for processing **before they** are **shipped globally** as final goods. **The pandemic has disrupted regular trade flows when** various **Asian countries issued** **COVID-19 lockdowns** at **factories and** ports and **reopening** at **different times,** congesting **seaports globally when goods eventually leave Asia. …** **From March** through **July** 2021, retail **sales** (excluding automobiles and gasoline) **were 20%** higher **than** for the same period in **2019.**",
+        "matched": "**Companies rely on a complex** , **global network of transportation services,** ~~primarly~~ → primarily container **shipping** ~~of containers or movement of 2 intermidate~~ → to move intermediate **goods** **before they** **shipped globally.** **The pandemic has disrupted regular trade flows when** **Asian countries issued** a **COVID-19 lockdowns** ~~in ports and~~ → at **factories and** **reopening** ~~in~~ → at **different times** ~~, congestion~~ → congesting **seaports globally when goods eventually leave Asia. …** In 2021 **from March** ~~to~~ → through **July** **sales** **were 20%** ~~high~~ → higher **than** **2019.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "modality_pair": "docx→docx"
+    },
+    {
+      "matched_file": "sub_08.docx",
+      "similarity_score": 0.94,
+      "query_passage": "While some ports encourage nighttime activity to reduce truck congestion, the report noted that wage rates for dock workers are higher late at night, discouraging off-peak activity. Truckers considered it more important for port gates to remain open during lunch hour and earlier in the morning rather than staying open all night, according to the report. In 2016, the Government Accountability Office (GAO) issued a report specific to congestion at West Coast ports that largely corroborated the FMC report.",
+      "matched_passage": "While some ports encourage nighttime activity to reduce ttruck congestion the report noted that wage rates for dock workers are higher at night which enrcouraging peak hours. Trucker think it is important to port to open in morning and lunch times rather than whole night. In 2016, Government Accountability Ofiice (GAO) issued a report about specific West PORT congestion that largely corroborated the FMC report.",
+      "location": {
+        "query_page": 2,
+        "query_paragraph": 3,
+        "matched_page": 1,
+        "matched_paragraph": 2
+      },
+      "match_id": "M-sub_07.docx-02",
+      "match_type": "PARAPHRASE",
+      "words": 79,
+      "reordered": false,
+      "chunk_similarity": 0.85,
+      "lexical": {
+        "containment_3gram": 0.28,
+        "jaccard": 0.61,
+        "levenshtein_ratio": 0.68
+      },
+      "query_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 3,
+        "display": "p.2 ¶3"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "explicit",
+        "paragraph": 2,
+        "display": "p.1 ¶2"
+      },
+      "reason": "79-word passage paraphrased from sub_08.docx: meaning matches (cosine 0.94) while word overlap is low (Jaccard 0.61, Levenshtein 0.68).",
+      "highlights": {
+        "query": "**While some ports encourage nighttime activity to reduce** truck **congestion, the report noted that wage rates for dock workers are higher** late **at night,** discouraging off-peak activity. Truckers considered **it** more **important** for **port** gates **to** remain **open** during **lunch** hour and earlier in the morning **rather than** staying open all **night,** according to the report. **In 2016,** the **Government Accountability** Office **(GAO) issued a report** **specific** to **congestion** at West Coast ports **that largely corroborated the FMC report.**",
+        "matched": "**While some ports encourage nighttime activity to reduce** ~~ttruck~~ → truck **congestion the report noted that wage rates for dock workers are higher** **at night** ~~which enrcouraging peak hours. Trucker think~~ → discouraging off-peak activity. Truckers considered **it** ~~is~~ → more **important** ~~to~~ → for **port** **to** **open** ~~in morning and~~ → during **lunch** ~~times~~ → hour and earlier in the morning **rather than** ~~whole~~ → staying open all **night.** **In 2016,** **Government Accountability** ~~Ofiice~~ → Office **(GAO) issued a report** about **specific** ~~West PORT~~ → to **congestion** **that largely corroborated the FMC report.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "modality_pair": "docx→docx"
+    },
+    {
+      "matched_file": "sub_08.docx",
+      "similarity_score": 0.9,
+      "query_passage": "Port truckers are often paid by the trip, so the long wait they typically experience outside port gates reduces their earnings. … This largely unpaid \"detention time\" counts toward the maximum hours they can drive each day, reducing drivers' income. A 2018 study by the Department of Transportation (DOT) Inspector General found that the Department's data collection effort with respect to detention time was inadequate for considering policy changes.",
+      "matched_passage": "In general, port truckers have to often paid by there, which consequentially tends to long waits reduce their earning during these waits at port gates. … Thiss is largely due to detention time towards maximum hours they can drives which is also indirectly reducing their income. A study of 2018 says that Department of Transportation(DOT) were inadequate in collecting data and to make policy changes with the data",
+      "location": {
+        "query_page": 2,
+        "query_paragraph": 4,
+        "matched_page": 1,
+        "matched_paragraph": 1
+      },
+      "match_id": "M-sub_07.docx-03",
+      "match_type": "PARAPHRASE",
+      "words": 68,
+      "reordered": false,
+      "chunk_similarity": 0.85,
+      "lexical": {
+        "containment_3gram": 0.09,
+        "jaccard": 0.4,
+        "levenshtein_ratio": 0.41
+      },
+      "query_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 4,
+        "display": "p.2 ¶4"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "p.1 ¶1"
+      },
+      "reason": "68-word passage paraphrased from sub_08.docx: meaning matches (cosine 0.90) while word overlap is low (Jaccard 0.40, Levenshtein 0.41).",
+      "highlights": {
+        "query": "**Port truckers** are **often paid by** the trip, so the **long** wait they typically experience outside **port gates** reduces their earnings. **…** This **largely** unpaid **\"detention time\"** counts toward the **maximum hours they can** drive each day, **reducing** drivers' **income. A** **2018** study by the **Department of** Transportation (DOT) Inspector General found that the Department's **data** collection effort with respect **to** detention time was inadequate for considering **policy changes.**",
+        "matched": "In general, **port truckers** ~~have to~~ → are **often paid by** ~~there, which consequentially tends to~~ → the trip, so the **long** ~~waits reduce their earning during these waits at~~ → wait they typically experience outside **port gates.** **…** ~~Thiss is~~ → This **largely** ~~due to~~ → unpaid **detention time** ~~towards~~ → counts toward the **maximum hours they can** ~~drives which is also indirectly~~ → drive each day, **reducing** ~~their~~ → drivers' **income. A** study of **2018** ~~says that~~ → study by the **Department of** ~~Transportation(DOT) were inadequate in collecting~~ → Transportation (DOT) Inspector General found that the Department's **data** ~~and~~ → collection effort with respect **to** ~~make~~ → detention time was inadequate for considering **policy changes** with the data"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "modality_pair": "docx→docx"
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "49.1% of this document's assessable text (229 of 466 words) matches other sources (peer 49.1%, external 0.0%). Main sources: sub_08.docx (229 words). Largest overlap: p.1 ¶1–2 matches p.2 ¶3–4 in sub_08.docx (paraphrased). AI-generation likelihood 10% (low); advisory only. Verdict HIGH: overall match 49.1% >= 35%; 82-word matched passage and overall 49.1% >= 15%.",
+  "status": "ok",
+  "file_type": "docx",
+  "overall_match_percentage": 49.1,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 466,
+    "assessable": 466,
+    "matched": 229
+  },
+  "breakdown_by_label": {
+    "PARAPHRASE": 43.3,
+    "NEAR_VERBATIM": 5.8
+  },
+  "suspect_matches": [
+    {
+      "query_sentence": "The Coronavirus Disease 2019 (COVID-19) pandemic has underscored the potential vulnerabilities of global supply chains, which divide production processes (e.g., raw materials sourcing, parts assembly, distribution) into discrete stages located in multiple countries to achieve efficient production.",
+      "source": "sub_08.docx",
+      "cosine": 0.7206,
+      "window_cosine": 0.7206
+    },
+    {
+      "query_sentence": "In fall 2020, goods began backing up at U.S. seaports as the pandemic shifted U.S. consumers' buying habits from the service sector to the goods sector.",
+      "source": "sub_08.docx",
+      "cosine": 0.6259,
+      "window_cosine": 0.9552
+    },
+    {
+      "query_sentence": "Many retail goods are wholly or partially manufactured in Asia, leading to a surge in containerized cargo.",
+      "source": "sub_08.docx",
+      "cosine": 0.6059,
+      "window_cosine": 0.7537
+    },
+    {
+      "query_sentence": "Dozens of ships are now at anchor waiting to dock at the Ports of Los Angeles and Long Beach.",
+      "source": "sub_08.docx",
+      "cosine": 0.733,
+      "window_cosine": 0.7881
+    },
+    {
+      "query_sentence": "Usually there are few or none.",
+      "source": "sub_08.docx",
+      "cosine": 1.0,
+      "window_cosine": 0.8481
+    },
+    {
+      "query_sentence": "The back-up has caused shortages for retailers and factories.",
+      "source": "sub_08.docx",
+      "cosine": 0.6969,
+      "window_cosine": 0.865
+    },
+    {
+      "query_sentence": "The delay in availability of empty containers after unloading their imported goods has led to lost sales for U.S. exporters.",
+      "source": "sub_08.docx",
+      "cosine": 0.8003,
+      "window_cosine": 0.865
+    },
+    {
+      "query_sentence": "The Federal Maritime Commission (FMC), the federal agency with jurisdiction over the nation's waterborne foreign commerce, published a 2015 study that analyzed delays related to port truck gates, their operating hours, and the obstacles truckers face in picking up and dropping off containers.",
+      "source": "sub_08.docx",
+      "cosine": 0.7587,
+      "window_cosine": 0.7587
+    },
+    {
+      "query_sentence": "A truck driver shortage is said to be contributing to current supply chain woes; claims of driver shortage predate the pandemic.",
+      "source": "sub_08.docx",
+      "cosine": 0.7982,
+      "window_cosine": 0.8296
+    },
+    {
+      "query_sentence": "The Bureau of Labor Statistics has analyzed previous claims.",
+      "source": "sub_08.docx",
+      "cosine": 0.809,
+      "window_cosine": 0.9146
+    },
+    {
+      "query_sentence": "Unpaid wait time can reduce the attractiveness of the profession.",
+      "source": "sub_08.docx",
+      "cosine": 0.7904,
+      "window_cosine": 0.9146
+    },
+    {
+      "query_sentence": "Truckers often face long waits to deliver loads at inland warehouses, where personnel are not ready to unload their trucks.",
+      "source": "sub_08.docx",
+      "cosine": 0.6806,
+      "window_cosine": 0.9143
+    }
+  ],
+  "ai_assessment": {
+    "band": "LOW",
+    "tokens_scored": 586,
+    "classifier_score": 0.001,
+    "zero_shot_criterion": -1.362,
+    "zero_shot_prob": 0.238,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": null,
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 49.1% >= 35%",
+    "82-word matched passage and overall 49.1% >= 15%"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "n_pages": 2,
+    "page_source": "explicit",
+    "extractor": "lxml-docx-walker"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "0136952fa45190ad9ade4475893715874ab17c83d6848908c1fb8bf00c9e209b",
+    "extractor": "lxml-docx-walker"
+  }
+}

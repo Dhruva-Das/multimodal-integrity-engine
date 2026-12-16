@@ -1,0 +1,58 @@
+{
+  "document_id": "sub_09.docx",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 10.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "0.0% of this document's assessable text (0 of 631 words) matches other sources (peer 0.0%, external 0.0%). AI-generation likelihood 10% (low); advisory only. Verdict LOW: overall match 0.0%, no passage >= 40 words.",
+  "status": "ok",
+  "file_type": "docx",
+  "overall_match_percentage": 0.0,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 631,
+    "assessable": 631,
+    "matched": 0
+  },
+  "breakdown_by_label": {},
+  "suspect_matches": [],
+  "ai_assessment": {
+    "band": "LOW",
+    "tokens_scored": 830,
+    "classifier_score": 0.0008,
+    "zero_shot_criterion": -1.362,
+    "zero_shot_prob": 0.238,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": null,
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 0.0%, no passage >= 40 words"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "n_pages": 5,
+    "page_source": "explicit",
+    "extractor": "lxml-docx-walker"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "93d3844d8ddc8fd624694bbffd178f5642ad95e5629e1a03152d77b6c818b90e",
+    "extractor": "lxml-docx-walker"
+  }
+}

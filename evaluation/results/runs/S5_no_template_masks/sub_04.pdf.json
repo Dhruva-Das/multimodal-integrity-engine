@@ -1,0 +1,1206 @@
+{
+  "document_id": "sub_04.pdf",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 20.6,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 10.0
+  },
+  "peer_matches": [
+    {
+      "matched_file": "sub_01.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1,
+        "matched_lines": [
+          1,
+          10
+        ]
+      },
+      "match_id": "M-sub_04.pdf-01",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          10
+        ],
+        "display": "p.1 ¶1 l.1–10"
+      },
+      "reason": "129-word passage copied word for word from sub_01.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_02.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1,
+        "matched_lines": [
+          1,
+          10
+        ]
+      },
+      "match_id": "M-sub_04.pdf-02",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          10
+        ],
+        "display": "p.1 ¶1 l.1–10"
+      },
+      "reason": "129-word passage copied word for word from sub_02.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_03.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1,
+        "matched_lines": [
+          1,
+          10
+        ]
+      },
+      "match_id": "M-sub_04.pdf-03",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          10
+        ],
+        "display": "p.1 ¶1 l.1–10"
+      },
+      "reason": "129-word passage copied word for word from sub_03.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_06.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1,
+        "matched_lines": [
+          1,
+          10
+        ]
+      },
+      "match_id": "M-sub_04.pdf-04",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          10
+        ],
+        "display": "p.1 ¶1 l.1–10"
+      },
+      "reason": "129-word passage copied word for word from sub_06.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_09.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1
+      },
+      "match_id": "M-sub_04.pdf-05",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "pp.1–2 ¶1–3"
+      },
+      "reason": "129-word passage copied word for word from sub_09.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_10.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1
+      },
+      "match_id": "M-sub_04.pdf-06",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "pp.1–2 ¶1–3"
+      },
+      "reason": "129-word passage copied word for word from sub_10.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_11.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1
+      },
+      "match_id": "M-sub_04.pdf-07",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 0.99,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "pp.1–2 ¶1–3"
+      },
+      "reason": "129-word passage copied word for word from sub_11.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_12.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "matched_passage": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 2,
+        "query_lines": [
+          1,
+          22
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 1
+      },
+      "match_id": "M-sub_04.pdf-08",
+      "match_type": "VERBATIM",
+      "words": 129,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          1,
+          22
+        ],
+        "display": "p.1 ¶2 l.1–22"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "explicit",
+        "paragraph": 1,
+        "display": "p.1 ¶1–3"
+      },
+      "reason": "129-word passage copied word for word from sub_12.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**",
+        "matched": "**Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company Question:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product Instructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_01.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 5,
+        "matched_lines": [
+          12,
+          13
+        ]
+      },
+      "match_id": "M-sub_04.pdf-09",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 5,
+        "lines": [
+          12,
+          13
+        ],
+        "display": "p.1 ¶5 l.12–13"
+      },
+      "reason": "11-word passage copied word for word from sub_01.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_02.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 5,
+        "matched_lines": [
+          12,
+          13
+        ]
+      },
+      "match_id": "M-sub_04.pdf-10",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 5,
+        "lines": [
+          12,
+          13
+        ],
+        "display": "p.1 ¶5 l.12–13"
+      },
+      "reason": "11-word passage copied word for word from sub_02.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_03.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 5,
+        "matched_lines": [
+          12,
+          13
+        ]
+      },
+      "match_id": "M-sub_04.pdf-11",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 5,
+        "lines": [
+          12,
+          13
+        ],
+        "display": "p.1 ¶5 l.12–13"
+      },
+      "reason": "11-word passage copied word for word from sub_03.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_06.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 5,
+        "matched_lines": [
+          12,
+          13
+        ]
+      },
+      "match_id": "M-sub_04.pdf-12",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 5,
+        "lines": [
+          12,
+          13
+        ],
+        "display": "p.1 ¶5 l.12–13"
+      },
+      "reason": "11-word passage copied word for word from sub_06.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    },
+    {
+      "matched_file": "sub_09.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 3,
+        "matched_paragraph": 5
+      },
+      "match_id": "M-sub_04.pdf-13",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "explicit",
+        "paragraph": 5,
+        "display": "p.3 ¶5"
+      },
+      "reason": "11-word passage copied word for word from sub_09.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_10.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 3,
+        "matched_paragraph": 5
+      },
+      "match_id": "M-sub_04.pdf-14",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "explicit",
+        "paragraph": 5,
+        "display": "p.3 ¶5"
+      },
+      "reason": "11-word passage copied word for word from sub_10.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_11.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 3,
+        "matched_paragraph": 5
+      },
+      "match_id": "M-sub_04.pdf-15",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 0.99,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "explicit",
+        "paragraph": 5,
+        "display": "p.3 ¶5"
+      },
+      "reason": "11-word passage copied word for word from sub_11.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_12.docx",
+      "similarity_score": 1.0,
+      "query_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "matched_passage": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": 6,
+        "query_lines": [
+          27,
+          29
+        ],
+        "matched_page": 1,
+        "matched_paragraph": 5
+      },
+      "match_id": "M-sub_04.pdf-16",
+      "match_type": "VERBATIM",
+      "words": 11,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "pdf",
+        "paragraph": 6,
+        "lines": [
+          27,
+          29
+        ],
+        "display": "p.1 ¶6 l.27–29"
+      },
+      "matched_location": {
+        "page_start": 1,
+        "page_end": 1,
+        "page_source": "explicit",
+        "paragraph": 5,
+        "display": "p.1 ¶5"
+      },
+      "reason": "11-word passage copied word for word from sub_12.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**",
+        "matched": "**Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx"
+      ],
+      "modality_pair": "pdf→docx"
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "20.6% of this document's assessable text (140 of 678 words) matches other sources (peer 20.6%, external 0.0%). Main sources: sub_01.pdf (140 words), sub_02.pdf (140 words), sub_03.pdf (140 words). Largest overlap: p.1 ¶2 l.1–22 matches p.1 ¶1 l.1–10 in sub_01.pdf (copied word for word). AI-generation likelihood 10% (low); advisory only. Verdict HIGH: 129-word matched passage and overall 20.6% >= 15%.",
+  "status": "ok",
+  "file_type": "pdf",
+  "overall_match_percentage": 20.6,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 678,
+    "assessable": 678,
+    "matched": 140
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 20.6
+  },
+  "suspect_matches": [
+    {
+      "query_sentence": "Congressional Research Service (2021).",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Supply Chain Bottlenecks at U.S. Ports (IN11800).",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "USDA Economic Research Service (2021).",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "U.S. International Trade Administration (2021).",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "India Country Commercial Guide: eCommerce.",
+      "source": "sub_01.pdf",
+      "cosine": 1.0,
+      "window_cosine": 0.0
+    },
+    {
+      "query_sentence": "Congressional Research Service (2021).",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Supply Chain Bottlenecks at U.S. Ports (IN11800).",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "USDA Economic Research Service (2021).",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "U.S. International Trade Administration (2021).",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "India Country Commercial Guide: eCommerce.",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 0.0
+    },
+    {
+      "query_sentence": "Congressional Research Service (2021).",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Supply Chain Bottlenecks at U.S. Ports (IN11800).",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "USDA Economic Research Service (2021).",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "U.S. International Trade Administration (2021).",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "India Country Commercial Guide: eCommerce.",
+      "source": "sub_03.pdf",
+      "cosine": 1.0,
+      "window_cosine": 0.0
+    },
+    {
+      "query_sentence": "Congressional Research Service (2021).",
+      "source": "sub_06.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Supply Chain Bottlenecks at U.S. Ports (IN11800).",
+      "source": "sub_06.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    }
+  ],
+  "ai_assessment": {
+    "band": "LOW",
+    "tokens_scored": 879,
+    "classifier_score": 0.0015,
+    "zero_shot_criterion": -0.981,
+    "zero_shot_prob": 0.2966,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": null,
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "129-word matched passage and overall 20.6% >= 15%"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "n_pages": 4,
+    "removed_header_footer_lines": 8,
+    "extractor": "pdfminer.six+pypdfium2"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "53bff280d19fbdf0b95b8da49e375cd8f4a90ca8af3f1d93624c2edddb5ba7b4",
+    "extractor": "pdfminer.six+pypdfium2"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "document_id": "pitch_03.mp4",
+  "total_integrity_risk": "UNABLE_TO_ASSESS",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "Not assessed: audio track is silent (peak -200.0 dBFS).",
+  "status": "failed",
+  "file_type": "audio",
+  "overall_match_percentage": 0.0,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 0,
+    "assessable": 0,
+    "matched": 0
+  },
+  "breakdown_by_label": {},
+  "suspect_matches": [],
+  "ai_assessment": null,
+  "risk_rationale": [
+    "could not be processed: SILENT_AUDIO"
+  ],
+  "flags": [],
+  "issues": [
+    {
+      "code": "SILENT_AUDIO",
+      "severity": "error",
+      "message": "audio track is silent (peak -200.0 dBFS)"
+    }
+  ],
+  "processing": {
+    "duration": 15.04,
+    "speech_seconds": 0.0,
+    "extractor": "faster-whisper"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "ac3181f3bf2097e94b14ba8598e44e3af44257d6040266501c37ae42e3f9f4aa",
+    "extractor": "faster-whisper"
+  }
+}

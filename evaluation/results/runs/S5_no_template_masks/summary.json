@@ -1,0 +1,342 @@
+{
+  "documents": [
+    {
+      "document_id": "pitch_01.mp4",
+      "risk": "HIGH",
+      "peer_pct": 100.0,
+      "external_pct": 0.0,
+      "overall_pct": 100.0,
+      "ai_probability": 15.0,
+      "ai_band": "INSUFFICIENT_TEXT",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "pitch_02.mp4",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 25.0,
+      "ai_band": "INSUFFICIENT_TEXT",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "pitch_03.mp4",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "SILENT_AUDIO"
+      ]
+    },
+    {
+      "document_id": "sub_01.pdf",
+      "risk": "HIGH",
+      "peer_pct": 94.4,
+      "external_pct": 0.0,
+      "overall_pct": 94.4,
+      "ai_probability": 15.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_02.pdf",
+      "risk": "HIGH",
+      "peer_pct": 30.7,
+      "external_pct": 0.0,
+      "overall_pct": 30.7,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_03.pdf",
+      "risk": "HIGH",
+      "peer_pct": 35.2,
+      "external_pct": 0.0,
+      "overall_pct": 35.2,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_04.pdf",
+      "risk": "HIGH",
+      "peer_pct": 20.6,
+      "external_pct": 0.0,
+      "overall_pct": 20.6,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_05.pdf",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "EMPTY_FILE"
+      ]
+    },
+    {
+      "document_id": "sub_06.pdf",
+      "risk": "HIGH",
+      "peer_pct": 16.7,
+      "external_pct": 0.0,
+      "overall_pct": 16.7,
+      "ai_probability": 5.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_07.docx",
+      "risk": "HIGH",
+      "peer_pct": 49.1,
+      "external_pct": 0.0,
+      "overall_pct": 49.1,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_08.docx",
+      "risk": "HIGH",
+      "peer_pct": 51.3,
+      "external_pct": 0.0,
+      "overall_pct": 51.3,
+      "ai_probability": 5.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_09.docx",
+      "risk": "HIGH",
+      "peer_pct": 22.2,
+      "external_pct": 0.0,
+      "overall_pct": 22.2,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_10.docx",
+      "risk": "HIGH",
+      "peer_pct": 21.8,
+      "external_pct": 0.0,
+      "overall_pct": 21.8,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_11.docx",
+      "risk": "HIGH",
+      "peer_pct": 19.4,
+      "external_pct": 20.2,
+      "overall_pct": 39.6,
+      "ai_probability": 25.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_12.docx",
+      "risk": "HIGH",
+      "peer_pct": 94.4,
+      "external_pct": 0.0,
+      "overall_pct": 94.4,
+      "ai_probability": 15.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    }
+  ],
+  "risk_counts": {
+    "HIGH": 12,
+    "LOW": 1,
+    "UNABLE_TO_ASSESS": 2
+  },
+  "similarity_matrix": {
+    "pitch_01.mp4": {
+      "sub_03.pdf": 100.0
+    },
+    "pitch_02.mp4": {},
+    "sub_01.pdf": {
+      "sub_02.pdf": 39.8,
+      "sub_03.pdf": 23.0,
+      "sub_04.pdf": 23.0,
+      "sub_06.pdf": 23.0,
+      "sub_09.docx": 23.0,
+      "sub_10.docx": 23.0,
+      "sub_11.docx": 23.0,
+      "sub_12.docx": 94.4
+    },
+    "sub_02.pdf": {
+      "sub_01.pdf": 30.7,
+      "sub_03.pdf": 17.8,
+      "sub_04.pdf": 17.8,
+      "sub_06.pdf": 17.8,
+      "sub_09.docx": 17.8,
+      "sub_10.docx": 17.8,
+      "sub_11.docx": 17.8,
+      "sub_12.docx": 30.7
+    },
+    "sub_03.pdf": {
+      "sub_01.pdf": 23.5,
+      "sub_02.pdf": 23.5,
+      "sub_04.pdf": 23.5,
+      "sub_06.pdf": 23.5,
+      "sub_09.docx": 23.5,
+      "sub_10.docx": 23.5,
+      "sub_11.docx": 23.5,
+      "sub_12.docx": 23.5,
+      "pitch_01.mp4": 11.7
+    },
+    "sub_04.pdf": {
+      "sub_01.pdf": 20.6,
+      "sub_02.pdf": 20.6,
+      "sub_03.pdf": 20.6,
+      "sub_06.pdf": 20.6,
+      "sub_09.docx": 20.6,
+      "sub_10.docx": 20.6,
+      "sub_11.docx": 20.6,
+      "sub_12.docx": 20.6
+    },
+    "sub_06.pdf": {
+      "sub_01.pdf": 16.7,
+      "sub_02.pdf": 16.7,
+      "sub_03.pdf": 16.7,
+      "sub_04.pdf": 16.7,
+      "sub_09.docx": 16.7,
+      "sub_10.docx": 16.7,
+      "sub_11.docx": 16.7,
+      "sub_12.docx": 16.7
+    },
+    "sub_07.docx": {
+      "sub_08.docx": 49.1
+    },
+    "sub_08.docx": {
+      "sub_07.docx": 51.3
+    },
+    "sub_09.docx": {
+      "sub_01.pdf": 22.2,
+      "sub_02.pdf": 22.2,
+      "sub_03.pdf": 22.2,
+      "sub_04.pdf": 22.2,
+      "sub_06.pdf": 22.2,
+      "sub_10.docx": 22.2,
+      "sub_11.docx": 22.2,
+      "sub_12.docx": 22.2
+    },
+    "sub_10.docx": {
+      "sub_01.pdf": 21.8,
+      "sub_02.pdf": 21.8,
+      "sub_03.pdf": 21.8,
+      "sub_04.pdf": 21.8,
+      "sub_06.pdf": 21.8,
+      "sub_09.docx": 21.8,
+      "sub_11.docx": 21.8,
+      "sub_12.docx": 21.8
+    },
+    "sub_11.docx": {
+      "sub_01.pdf": 19.4,
+      "sub_02.pdf": 19.4,
+      "sub_03.pdf": 19.4,
+      "sub_04.pdf": 19.4,
+      "sub_06.pdf": 19.4,
+      "sub_09.docx": 19.4,
+      "sub_10.docx": 19.4,
+      "sub_12.docx": 19.4
+    },
+    "sub_12.docx": {
+      "sub_01.pdf": 94.4,
+      "sub_02.pdf": 39.8,
+      "sub_03.pdf": 23.0,
+      "sub_04.pdf": 23.0,
+      "sub_06.pdf": 23.0,
+      "sub_09.docx": 23.0,
+      "sub_10.docx": 23.0,
+      "sub_11.docx": 23.0
+    }
+  },
+  "clusters": [
+    [
+      "pitch_01.mp4",
+      "sub_01.pdf",
+      "sub_02.pdf",
+      "sub_03.pdf",
+      "sub_04.pdf",
+      "sub_06.pdf",
+      "sub_09.docx",
+      "sub_10.docx",
+      "sub_11.docx",
+      "sub_12.docx"
+    ],
+    [
+      "sub_07.docx",
+      "sub_08.docx"
+    ]
+  ],
+  "shared_passages": [],
+  "skipped_files": [],
+  "run": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "documents": 15,
+    "elapsed_s": 97.2,
+    "template_files": [],
+    "reference_docs": 47,
+    "web": null
+  }
+}

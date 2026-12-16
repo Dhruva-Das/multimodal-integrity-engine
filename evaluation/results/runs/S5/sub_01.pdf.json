@@ -1,0 +1,205 @@
+{
+  "document_id": "sub_01.pdf",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 98.2,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 20.0
+  },
+  "peer_matches": [
+    {
+      "matched_file": "sub_12.docx",
+      "similarity_score": 1.0,
+      "query_passage": "The agricultural sector reform measures that led to recent farmer protests came via three bills passed out of Parliament in September 2020. Prime Minister Modi called the development \"a watershed moment in the history of Indian agriculture\" that \"will ensure a complete transformation of the agriculture sector as well as empower crores [tens of millions] of farmers. A key effect of the  legislation would be the removal of existing restrictions on the marketing of farm products to allow farmers to negotiate directly with private buyers. Government officials contend that the legislation will increase both agricultural production and farmer incomes. According to the  … \"The reforms will accelerate agricultural growth through private sector investment in building agricultural infrastructure and supply chains for Indian farm produce in national and global markets, create employment opportunities and strengthen the economy. Upon passage of the legislation, India's Agriculture Minister said, \"Farmers will now have freedom for direct marketing of their produce and will be able to get better prices, MSP procurement system will continue, consumers India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains. The Indian government insists that the new laws will increase competition, attract private investment, and boost farmer incomes, thus benefitting a \"silent majority\" of hundreds of millions of farmers. Independent analysts have called for reforms in India's agricultural system, including reforms similar to those currently being implemented. One U.S.-based observer opined, \"Farmers will reap the benefits of Modi's reforms\" through \"a jolt of market-friendly common sense. The leader of the New Delhi-based U.S.-India Strategic Partnership Forum said the new laws will enable farmers to reach out directly to American multinational firms such as Amazon and Walmart,  providing them more choices and allowing them to become part of global supply chains. However, some pro-reform economists have given mixed reviews, saying a \"piecemeal approach\" that changes the market system but does not address broader agricultural issues such as land use is unlikely be effective. Others contend that deregulating commodity markets to allow more private investment will not work in the absence of targeted public investment.",
+      "matched_passage": "The agricultural sector reform measures that led to recent farmer protests came via three bills passed out of Parliament in September 2020. Prime Minister Modi called the development \"a watershed moment in the history of Indian agriculture\" that \"will ensure a complete transformation of the agriculture sector as well as empower crores [tens of millions] of farmers. A key effect of the  legislation would be the removal of existing restrictions on the marketing of farm products to allow farmers to negotiate directly with private buyers. Government officials contend that the legislation will increase both agricultural production and farmer incomes. According to the  … \"The reforms will accelerate agricultural growth through private sector investment in building agricultural infrastructure and supply chains for Indian farm produce in national and global markets, create employment opportunities and strengthen the economy. Upon passage of the legislation, India's Agriculture Minister said, \"Farmers will now have freedom for direct marketing of their produce and will be able to get better prices, MSP procurement system will continue, consumers India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains. The Indian government insists that the new laws will increase competition, attract private investment, and boost farmer incomes, thus benefitting a \"silent majority\" of hundreds of millions of farmers. Independent analysts have called for reforms in India's agricultural system, including reforms similar to those currently being implemented. One U.S.-based observer opined, \"Farmers will reap the benefits of Modi's reforms\" through \"a jolt of market-friendly common sense. The leader of the New Delhi-based U.S.-India Strategic Partnership Forum said the new laws will enable farmers to reach out directly to American multinational firms such as Amazon and Walmart,  providing them more choices and allowing them to become part of global supply chains. However, some pro-reform economists have given mixed reviews, saying a \"piecemeal approach\" that changes the market system but does not address broader agricultural issues such as land use is unlikely be effective. Others contend that deregulating commodity markets to allow more private investment will not work in the absence of targeted public investment.",
+      "location": {
+        "query_page": 2,
+        "query_paragraph": 1,
+        "query_lines": [
+          1,
+          32
+        ],
+        "matched_page": 2,
+        "matched_paragraph": 7
+      },
+      "match_id": "M-sub_01.pdf-01",
+      "match_type": "VERBATIM",
+      "words": 434,
+      "reordered": false,
+      "chunk_similarity": 1.0,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          32
+        ],
+        "display": "p.2 ¶1 l.1–32"
+      },
+      "matched_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "explicit",
+        "paragraph": 7,
+        "display": "p.2 ¶7–9"
+      },
+      "reason": "434-word passage copied word for word from sub_12.docx: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**The agricultural sector reform measures that led to recent farmer protests came via three bills passed out of Parliament in September 2020. Prime Minister Modi called the development \"a watershed moment in the history of Indian agriculture\" that \"will ensure a complete transformation of the agriculture sector as well as empower crores [tens of millions] of farmers. A key effect of the legislation would be the removal of existing restrictions on the marketing of farm products to allow farmers to negotiate directly with private buyers. Government officials contend that the legislation will increase both agricultural production and farmer incomes. According to the … \"The reforms will accelerate agricultural growth through private sector investment in building agricultural infrastructure and supply chains for Indian farm produce in national and global markets, create employment opportunities and strengthen the economy. Upon passage of the legislation, India's Agriculture Minister said, \"Farmers will now have freedom for direct marketing of their produce and will be able to get better prices, MSP procurement system will continue, consumers India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains. The Indian government insists that the new laws will increase competition, attract private investment, and boost farmer incomes, thus benefitting a \"silent majority\" of hundreds of millions of farmers. Independent analysts have called for reforms in India's agricultural system, including reforms similar to those currently being implemented. One U.S.-based observer opined, \"Farmers will reap the benefits of Modi's reforms\" through \"a jolt of market-friendly common sense. The leader of the New Delhi-based U.S.-India Strategic Partnership Forum said the new laws will enable farmers to reach out directly to American multinational firms such as Amazon and Walmart, providing them more choices and allowing them to become part of global supply chains. However, some pro-reform economists have given mixed reviews, saying a \"piecemeal approach\" that changes the market system but does not address broader agricultural issues such as land use is unlikely be effective. Others contend that deregulating commodity markets to allow more private investment will not work in the absence of targeted public investment.**",
+        "matched": "**The agricultural sector reform measures that led to recent farmer protests came via three bills passed out of Parliament in September 2020. Prime Minister Modi called the development \"a watershed moment in the history of Indian agriculture\" that \"will ensure a complete transformation of the agriculture sector as well as empower crores [tens of millions] of farmers. A key effect of the legislation would be the removal of existing restrictions on the marketing of farm products to allow farmers to negotiate directly with private buyers. Government officials contend that the legislation will increase both agricultural production and farmer incomes. According to the … \"The reforms will accelerate agricultural growth through private sector investment in building agricultural infrastructure and supply chains for Indian farm produce in national and global markets, create employment opportunities and strengthen the economy. Upon passage of the legislation, India's Agriculture Minister said, \"Farmers will now have freedom for direct marketing of their produce and will be able to get better prices, MSP procurement system will continue, consumers India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains. The Indian government insists that the new laws will increase competition, attract private investment, and boost farmer incomes, thus benefitting a \"silent majority\" of hundreds of millions of farmers. Independent analysts have called for reforms in India's agricultural system, including reforms similar to those currently being implemented. One U.S.-based observer opined, \"Farmers will reap the benefits of Modi's reforms\" through \"a jolt of market-friendly common sense. The leader of the New Delhi-based U.S.-India Strategic Partnership Forum said the new laws will enable farmers to reach out directly to American multinational firms such as Amazon and Walmart, providing them more choices and allowing them to become part of global supply chains. However, some pro-reform economists have given mixed reviews, saying a \"piecemeal approach\" that changes the market system but does not address broader agricultural issues such as land use is unlikely be effective. Others contend that deregulating commodity markets to allow more private investment will not work in the absence of targeted public investment.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_02.pdf"
+      ],
+      "modality_pair": "pdf→docx"
+    },
+    {
+      "matched_file": "sub_02.pdf",
+      "similarity_score": 1.0,
+      "query_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "matched_passage": "India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "location": {
+        "query_page": 2,
+        "query_paragraph": 2,
+        "query_lines": [
+          14,
+          20
+        ],
+        "matched_page": 3,
+        "matched_paragraph": 1,
+        "matched_lines": [
+          1,
+          7
+        ]
+      },
+      "match_id": "M-sub_01.pdf-02",
+      "match_type": "VERBATIM",
+      "words": 102,
+      "reordered": false,
+      "chunk_similarity": 0.75,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 2,
+        "page_end": 2,
+        "page_source": "pdf",
+        "paragraph": 2,
+        "lines": [
+          14,
+          20
+        ],
+        "display": "p.2 ¶2 l.14–20"
+      },
+      "matched_location": {
+        "page_start": 3,
+        "page_end": 3,
+        "page_source": "pdf",
+        "paragraph": 1,
+        "lines": [
+          1,
+          7
+        ],
+        "display": "p.3 ¶1 l.1–7"
+      },
+      "reason": "102-word passage copied word for word from sub_02.pdf: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**",
+        "matched": "**India's 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [
+        "sub_12.docx"
+      ],
+      "modality_pair": "pdf→pdf"
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "98.2% of this document's assessable text (434 of 442 words) matches other sources (peer 98.2%, external 0.0%). Main sources: sub_12.docx (434 words), sub_02.pdf (102 words). Largest overlap: p.2 ¶1 l.1–32 matches p.2 ¶7–9 in sub_12.docx (copied word for word). 27.3% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict HIGH: overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.",
+  "status": "ok",
+  "file_type": "pdf",
+  "overall_match_percentage": 98.2,
+  "excluded": {
+    "excluded_percentage": 27.3,
+    "template": 166
+  },
+  "word_counts": {
+    "total": 608,
+    "assessable": 442,
+    "matched": 434
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 98.2
+  },
+  "suspect_matches": [
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_02.pdf",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Upon passage of the legislation, India's Agriculture Minister said, \"Farmers will now have freedom for direct marketing of their produce and will be able to get better prices, MSP procurement system will continue, consumers",
+      "source": "sub_02.pdf",
+      "cosine": 0.5938,
+      "window_cosine": 0.9098
+    },
+    {
+      "query_sentence": "Amber Waves.",
+      "source": "sub_12.docx",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    },
+    {
+      "query_sentence": "Ministry of Agriculture and Farmers Welfare, ",
+      "source": "sub_12.docx",
+      "cosine": 1.0,
+      "window_cosine": 1.0
+    }
+  ],
+  "ai_assessment": {
+    "band": "INCONCLUSIVE",
+    "tokens_scored": 543,
+    "classifier_score": 0.002,
+    "zero_shot_criterion": -0.201,
+    "zero_shot_prob": 0.4381,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": "the classifier (0.00) and the zero-shot test (0.44) disagree, so no verdict is given",
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 98.2% >= 35%",
+    "434-word matched passage and overall 98.2% >= 15%"
+  ],
+  "flags": [
+    "RING_MEMBER"
+  ],
+  "issues": [],
+  "processing": {
+    "n_pages": 2,
+    "extractor": "pdfminer.six+pypdfium2"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "f0fb7a043e3383d2dcd76adf899496b1baf8b2362106b9d0aab2800772c21b52",
+    "extractor": "pdfminer.six+pypdfium2"
+  }
+}

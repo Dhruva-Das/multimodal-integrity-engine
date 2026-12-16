@@ -1,0 +1,60 @@
+{
+  "documents": [
+    {
+      "document_id": "sub_07.docx",
+      "risk": "HIGH",
+      "peer_pct": 49.1,
+      "external_pct": 0.0,
+      "overall_pct": 49.1,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    },
+    {
+      "document_id": "sub_08.docx",
+      "risk": "HIGH",
+      "peer_pct": 51.3,
+      "external_pct": 0.0,
+      "overall_pct": 51.3,
+      "ai_probability": 5.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    }
+  ],
+  "risk_counts": {
+    "HIGH": 2
+  },
+  "similarity_matrix": {
+    "sub_07.docx": {
+      "sub_08.docx": 49.1
+    },
+    "sub_08.docx": {
+      "sub_07.docx": 51.3
+    }
+  },
+  "clusters": [
+    [
+      "sub_07.docx",
+      "sub_08.docx"
+    ]
+  ],
+  "shared_passages": [],
+  "skipped_files": [],
+  "run": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "documents": 2,
+    "elapsed_s": 21.1,
+    "template_files": [],
+    "reference_docs": 47,
+    "web": null
+  }
+}

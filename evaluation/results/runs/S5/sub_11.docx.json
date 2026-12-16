@@ -1,0 +1,152 @@
+{
+  "document_id": "sub_11.docx",
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 26.2,
+    "ai_generated_probability": 20.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "matched_file": "Dark store",
+      "similarity_score": 1.0,
+      "query_passage": "In January 2022, the city of Amsterdam froze the opening of new dark stores because of noise and increased scooter traffic near these stores. The appearance of the stores was also deemed undesirable. In May 2022, New York City began cracking down on dark stores that violated zoning laws by operating as warehouses in retail areas, requiring businesses to allow in-store shopping or relocate to areas of the city zoned for manufacturing.",
+      "matched_passage": "In January 2022, the city of Amsterdam froze the opening of new dark stores because of noise and increased scooter traffic near these stores. The appearance of the stores was also deemed undesirable. In May 2022, New York City began cracking down on dark stores that violated zoning laws by operating as warehouses in retail areas, requiring businesses to allow in-store shopping or relocate to areas of the city zoned for manufacturing.",
+      "location": {
+        "query_page": 4,
+        "query_paragraph": 8,
+        "matched_paragraph": 16
+      },
+      "match_id": "M-sub_11.docx-01",
+      "match_type": "VERBATIM",
+      "words": 72,
+      "reordered": false,
+      "chunk_similarity": 0.73,
+      "lexical": {
+        "containment_3gram": 1.0,
+        "jaccard": 1.0,
+        "levenshtein_ratio": 1.0
+      },
+      "query_location": {
+        "page_start": 4,
+        "page_end": 4,
+        "page_source": "explicit",
+        "paragraph": 8,
+        "display": "p.4 ¶8"
+      },
+      "matched_location": {
+        "paragraph": 16,
+        "heading_path": [
+          "Dark store"
+        ],
+        "display": "¶16"
+      },
+      "reason": "72-word passage copied word for word from Dark store: 100% of its word 3-grams appear in the source.",
+      "highlights": {
+        "query": "**In January 2022, the city of Amsterdam froze the opening of new dark stores because of noise and increased scooter traffic near these stores. The appearance of the stores was also deemed undesirable. In May 2022, New York City began cracking down on dark stores that violated zoning laws by operating as warehouses in retail areas, requiring businesses to allow in-store shopping or relocate to areas of the city zoned for manufacturing.**",
+        "matched": "**In January 2022, the city of Amsterdam froze the opening of new dark stores because of noise and increased scooter traffic near these stores. The appearance of the stores was also deemed undesirable. In May 2022, New York City began cracking down on dark stores that violated zoning laws by operating as warehouses in retail areas, requiring businesses to allow in-store shopping or relocate to areas of the city zoned for manufacturing.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "source_url": "https://en.wikipedia.org/wiki/Dark_store",
+      "source_id": "kb:wikipedia/Dark_store.txt"
+    },
+    {
+      "matched_file": "Reforming the U.S. Postal Service: Background and Issues for Congress (R44603)",
+      "similarity_score": 0.91,
+      "query_passage": "Between 2008 to 2020 , totail mails volume has decreased from 203 billion to 129.2 billion pieces, or there is a drop of 73.5 billion. During the same time, where shipping and packaging double from 3 billion to 7 billion in 2020. While the package mail represts a samll postion of total mail volumes, it reuires larger facilities , specialized equiment and manual works compared to large automated procress of sorting/arranging the letter mail.",
+      "matched_passage": "Between 2008 and 2020, total mail volume decreased from 202.7 billion to 129.2 billion pieces, or a drop of 73.5 billion pieces. During the same period, however, shipping and package volume more than doubled, from 3.3 billion pieces in 2008 to 7.3 billion pieces in 2020. While package mail represents a small portion of total mail volumes, it requires larger facilities, specialized equipment, and more manual work compared to the largely automated process of sorting letter mail.",
+      "location": {
+        "query_page": 6,
+        "query_paragraph": 11,
+        "matched_paragraph": 3
+      },
+      "match_id": "M-sub_11.docx-02",
+      "match_type": "PARAPHRASE",
+      "words": 74,
+      "reordered": false,
+      "chunk_similarity": 0.71,
+      "lexical": {
+        "containment_3gram": 0.18,
+        "jaccard": 0.49,
+        "levenshtein_ratio": 0.75
+      },
+      "query_location": {
+        "page_start": 6,
+        "page_end": 6,
+        "page_source": "explicit",
+        "paragraph": 11,
+        "display": "p.6 ¶11"
+      },
+      "matched_location": {
+        "paragraph": 3,
+        "heading_path": [
+          "Reforming the U.S. Postal Service: Background and Issues for Congress (R44603)"
+        ],
+        "display": "¶3"
+      },
+      "reason": "74-word passage paraphrased from Reforming the U.S. Postal Service: Background and Issues for Congress (R44603): meaning matches (cosine 0.91) while word overlap is low (Jaccard 0.49, Levenshtein 0.75).",
+      "highlights": {
+        "query": "**Between 2008** to **2020** , totail mails **volume** has **decreased from** 203 **billion to 129.2 billion pieces, or** there is **a drop of 73.5 billion.** **During the same** time, where **shipping and** packaging double **from** 3 **billion** **to** 7 **billion** **in 2020. While** the **package mail** represts **a** samll postion **of total mail volumes, it** reuires **larger facilities** , **specialized** equiment **and** **manual** works **compared to** large **automated** procress **of** sorting/arranging the **letter mail.**",
+        "matched": "**Between 2008** ~~and~~ → to **2020,** ~~total mail~~ → , totail mails **volume** **decreased from** ~~202.7~~ → 203 **billion to 129.2 billion pieces, or** **a drop of 73.5 billion** pieces. **During the same** ~~period, however,~~ → time, where **shipping and** ~~package volume more than doubled,~~ → packaging double **from** ~~3.3~~ → 3 **billion** pieces in 2008 **to** ~~7.3~~ → 7 **billion** pieces **in 2020. While** **package mail** ~~represents~~ → represts **a** ~~small portion~~ → samll postion **of total mail volumes, it** ~~requires~~ → reuires **larger facilities,** **specialized** ~~equipment,~~ → equiment **and** more **manual** ~~work~~ → works **compared to** ~~the largely~~ → large **automated** ~~process~~ → procress **of** ~~sorting~~ → sorting/arranging the **letter mail.**"
+      },
+      "direction": "undetermined",
+      "also_matches": [],
+      "source_url": "https://www.everycrsreport.com/reports/R44603.html",
+      "source_id": "kb:case_sources/CS1_crs_postal_parcels_2022.md"
+    }
+  ],
+  "explanations": "26.2% of this document's assessable text (146 of 557 words) matches other sources (peer 0.0%, external 26.2%). Main sources: Reforming the U.S. Postal Service: Background and Issues for Congress (R44603) (74 words), Dark store (72 words). Largest overlap: p.4 ¶8 matches ¶16 in Dark store (copied word for word). 23.0% of the text was excluded as template. AI-generation likelihood 20% (low); advisory only. Verdict MEDIUM: overall match 26.2% >= 10%; 74-word matched passage >= 40.",
+  "status": "ok",
+  "file_type": "docx",
+  "overall_match_percentage": 26.2,
+  "excluded": {
+    "excluded_percentage": 23.0,
+    "template": 166
+  },
+  "word_counts": {
+    "total": 723,
+    "assessable": 557,
+    "matched": 146
+  },
+  "breakdown_by_label": {
+    "VERBATIM": 12.9,
+    "PARAPHRASE": 13.3
+  },
+  "suspect_matches": [],
+  "ai_assessment": {
+    "band": "LOW",
+    "tokens_scored": 727,
+    "classifier_score": 0.0246,
+    "zero_shot_criterion": -1.079,
+    "zero_shot_prob": 0.2809,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": null,
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 26.2% >= 10%",
+    "74-word matched passage >= 40"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "n_pages": 7,
+    "page_source": "explicit",
+    "extractor": "lxml-docx-walker"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "8780622be7ef2d9899cab30346c4dcc395f08fe03e6591fc64b68b2378f49935",
+    "extractor": "lxml-docx-walker"
+  }
+}

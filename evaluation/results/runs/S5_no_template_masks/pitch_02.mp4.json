@@ -1,0 +1,62 @@
+{
+  "document_id": "pitch_02.mp4",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 25.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "0.0% of this document's assessable text (0 of 52 words) matches other sources (peer 0.0%, external 0.0%). AI-generation likelihood 25% (insufficient_text); advisory only. Verdict LOW: overall match 0.0%, no passage >= 40 words.",
+  "status": "ok",
+  "file_type": "audio",
+  "overall_match_percentage": 0.0,
+  "excluded": {
+    "excluded_percentage": 0.0
+  },
+  "word_counts": {
+    "total": 52,
+    "assessable": 52,
+    "matched": 0
+  },
+  "breakdown_by_label": {},
+  "suspect_matches": [],
+  "ai_assessment": {
+    "band": "INSUFFICIENT_TEXT",
+    "tokens_scored": 72,
+    "classifier_score": 0.0104,
+    "zero_shot_criterion": -0.331,
+    "zero_shot_prob": 0.4131,
+    "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
+    "note": "72 tokens is too short for a reliable verdict; score shown for reference",
+    "caveats": [
+      "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
+      "Text from the newest models, or text run through paraphrasing tools, is often missed.",
+      "Treat this as a prompt for review, never as evidence on its own."
+    ]
+  },
+  "risk_rationale": [
+    "overall match 0.0%, no passage >= 40 words"
+  ],
+  "flags": [],
+  "issues": [],
+  "processing": {
+    "duration": 25.43,
+    "language": "en",
+    "speech_seconds": 25.25,
+    "asr_mean_logprob": -0.188,
+    "asr_low_confidence": false,
+    "asr_filtered_frac": 0.0,
+    "extractor": "faster-whisper/small"
+  },
+  "manifest": {
+    "engine_version": "0.1.0",
+    "config_hash": "91a96b0ecb44",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "file_sha256": "f10be7d75d9a3993979d21a23253abe18c7a98a123f0b1f82dc5cf24c6df896c",
+    "extractor": "faster-whisper/small"
+  }
+}

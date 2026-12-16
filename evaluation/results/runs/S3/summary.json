@@ -1,0 +1,68 @@
+{
+  "documents": [
+    {
+      "document_id": "pitch_03.mp4",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "SILENT_AUDIO"
+      ]
+    },
+    {
+      "document_id": "sub_05.pdf",
+      "risk": "UNABLE_TO_ASSESS",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": null,
+      "ai_band": null,
+      "excluded_pct": 0.0,
+      "status": "failed",
+      "flags": [],
+      "issues": [
+        "EMPTY_FILE"
+      ]
+    },
+    {
+      "document_id": "sub_09.docx",
+      "risk": "LOW",
+      "peer_pct": 0.0,
+      "external_pct": 0.0,
+      "overall_pct": 0.0,
+      "ai_probability": 10.0,
+      "ai_band": "LOW",
+      "excluded_pct": 0.0,
+      "status": "ok",
+      "flags": [],
+      "issues": []
+    }
+  ],
+  "risk_counts": {
+    "UNABLE_TO_ASSESS": 2,
+    "LOW": 1
+  },
+  "similarity_matrix": {
+    "sub_09.docx": {}
+  },
+  "clusters": [],
+  "shared_passages": [],
+  "skipped_files": [],
+  "run": {
+    "engine_version": "0.1.0",
+    "config_hash": "5461ea6fdad9",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2",
+    "ai_model": "tabularisai/ai-text-detection",
+    "documents": 3,
+    "elapsed_s": 22.4,
+    "template_files": [],
+    "reference_docs": 47,
+    "web": null
+  }
+}
