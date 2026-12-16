@@ -1,26 +1,26 @@
 {
   "combined": {
     "w": [
-      0.265682,
-      0.610932
+      0.276574,
+      0.611242
     ],
-    "b": 0.102455,
+    "b": 0.309914,
     "features": [
       "logit(classifier)",
       "zero_shot_criterion"
     ]
   },
   "zero_shot": {
-    "w": 0.765295,
-    "b": -0.129628
+    "w": 0.787998,
+    "b": -0.090347
   },
   "meta": {
     "n": 70,
     "positives": 35,
     "classifier": "tabularisai/ai-text-detection",
     "zero_shot_model": "Qwen/Qwen2.5-0.5B",
-    "classifier_only_auroc": 0.951,
-    "zero_shot_only_auroc": 0.847,
-    "combined_cv_auroc": 0.962
+    "classifier_only_auroc": 0.959,
+    "zero_shot_only_auroc": 0.86,
+    "combined_cv_auroc": 0.984
   }
 }
