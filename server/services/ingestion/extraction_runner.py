@@ -196,6 +196,11 @@ def extract_all(
 
     doc_jobs = [j for j in jobs if j[1].kind is not FileKind.MEDIA]
     media_jobs = [j for j in jobs if j[1].kind is FileKind.MEDIA]
+    if media_jobs:
+        # fetch the Whisper model here, so a first-run download can't eat a worker's timeout
+        from services.ingestion.transcriber import ensure_model_downloaded
+
+        ensure_model_downloaded(cfg.media, fast_asr)
     n_doc_workers = max(1, min(workers, len(doc_jobs), os.cpu_count() or 1))
 
     with (

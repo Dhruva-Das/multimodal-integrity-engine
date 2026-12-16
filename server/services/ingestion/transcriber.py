@@ -72,13 +72,26 @@ def get_model(name: str, device: str, compute_type: str):
         return _MODELS[key]
 
 
-def transcribe(samples: np.ndarray, cfg: MediaConfig, fast: bool = False) -> Transcript:
+def model_name(cfg: MediaConfig, fast: bool) -> tuple[str, str, str]:
     device, compute_type = _device()
     if device == "cuda":
-        name = cfg.asr_model_gpu
-    else:
-        name = cfg.asr_model_cpu_fast if fast else cfg.asr_model_cpu
-        compute_type = cfg.compute_type_cpu
+        return cfg.asr_model_gpu, device, compute_type
+    return (cfg.asr_model_cpu_fast if fast else cfg.asr_model_cpu), device, cfg.compute_type_cpu
+
+
+def ensure_model_downloaded(cfg: MediaConfig, fast: bool = False) -> None:
+    """Download (not load) the Whisper weights in the calling process."""
+    from faster_whisper.utils import download_model
+
+    name, _, _ = model_name(cfg, fast)
+    try:
+        download_model(name, cache_dir=str(settings.MODEL_CACHE_DIR / "whisper"))
+    except Exception as exc:  # offline with a cached model is fine; the worker will say otherwise
+        logger.warning("could not check whisper model %s: %s", name, exc)
+
+
+def transcribe(samples: np.ndarray, cfg: MediaConfig, fast: bool = False) -> Transcript:
+    name, device, compute_type = model_name(cfg, fast)
     model = get_model(name, device, compute_type)
 
     segments_iter, info = model.transcribe(

@@ -11,7 +11,7 @@ from pathlib import Path
 
 from models.document_models import ExtractionResult
 
-CACHE_VERSION = "1"
+CACHE_VERSION = "2"  # bump when extractor output changes (2: OCR)
 
 
 class ExtractCache:

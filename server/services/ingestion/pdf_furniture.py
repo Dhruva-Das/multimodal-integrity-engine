@@ -87,8 +87,12 @@ def remove_furniture(
                 if other[0] == key[0] and fuzz.ratio(key[1], other[1]) >= 90:
                     pages_seen |= candidates[other]
             alt = (
-                len(pages_seen & odd) >= cfg.furniture_min_page_frac * len(odd) >= 2
-                or len(pages_seen & even) >= cfg.furniture_min_page_frac * len(even) >= 2
+                len(odd) >= 2
+                and len(even) >= 2
+                and (
+                    len(pages_seen & odd) >= max(2, cfg.furniture_min_page_frac * len(odd))
+                    or len(pages_seen & even) >= max(2, cfg.furniture_min_page_frac * len(even))
+                )
             )
             if len(pages_seen) >= need or alt:
                 repeated.add(key)
