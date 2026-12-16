@@ -36,7 +36,9 @@ def find_clusters(
         clusters.append(sorted(comp))
     by_id = {d.doc_id: d for d in docs}
     for comp in clusters:
-        if len(comp) >= cfg.ring_min_size:
+        # a ring means members share text with each other, not just one common source:
+        # one PDF copied by two different people is a hub, not a ring
+        if len(comp) >= cfg.ring_min_size and all(len(adj[x] & set(comp)) >= 2 for x in comp):
             for doc_id in comp:
                 by_id[doc_id].flags.add(Flag.RING_MEMBER)
     return clusters
