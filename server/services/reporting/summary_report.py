@@ -5,8 +5,6 @@ from __future__ import annotations
 import csv
 import io
 
-from services.reporting.markdown_report import RISK_ICON
-
 
 def build_summary(
     reports: list[dict],
@@ -59,11 +57,7 @@ def matrix_csv(doc_ids: list[str], matrix: dict[str, dict[str, float]]) -> str:
 def summary_markdown(summary: dict) -> str:
     docs = summary["documents"]
     out = ["# Integrity check summary", ""]
-    out.append(
-        " · ".join(
-            f"{RISK_ICON.get(k, '')} {k}: {v}" for k, v in sorted(summary["risk_counts"].items())
-        )
-    )
+    out.append(" · ".join(f"{k}: {v}" for k, v in sorted(summary["risk_counts"].items())))
     out += [
         "",
         "| Document | Risk | Peer % | External % | Overall % | AI | Excluded % | Notes |",
@@ -77,7 +71,7 @@ def summary_markdown(summary: dict) -> str:
         )
         notes = ", ".join(d["issues"] + d["flags"])
         out.append(
-            f"| {d['document_id']} | {RISK_ICON.get(d['risk'], '')} {d['risk']} | {d['peer_pct']} | "
+            f"| {d['document_id']} | {d['risk']} | {d['peer_pct']} | "
             f"{d['external_pct']} | {d['overall_pct']} | {ai} | {d['excluded_pct']} | {notes} |"
         )
 

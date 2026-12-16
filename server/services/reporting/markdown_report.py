@@ -4,8 +4,6 @@ match with both passages, their locations and highlighted overlap."""
 
 from __future__ import annotations
 
-RISK_ICON = {"HIGH": "🔴", "MEDIUM": "🟠", "LOW": "🟢", "UNABLE_TO_ASSESS": "⚪"}
-LABEL_ICON = {"VERBATIM": "🟥", "NEAR_VERBATIM": "🟧", "PARAPHRASE": "🟨"}
 MAX_CARDS = 10
 
 
@@ -14,10 +12,9 @@ def _cell(text: str) -> str:
 
 
 def _card(n: int, m: dict) -> list[str]:
-    icon = LABEL_ICON.get(m["match_type"], "")
     src_loc = m["matched_location"].get("display", "")
     lines = [
-        f"### {n}. {icon} {m['match_type']} ← {m['matched_file']} {src_loc}".rstrip(),
+        f"### {n}. {m['match_type']} ← {m['matched_file']} {src_loc}".rstrip(),
         "",
         f"> **This document ({m['query_location'].get('display', '')}):** {m['highlights']['query']}",
         ">",
@@ -43,8 +40,7 @@ def build_markdown_report(r: dict) -> str:
         else f"n/a ({ai.get('band', 'n/a').lower()})"
     )
     out = [
-        f"# {r['document_id']}: integrity risk {RISK_ICON.get(r['total_integrity_risk'], '')} "
-        f"{r['total_integrity_risk']}",
+        f"# {r['document_id']}: integrity risk {r['total_integrity_risk']}",
         "",
         f"Peer {s['peer_similarity_percentage']}% · External {s['external_similarity_percentage']}% · "
         f"AI {ai_txt} · Excluded {r['excluded']['excluded_percentage']}%",
@@ -65,7 +61,7 @@ def build_markdown_report(r: dict) -> str:
         ]
         for n, m in enumerate(matches, start=1):
             out.append(
-                f"| {n} | {LABEL_ICON.get(m['match_type'], '')} {m['match_type']} | "
+                f"| {n} | {m['match_type']} | "
                 f"{_cell(m['matched_file'])} | {_cell(m['query_location'].get('display', ''))} → "
                 f"{_cell(m['matched_location'].get('display', ''))} | {m['similarity_score']:.2f} / "
                 f"{m['lexical']['containment_3gram']:.2f} | {m['words']} |"
