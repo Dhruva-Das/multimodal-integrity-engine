@@ -109,6 +109,24 @@ def _post_extraction_flags(docs: list[Document]) -> None:
             )
 
 
+def _apply_submitters(docs: list[Document], input_dir: Path) -> None:
+    """Optional submitters.csv (file,submitter_id): files from the same team are never
+    matched against each other (e.g. a team's own report and its pitch video)."""
+    path = input_dir / "submitters.csv"
+    if not path.exists():
+        return
+    import csv
+
+    with open(path, newline="", encoding="utf-8") as f:
+        mapping = {
+            row["file"].strip(): row["submitter_id"].strip()
+            for row in csv.DictReader(f)
+            if row.get("file") and row.get("submitter_id")
+        }
+    for d in docs:
+        d.submitter_id = mapping.get(d.doc_id) or mapping.get(d.file_name)
+
+
 def _template_sentences(paths: list[Path], cfg: EngineConfig) -> list:
     """Sentences of organiser-supplied template files (PDF, DOCX or plain text)."""
     from models.enums import FileKind
@@ -172,6 +190,7 @@ def run_pipeline(opts: RunOptions) -> BatchResult:
     )
     t = _stage(f"extract ({len(docs)} files)", t)
 
+    _apply_submitters(docs, opts.input_dir)
     for d in docs:
         segment_document(d, cfg.segment, cfg.masks.quote_min_chars)
     _post_extraction_flags(docs)
