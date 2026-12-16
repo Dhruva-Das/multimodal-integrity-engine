@@ -141,11 +141,15 @@ def apply_evidence_minimum(
         sents = queries[q_id].doc.sentences
         counted = [e for e in evs if e.label.counted]
         words_counted = sum(sents[e.query_sid].n_words for e in counted)
+        # short documents (a 10-second clip) can't reach the absolute minimum, so it
+        # scales down to most of what they contain, never below 8 words
+        doc_words = queries[q_id].doc.assessable_words
+        need_pair = max(8, min(cfg.min_pair_words, int(0.6 * doc_words)))
+        need_single = max(8, min(cfg.min_single_verbatim_words, int(0.6 * doc_words)))
         long_verbatim = any(
-            e.label is MatchLabel.VERBATIM
-            and sents[e.query_sid].n_words >= cfg.min_single_verbatim_words
+            e.label is MatchLabel.VERBATIM and sents[e.query_sid].n_words >= need_single
             for e in counted
         )
-        if words_counted >= cfg.min_pair_words or long_verbatim:
+        if words_counted >= need_pair or long_verbatim:
             kept.extend(evs)
     return kept
