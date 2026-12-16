@@ -211,7 +211,8 @@ def run_pipeline(opts: RunOptions) -> BatchResult:
     peer = run_matching(edocs, edocs, encoder, cfg)
     t = _stage("peer matching", t)
 
-    kb_docs, external_info = _external_sources(active, opts, cfg)
+    # nothing assessable (empty folder, only broken files): skip loading the reference corpus
+    kb_docs, external_info = _external_sources(active, opts, cfg) if active else ([], {})
     if kb_docs:
         _prepare(kb_docs, encoder, cfg)
         external = run_matching(
