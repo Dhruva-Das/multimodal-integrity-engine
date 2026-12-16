@@ -1,0 +1,14 @@
+.venv
+.cache
+.env
+.git
+data
+data_raw
+sample_submissions
+evaluation/results
+server/ML_MODELS/*
+!server/ML_MODELS/.gitkeep
+**/__pycache__
+ww.pdf
+*.excalidraw
+diagram_src
