@@ -1,0 +1,43 @@
+# Secrets: never commit API keys (copy .env.example → .env locally)
+.env
+.env.*
+!.env.example
+
+# Assignment brief (third-party document, kept local)
+ww.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Engine caches, models, scratch output
+.cache/
+models/
+data/batches/
+reports_tmp/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Diagram (kept local for now)
+*.excalidraw
+diagram_src/
+
+# Downloaded third-party corpora for evaluation (licences vary; fetch via scripts, never commit)
+data_raw/
+
+# Local env + model cache
+.venv/
+server/ML_MODELS/*
+!server/ML_MODELS/.gitkeep
+data/
