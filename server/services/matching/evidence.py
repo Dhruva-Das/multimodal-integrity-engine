@@ -117,6 +117,8 @@ def downgrade_isolated_paraphrases(
     for e in evidence:
         if e.label is not MatchLabel.PARAPHRASE or e.cos >= cfg.isolated_paraphrase_min_cos:
             continue
+        if e.cross_score is not None and e.cross_score >= cfg.cross_encoder_promote:
+            continue  # confirmed by the cross-encoder
         neighbours = any(
             (e.query_doc, e.source_doc, e.query_sid + d) in counted
             for d in range(-gap, gap + 1)

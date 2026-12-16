@@ -21,6 +21,7 @@ class SentenceEvidence:
     containment: float
     jaccard: float
     lev_ratio: float
+    cross_score: float | None = None
 
     @property
     def strength(self) -> tuple[int, float]:

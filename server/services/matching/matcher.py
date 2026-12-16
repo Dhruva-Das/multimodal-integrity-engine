@@ -19,6 +19,7 @@ from services.matching.evidence import (
     downgrade_isolated_paraphrases,
 )
 from services.matching.passages import build_matches, suspects_by_doc
+from services.matching.verifier import verify_suspects
 from services.representation.encoder import Encoder
 from services.representation.shingle_index import ShingleIndex
 
@@ -45,6 +46,14 @@ def run_matching(
     q_by_id = {q.doc_id: q for q in queries}
     s_by_id = {s.doc_id: s for s in sources}
     evidence = collect_evidence(cands, q_by_id, s_by_id, encoder, th, cfg.lexical)
+    if cfg.evidence.verify:
+        verify_suspects(
+            evidence,
+            q_by_id,
+            s_by_id,
+            cfg.evidence.cross_encoder,
+            cfg.evidence.cross_encoder_promote,
+        )
     evidence = downgrade_isolated_paraphrases(evidence, cfg.evidence)
     evidence = apply_evidence_minimum(evidence, q_by_id, cfg.evidence)
 
