@@ -41,3 +41,6 @@ data_raw/
 server/ML_MODELS/*
 !server/ML_MODELS/.gitkeep
 /data/
+
+# Evaluation output from local runs
+evaluation/results/
