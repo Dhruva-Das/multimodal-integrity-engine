@@ -145,3 +145,49 @@ def test_missing_input_folder_cli(tmp_path):
         text=True,
     )
     assert proc.returncode == 2 and "not found" in proc.stderr
+
+
+@pytest.mark.slow
+def test_single_file_batch_has_no_peers(tmp_path):
+    from services.pipeline import RunOptions, run_pipeline
+
+    src = tmp_path / "in"
+    src.mkdir()
+    d = docx.Document()
+    d.add_paragraph("Our team studied grocery delivery in Indore for three months this year.")
+    d.save(src / "only.docx")
+    result = run_pipeline(
+        RunOptions(
+            input_dir=src,
+            output_dir=tmp_path / "out",
+            workers=0,
+            ai_enabled=False,
+            offline=True,
+            reference_dir=tmp_path / "none",
+            cache_dir=None,
+        )
+    )
+    (report,) = result.reports
+    assert report["scores"]["peer_similarity_percentage"] == 0.0
+    assert report["total_integrity_risk"] == "LOW"
+
+
+def test_empty_folder_cli_exits_cleanly(tmp_path):
+    root = Path(__file__).resolve().parents[1]
+    (tmp_path / "in").mkdir()
+    proc = subprocess.run(
+        [
+            sys.executable,
+            str(root / "run_integrity_check.py"),
+            "--input_dir",
+            str(tmp_path / "in"),
+            "--output_dir",
+            str(tmp_path / "out"),
+            "--offline",
+            "--no-ai",
+            "--no-cache",
+        ],
+        capture_output=True,
+        text=True,
+    )
+    assert proc.returncode == 2 and "no submissions" in proc.stdout
