@@ -513,6 +513,7 @@ def build_manifest(template, copied, spoken, wiki, cs1, sub11_para, pitch02, aut
                 "source": "sub_01.pdf",
                 "query_span": anchors(copied),
                 "source_span": anchors(copied),
+                "text": copied,
                 "words": len(copied.split()),
             },
             {"id": "R2", "type": "exact_copy_full", "query": "sub_12.docx", "source": "sub_01.pdf"},
@@ -530,6 +531,7 @@ def build_manifest(template, copied, spoken, wiki, cs1, sub11_para, pitch02, aut
                 "source": "kb:wikipedia/Dark_store.txt",
                 "query_span": anchors(wiki),
                 "source_span": anchors(wiki),
+                "text": wiki,
                 "words": len(wiki.split()),
             },
             {
@@ -539,6 +541,7 @@ def build_manifest(template, copied, spoken, wiki, cs1, sub11_para, pitch02, aut
                 "source": "kb:case_sources/CS1_crs_postal_parcels_2022.md",
                 "query_span": anchors(" ".join(sub11_para)),
                 "source_span": anchors(cs1),
+                "text": " ".join(sub11_para),
             },
             {
                 "id": "R6",
