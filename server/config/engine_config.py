@@ -39,6 +39,7 @@ class PdfConfig(BaseModel):
     furniture_min_page_frac: float = 0.40
     furniture_min_pages: int = 3
     furniture_max_strip_frac: float = 0.20
+    furniture_min_strip_chars: int = 200
     furniture_max_words: int = 25
 
 
