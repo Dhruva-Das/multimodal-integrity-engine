@@ -107,15 +107,23 @@ def _post_extraction_flags(docs: list[Document]) -> None:
 
 
 def _template_sentences(paths: list[Path], cfg: EngineConfig) -> list:
+    """Sentences of organiser-supplied template files (PDF, DOCX or plain text)."""
+    from models.enums import FileKind
+    from services.external.text_document import document_from_text
+
     sentences = []
     cfg_json = cfg.model_dump(mode="json")
     for path in paths:
         kind = sniff(path)
-        result = run_extractor(str(path), str(kind), cfg_json, False)
-        doc = Document(
-            path.name, path, path.name, "", kind, path.suffix, meta={"units": result.units}
-        )
-        segment_document(doc, cfg.segment)
+        if kind in (FileKind.PDF, FileKind.DOCX):
+            result = run_extractor(str(path), str(kind), cfg_json, False)
+            doc = Document(
+                path.name, path, path.name, "", kind, path.suffix, meta={"units": result.units}
+            )
+            segment_document(doc, cfg.segment)
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
+            doc = document_from_text(path.name, text, {"title": path.name}, cfg.segment)
         sentences += doc.sentences
     return sentences
 
