@@ -7,6 +7,8 @@ paraphrase with shuffled sentences still lines up sentence by sentence.
 
 from __future__ import annotations
 
+import numpy as np
+
 from config.engine_config import EvidenceConfig, LexicalConfig, ModelThresholds
 from models.enums import MatchLabel, Modality, SourceKind
 from models.match_models import SentenceEvidence
@@ -26,6 +28,15 @@ def _lexical(a: str, b: str, audio: bool) -> tuple[float, float, float]:
     return cont, jaccard(set(words(a)), set(words(b))), lev_ratio(a, b)
 
 
+def _neighbour_pairs(src: EmbeddedDoc, t: int) -> list[tuple[int, int]]:
+    sents = src.doc.sentences
+    return [
+        p
+        for p in ((t - 1, t), (t, t + 1))
+        if p[0] >= 0 and p[1] < len(sents) and sents[p[0]].assessable and sents[p[1]].assessable
+    ]
+
+
 def collect_evidence(
     candidates: CandidateMap,
     queries: dict[str, EmbeddedDoc],
@@ -34,36 +45,44 @@ def collect_evidence(
     th: ModelThresholds,
     lex: LexicalConfig,
 ) -> list[SentenceEvidence]:
-    out: list[SentenceEvidence] = []
+    # pass 1: best single counterpart from the precomputed sentence vectors
+    rows = []
+    pair_texts: dict[str, None] = {}
     for (q_id, sid, src_id), cand in candidates.items():
         q, src = queries[q_id], sources[src_id]
-        sent = q.doc.sentences[sid]
-        if not sent.assessable:
+        if not q.doc.sentences[sid].assessable:
             continue
-        options = [[t] for t in sorted(cand.counterparts) if src.doc.sentences[t].assessable]
+        options = [t for t in sorted(cand.counterparts) if src.doc.sentences[t].assessable]
         if not options:
             continue
         qv = q.sent_vecs[sid]
-        sims = {o[0]: float(qv @ src.sent_vecs[o[0]]) for o in options}
-        best_t = max(sims, key=sims.get)
-        best_ids, best_cos = [best_t], sims[best_t]
+        sims = src.sent_vecs[options] @ qv
+        best = int(np.argmax(sims))
+        best_t, best_cos = options[best], float(sims[best])
+        # a joined neighbour only matters when the single sentence is borderline
+        pairs = []
+        if th.suspect - 0.15 <= best_cos < th.sent_paraphrase + 0.05:
+            pairs = _neighbour_pairs(src, best_t)
+            for p in pairs:
+                pair_texts[" ".join(src.doc.sentences[i].text for i in p)] = None
+        rows.append((q_id, sid, src_id, cand, best_t, best_cos, pairs))
 
-        # try the best sentence joined with a neighbour (split / merged sentences)
-        pairs = [
-            p
-            for p in ((best_t - 1, best_t), (best_t, best_t + 1))
-            if 0 <= p[0]
-            and p[1] < len(src.doc.sentences)
-            and all(src.doc.sentences[i].assessable for i in p)
-        ]
-        if pairs:
-            texts = [" ".join(src.doc.sentences[i].text for i in p) for p in pairs]
-            pv = encoder.encode(texts)
-            for p, v in zip(pairs, pv, strict=True):
-                cos = float(qv @ v)
-                if cos > best_cos + 0.02:
-                    best_ids, best_cos = list(p), cos
+    # one batched encode for every neighbour pair we need
+    texts = list(pair_texts)
+    pair_vecs = dict(zip(texts, encoder.encode(texts), strict=True)) if texts else {}
 
+    # pass 2: pick the counterpart, compute lexical overlap, label
+    out: list[SentenceEvidence] = []
+    for q_id, sid, src_id, cand, best_t, best_cos, pairs in rows:
+        q, src = queries[q_id], sources[src_id]
+        qv = q.sent_vecs[sid]
+        best_ids = [best_t]
+        for p in pairs:
+            cos = float(qv @ pair_vecs[" ".join(src.doc.sentences[i].text for i in p)])
+            if cos > best_cos + 0.02:
+                best_ids, best_cos = list(p), cos
+
+        sent = q.doc.sentences[sid]
         audio = Modality.AUDIO in (q.doc.modality, src.doc.modality)
         counterpart_text = " ".join(src.doc.sentences[i].match_text for i in best_ids)
         cont, jac, lev = _lexical(sent.match_text, counterpart_text, audio)
