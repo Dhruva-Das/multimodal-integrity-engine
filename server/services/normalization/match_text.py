@@ -80,6 +80,7 @@ _BRITISH = {
     "modelling": "modeling",
     "travelling": "traveling",
 }
+_DECIMAL = re.compile(r"\d+\.\d+")
 _TOKEN = re.compile(r"[a-z]+|\d+(?:\.\d+)?|\S")
 
 
@@ -142,5 +143,5 @@ def normalize_for_matching(text: str) -> str:
     text = text.lower().replace("per cent", "percent")
     tokens = [_BRITISH.get(t, t) for t in _TOKEN.findall(text)]
     tokens = _spoken_numbers(tokens)
-    tokens = [t for t in tokens if t.isalnum() or "." in t]
+    tokens = [t for t in tokens if t.isalnum() or _DECIMAL.fullmatch(t)]
     return " ".join(tokens)
