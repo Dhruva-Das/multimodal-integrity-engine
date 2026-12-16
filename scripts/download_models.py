@@ -37,6 +37,17 @@ def main() -> None:
     AutoTokenizer.from_pretrained(cfg.ai.classifier, cache_dir=hf_cache)
     AutoModelForSequenceClassification.from_pretrained(cfg.ai.classifier, cache_dir=hf_cache)
 
+    print(f"zero-shot scorer: {cfg.ai.zero_shot_model}")
+    from transformers import AutoModelForCausalLM
+
+    AutoTokenizer.from_pretrained(cfg.ai.zero_shot_model, cache_dir=hf_cache)
+    AutoModelForCausalLM.from_pretrained(cfg.ai.zero_shot_model, cache_dir=hf_cache)
+
+    from sentence_transformers import CrossEncoder
+
+    print(f"cross-encoder (--verify): {cfg.evidence.cross_encoder}")
+    CrossEncoder(cfg.evidence.cross_encoder, cache_folder=hf_cache)
+
     from faster_whisper import WhisperModel
 
     names = [cfg.media.asr_model_cpu] + ([cfg.media.asr_model_cpu_fast] if args.fast else [])

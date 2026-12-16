@@ -60,7 +60,11 @@ def assess_ai(doc: Document, cfg: AIConfig) -> AIAssessment:
         crit = zs_prob = None
         calibration = load_calibration() if cfg.zero_shot else None
         if calibration is not None:
-            crit, _ = get_zero_shot(cfg.zero_shot_model).criterion(text)
+            try:
+                crit, _ = get_zero_shot(cfg.zero_shot_model).criterion(text)
+            except Exception as exc:  # model not downloaded / offline: classifier alone
+                logger.warning("zero-shot signal unavailable (%s); using the classifier only", exc)
+        if crit is not None:
             zs_prob = calibration.zero_shot_prob(crit)
             combined = calibration.combined(raw, crit, tokens)
         else:
