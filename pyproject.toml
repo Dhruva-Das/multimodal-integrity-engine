@@ -20,3 +20,4 @@ known-first-party = ["config", "models", "routes", "services", "utils", "middlew
 pythonpath = ["server"]
 testpaths = ["tests"]
 markers = ["slow: needs model downloads or ASR"]
+filterwarnings = ["ignore::SyntaxWarning"]
