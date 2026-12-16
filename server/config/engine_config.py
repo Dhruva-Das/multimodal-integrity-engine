@@ -35,6 +35,8 @@ class PdfConfig(BaseModel):
     fallback_char_ratio: float = 0.5
     garbled_frac: float = 0.01
     min_chars_per_page: int = 20
+    ocr: str = "auto"  # auto = use RapidOCR on image-only pages when installed; off
+    ocr_dpi: int = 250
     furniture_band: float = 0.09
     furniture_min_page_frac: float = 0.40
     furniture_min_pages: int = 3
@@ -107,6 +109,9 @@ class EvidenceConfig(BaseModel):
     min_single_verbatim_words: int = 12
     passage_gap_sentences: int = 1
     isolated_paraphrase_min_cos: float = 0.88
+    verify: bool = False  # --verify: cross-encoder second look at suspects
+    cross_encoder: str = "cross-encoder/stsb-distilroberta-base"
+    cross_encoder_promote: float = 0.80
 
 
 class MaskConfig(BaseModel):
@@ -141,6 +146,9 @@ class ExternalConfig(BaseModel):
 class AIConfig(BaseModel):
     enabled: bool = True
     classifier: str = "tabularisai/ai-text-detection"
+    zero_shot: bool = True  # second signal; used only when config/ai_calibration.json exists
+    zero_shot_model: str = "Qwen/Qwen2.5-0.5B"
+    disagreement: float = 0.4
     window_tokens: int = 512
     stride: int = 384
     min_tokens_score: int = 50

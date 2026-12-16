@@ -114,6 +114,8 @@ def build_json_report(
             "band": str(ai.band),
             "tokens_scored": ai.tokens_scored,
             "classifier_score": ai.classifier_score,
+            "zero_shot_criterion": ai.zero_shot_criterion,
+            "zero_shot_prob": ai.zero_shot_prob,
             "model": ai.model,
             "note": ai.note,
             "caveats": ai.caveats,
@@ -140,6 +142,7 @@ def _processing(doc: Document) -> dict:
         "asr_filtered_frac",
         "fallback_pages",
         "pages_without_text",
+        "ocr_pages",
     )
     out = {k: ext[k] for k in keep if k in ext}
     if ext.get("removed_furniture"):

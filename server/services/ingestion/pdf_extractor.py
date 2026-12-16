@@ -21,6 +21,7 @@ from config.engine_config import LimitsConfig, PdfConfig
 from models.document_models import ExtractionResult, Issue, Location, TextUnit
 from models.enums import IssueCode, Modality, PageSource, Severity
 from services.ingestion.pdf_furniture import PdfLine, remove_furniture
+from services.ingestion.pdf_ocr import ocr_available, ocr_page
 
 logger = logging.getLogger(__name__)
 
@@ -93,6 +94,25 @@ def _pdfium_page_lines(page, page_no: int) -> list[PdfLine]:
         last_bottom = bottom
         lines.append(PdfLine(text, page_no, block, left, bottom, right, top, height))
     return lines
+
+
+def _ocr_empty_pages(pdf, pages: list[list[PdfLine]], cfg: PdfConfig) -> list[int]:
+    """Run OCR on pages without a usable text layer. Returns the pages it filled."""
+    if cfg.ocr == "off" or not ocr_available():
+        return []
+    filled = []
+    for i, lines in enumerate(pages):
+        if sum(len(ln.text) for ln in lines) >= cfg.min_chars_per_page:
+            continue
+        try:
+            ocr_lines = ocr_page(pdf[i], i + 1, cfg.ocr_dpi)
+        except Exception as exc:
+            logger.warning("OCR failed on page %s: %s", i + 1, exc)
+            continue
+        if ocr_lines:
+            pages[i] = ocr_lines
+            filled.append(i + 1)
+    return filled
 
 
 def extract_pdf(path: str | Path, cfg: PdfConfig, limits: LimitsConfig) -> ExtractionResult:
@@ -169,6 +189,13 @@ def extract_pdf(path: str | Path, cfg: PdfConfig, limits: LimitsConfig) -> Extra
                     logger.warning("pdfium fallback failed on page %s: %s", page_no, exc)
             pages.append(lines)
 
+        ocr_pages = _ocr_empty_pages(pdf, pages, cfg)
+
+    if ocr_pages:
+        result.issues.append(
+            _issue(IssueCode.EXTRACTOR_FALLBACK, Severity.INFO, f"OCR used for pages {ocr_pages}")
+        )
+        result.meta["ocr_pages"] = ocr_pages
     if fallback_pages:
         result.issues.append(
             _issue(
@@ -190,7 +217,7 @@ def extract_pdf(path: str | Path, cfg: PdfConfig, limits: LimitsConfig) -> Extra
                 IssueCode.NO_TEXT_LAYER,
                 Severity.ERROR,
                 "no extractable text; looks like a scanned or image-only PDF",
-                "OCR is not enabled; submit a PDF with a text layer",
+                "OCR found no readable text (or rapidocr is not installed); submit a PDF with a text layer",
             )
         )
         return result
