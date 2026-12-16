@@ -1,0 +1,322 @@
+{
+  "version": "1.1",
+  "theme": "GreenCart: scaling quick-commerce in tier-2 Indian cities",
+  "authorship": {
+    "case_prompt": "human",
+    "sub_08": "human",
+    "sub_11_paraphrase": "human"
+  },
+  "placeholders_present": false,
+  "template_text": "Case:- Greencart is fast delivery/shipping platform for groceries which are being use on daily basis, it works by having a dark store in each area of the cities and restock them daily according to need for the fast delivery service. Problems this platform is facing are money is very low per order neither delivery person nor company is making a good margin from it , which has also caused investors to thinking of pulling out of company\n\nQuestion:- Analyze how we can gain more monetization from our product. Reccomend any alternate delivery strategy which can be beneficial to both the company and delivery partners Discuss and strategy to increase sales of this product\n\nInstructions: 400 words, pdf, 25th December 2026, you can research from any web but give citations\n\nCongressional Research Service (2021). Supply Chain Bottlenecks at U.S. Ports (IN11800).\n\nUSDA Economic Research Service (2021). Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020. Amber Waves.\n\nU.S. International Trade Administration (2021). India Country Commercial Guide: eCommerce.",
+  "files": [
+    {
+      "file": "sub_01.pdf",
+      "format": "pdf",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S4": "LOW",
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "sub_02.pdf",
+      "format": "pdf",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "sub_03.pdf",
+      "format": "pdf",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S1": "MEDIUM",
+        "S4": "LOW",
+        "S5": "MEDIUM"
+      }
+    },
+    {
+      "file": "sub_04.pdf",
+      "format": "pdf",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S4": "LOW",
+        "S5": "LOW"
+      }
+    },
+    {
+      "file": "sub_05.pdf",
+      "format": "pdf",
+      "author": "none",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "failed",
+      "expected_code": "EMPTY_FILE",
+      "expected_risk": {
+        "S3": "UNABLE_TO_ASSESS",
+        "S5": "UNABLE_TO_ASSESS"
+      }
+    },
+    {
+      "file": "sub_06.pdf",
+      "format": "pdf",
+      "author": "llm:claude-opus-5-5",
+      "ai_generated": true,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S5": "MEDIUM"
+      }
+    },
+    {
+      "file": "sub_07.docx",
+      "format": "docx",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S2": "HIGH",
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "sub_08.docx",
+      "format": "docx",
+      "author": "human-paraphrase (human)",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S2": "HIGH",
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "sub_09.docx",
+      "format": "docx",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S3": "LOW",
+        "S4": "LOW",
+        "S5": "LOW"
+      }
+    },
+    {
+      "file": "sub_10.docx",
+      "format": "docx",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S4": "LOW",
+        "S5": "LOW"
+      }
+    },
+    {
+      "file": "sub_11.docx",
+      "format": "docx",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S5": "MEDIUM"
+      }
+    },
+    {
+      "file": "sub_12.docx",
+      "format": "docx",
+      "author": "human-adapted",
+      "ai_generated": false,
+      "contains_template": true,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "pitch_01.mp4",
+      "format": "mp4",
+      "author": "human-adapted (tts)",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S1": "HIGH",
+        "S5": "HIGH"
+      }
+    },
+    {
+      "file": "pitch_02.mp4",
+      "format": "mp4",
+      "author": "human-adapted (tts)",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "ok",
+      "expected_code": null,
+      "expected_risk": {
+        "S5": "LOW"
+      }
+    },
+    {
+      "file": "pitch_03.mp4",
+      "format": "mp4",
+      "author": "none",
+      "ai_generated": false,
+      "contains_template": false,
+      "expected_status": "failed",
+      "expected_code": "SILENT_AUDIO",
+      "expected_risk": {
+        "S3": "UNABLE_TO_ASSESS",
+        "S5": "UNABLE_TO_ASSESS"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "type": "exact_copy_partial",
+      "query": "sub_02.pdf",
+      "source": "sub_01.pdf",
+      "query_span": {
+        "anchor_start": "India’s 28 states regulate agricultural",
+        "anchor_end": "agricultural businesses and supermarket chains."
+      },
+      "source_span": {
+        "anchor_start": "India’s 28 states regulate agricultural",
+        "anchor_end": "agricultural businesses and supermarket chains."
+      },
+      "text": "India’s 28 states regulate agricultural markets under the Agricultural Produce Marketing Committee Act. Under this act, states can establish agricultural markets, popularly known as mandis. The sale of agricultural commodities can occur only in the mandis through auction, and is regulated through commission agents who mediate between the farmers and traders. Indian economists argue that most Indian farmers are unhappy with the mandi system, seeing it as exploitative. The new laws would eliminate the requirement to use the mandi system and allow farmers to sell their produce at a market price directly to private buyers such as agricultural businesses and supermarket chains.",
+      "words": 102
+    },
+    {
+      "id": "R2",
+      "type": "exact_copy_full",
+      "query": "sub_12.docx",
+      "source": "sub_01.pdf"
+    },
+    {
+      "id": "R3",
+      "type": "paraphrase",
+      "query": "sub_08.docx",
+      "source": "sub_07.docx",
+      "reordered": true
+    },
+    {
+      "id": "R4",
+      "type": "external_verbatim",
+      "query": "sub_11.docx",
+      "source": "kb:wikipedia/Dark_store.txt",
+      "query_span": {
+        "anchor_start": "In January 2022, the city",
+        "anchor_end": "the city zoned for manufacturing."
+      },
+      "source_span": {
+        "anchor_start": "In January 2022, the city",
+        "anchor_end": "the city zoned for manufacturing."
+      },
+      "text": "In January 2022, the city of Amsterdam froze the opening of new dark stores because of noise and increased scooter traffic near these stores. The appearance of the stores was also deemed undesirable. In May 2022, New York City began cracking down on dark stores that violated zoning laws by operating as warehouses in retail areas, requiring businesses to allow in-store shopping or relocate to areas of the city zoned for manufacturing.",
+      "words": 72
+    },
+    {
+      "id": "R5",
+      "type": "external_paraphrase",
+      "query": "sub_11.docx",
+      "source": "kb:case_sources/CS1_crs_postal_parcels_2022.md",
+      "query_span": {
+        "anchor_start": "Between 2008 to 2020 ,",
+        "anchor_end": "of sorting/arranging the letter mail."
+      },
+      "source_span": {
+        "anchor_start": "Between 2008 and 2020, total",
+        "anchor_end": "process of sorting letter mail."
+      },
+      "text": "Between 2008 to 2020 , totail mails volume has decreased from 203 billion to 129.2 billion pieces, or there is a drop of 73.5 billion. During the same time, where shipping and packaging double from 3 billion to 7 billion in 2020. While the package mail represts a samll postion of total mail volumes, it reuires larger facilities , specialized equiment and manual works compared to large automated procress of sorting/arranging the letter mail."
+    },
+    {
+      "id": "R6",
+      "type": "cross_modal",
+      "query": "pitch_01.mp4",
+      "source": "sub_03.pdf",
+      "source_span": {
+        "anchor_start": "The produce sector is highly",
+        "anchor_end": "in responding to market disruptions."
+      },
+      "script": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre-sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions."
+    },
+    {
+      "id": "R7",
+      "type": "template",
+      "members": [
+        "sub_01.pdf",
+        "sub_02.pdf",
+        "sub_03.pdf",
+        "sub_04.pdf",
+        "sub_06.pdf",
+        "sub_09.docx",
+        "sub_10.docx",
+        "sub_11.docx",
+        "sub_12.docx"
+      ],
+      "expected": "excluded"
+    }
+  ],
+  "speech_scripts": {
+    "pitch_01.mp4": "The produce sector is highly streamlined and specialized. Many perishable produce items are pre-sold and packaged in bulk to certain specifications, and producers cannot readily shift such items from one marketing channel to another. Most produce is planted, harvested, packed, and shipped to a precise schedule to replenish stores' inventories \"just in time,\" according to a University of California report. This limits the industry's flexibility in responding to market disruptions.",
+    "pitch_02.mp4": "India’s digital landscape thrives on its young, tech-savvy population. There are over 650 million smartphone users, and internet subscribers have surpassed 950 million. India’s digital transformation is powered by its unique public infrastructure, notably the Unified Payments Interface (UPI), which has revolutionized real-time, low-cost, and interoperable payments at scale."
+  },
+  "negatives_note": "Unlisted document pairs are expected not to match beyond the template.",
+  "scenario_folders": {
+    "S1": [
+      "sub_03.pdf",
+      "pitch_01.mp4"
+    ],
+    "S2": [
+      "sub_07.docx",
+      "sub_08.docx"
+    ],
+    "S3": [
+      "sub_05.pdf",
+      "pitch_03.mp4",
+      "sub_09.docx"
+    ],
+    "S4": [
+      "sub_01.pdf",
+      "sub_03.pdf",
+      "sub_04.pdf",
+      "sub_09.docx",
+      "sub_10.docx"
+    ],
+    "S5": "all"
+  }
+}
