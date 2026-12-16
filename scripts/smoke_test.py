@@ -137,7 +137,7 @@ def _embed():
     index = faiss.IndexFlatIP(vecs.shape[1])
     index.add(vecs)
     lims, dist, ids = index.range_search(vecs[:1], 0.5)
-    return f"max_seq_length={model.max_seq_length}, hits={list(zip(ids.tolist(), dist.round(3).tolist()))}"
+    return f"max_seq_length={model.max_seq_length}, hits={list(zip(ids.tolist(), dist.round(3).tolist(), strict=True))}"
 
 
 @check("ai detector (ModernBERT)")
