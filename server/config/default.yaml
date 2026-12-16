@@ -1,0 +1,20 @@
+# Override any engine threshold here and pass the file with --config.
+# Anything left out keeps the default from config/engine_config.py.
+
+embedder:
+  name: sentence-transformers/all-MiniLM-L6-v2
+
+thresholds:
+  all-MiniLM-L6-v2:
+    seed: 0.70
+    sent_paraphrase: 0.80
+    sent_with_context: 0.72
+    window_context: 0.80
+    suspect: 0.70
+
+risk:
+  high_overall: 35
+  medium_overall: 10
+
+external:
+  online: auto
