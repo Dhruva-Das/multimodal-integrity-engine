@@ -111,18 +111,30 @@ def downgrade_isolated_paraphrases(
     evidence: list[SentenceEvidence], cfg: EvidenceConfig
 ) -> list[SentenceEvidence]:
     """A lone paraphrased sentence is weak evidence; real paraphrase copying runs
-    over neighbouring sentences. Isolated ones become suspects unless very close."""
-    counted = {(e.query_doc, e.source_doc, e.query_sid) for e in evidence if e.label.counted}
+    over neighbouring sentences. Isolated ones become suspects unless very close.
+
+    "Neighbouring" holds on both sides: the supporting sentence must sit next to
+    this one in the query and its counterpart must sit near ours in the source.
+    Sentences may be shuffled within a passage, so the source side gets a window
+    rather than strict adjacency."""
+    counted = {
+        (e.query_doc, e.source_doc, e.query_sid): e.source_sids for e in evidence if e.label.counted
+    }
     gap = cfg.passage_gap_sentences + 1
+    window = cfg.paraphrase_source_window
+
+    def near_in_source(mine: list[int], theirs: list[int]) -> bool:
+        return min(abs(a - b) for a in mine for b in theirs) <= window
+
     for e in evidence:
         if e.label is not MatchLabel.PARAPHRASE or e.cos >= cfg.isolated_paraphrase_min_cos:
             continue
         if e.cross_score is not None and e.cross_score >= cfg.cross_encoder_promote:
             continue  # confirmed by the cross-encoder
         neighbours = any(
-            (e.query_doc, e.source_doc, e.query_sid + d) in counted
+            near_in_source(e.source_sids, counted[key])
             for d in range(-gap, gap + 1)
-            if d
+            if d and (key := (e.query_doc, e.source_doc, e.query_sid + d)) in counted
         )
         if not neighbours:
             e.label = MatchLabel.PARAPHRASE_SUSPECT

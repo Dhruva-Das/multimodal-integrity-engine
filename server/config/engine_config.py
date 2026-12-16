@@ -109,6 +109,10 @@ class EvidenceConfig(BaseModel):
     min_single_verbatim_words: int = 12
     passage_gap_sentences: int = 1
     isolated_paraphrase_min_cos: float = 0.88
+    # a neighbouring paraphrase only backs this one up if its counterpart sits within
+    # this many sentences of ours in the source (rules out topical hits stitched together
+    # from all over a long article)
+    paraphrase_source_window: int = 8
     verify: bool = False  # --verify: cross-encoder second look at suspects
     cross_encoder: str = "cross-encoder/stsb-distilroberta-base"
     cross_encoder_promote: float = 0.80
