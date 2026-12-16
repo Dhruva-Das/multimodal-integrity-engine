@@ -1,0 +1,505 @@
+{
+  "_comment": "Spec for evaluation/scripts/build_originals.py. Paragraph indices refer to data_raw/sources/<slug>.txt split on blank lines (after the '# ----' header). Only trims, footnote removal and the listed noun substitutions are applied.",
+  "originals": [
+    {
+      "id": "A",
+      "planned_use": "sub_01.pdf (3 pp; source of R1 and R2). Section 2 is the ~120-word passage copied verbatim into sub_02.",
+      "out": "dataset_src/originals/A_india_ecommerce_channel.md",
+      "source_slug": "ita_india_ecommerce",
+      "source_title": "India Country Commercial Guide: Online Marketplace and E-Commerce",
+      "publisher": "U.S. International Trade Administration (Department of Commerce)",
+      "url": "https://www.trade.gov/country-commercial-guides/india-ecommerce",
+      "published": "page last published 2026-04-17 (Country Commercial Guide, updated annually)",
+      "licence": "Public domain (work of the U.S. federal government, 17 U.S.C. 105)",
+      "subs": [
+        [
+          "U.S. companies",
+          "GreenCart"
+        ]
+      ],
+      "notes": "Page is a 2026 revision of a long-running guide; written by U.S. embassy commercial staff. Post-2022 text, so a small residual risk that it was AI-assisted (see DATASETS.md risks).",
+      "parts": [
+        {
+          "heading": "Market momentum"
+        },
+        {
+          "p": 43
+        },
+        {
+          "p": 64
+        },
+        {
+          "heading": "Channel strategy"
+        },
+        {
+          "p": 42
+        },
+        {
+          "heading": "Capabilities and partners"
+        },
+        {
+          "p": 66
+        },
+        {
+          "p": 67
+        },
+        {
+          "p": 74
+        }
+      ],
+      "footnotes": false
+    },
+    {
+      "id": "B",
+      "planned_use": "sub_03.pdf (cross-modal source). Paragraph 3 (~68 words) is read aloud in pitch_01.",
+      "out": "dataset_src/originals/B_perishables_supply_chain.md",
+      "source_slug": "crs_R46348",
+      "source_title": "COVID-19: Supply Chain Disruptions in the U.S. Fruit and Vegetable Industry: In Brief (R46348)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R46348.html",
+      "published": "2020-05-08",
+      "licence": "Public domain (CRS reports are works of the U.S. Government; CRS disclaimer: 'not subject to copyright protection in the United States')",
+      "subs": [
+        [
+          "U.S. produce industry",
+          "produce industry"
+        ],
+        [
+          "The U.S. produce sector",
+          "The produce sector"
+        ],
+        [
+          " (e.g., Sysco Corporation, U.S. Foods)",
+          ""
+        ],
+        [
+          " (e.g., Walmart or membership clubs such as Costco)",
+          ""
+        ],
+        [
+          ", according to former California Agricultural Commissioner A.G. Kawamura",
+          ""
+        ],
+        [
+          " (Figure 1)",
+          ""
+        ]
+      ],
+      "notes": "Figure references and named US companies/people removed by deletion only.",
+      "parts": [
+        {
+          "p": 2
+        },
+        {
+          "p": 3,
+          "keep": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "p": 4,
+          "keep": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "p": 7
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "C",
+      "planned_use": "sub_04.pdf (heavily formatted negative: >= 3 pp, 2 columns, running header/footer, page numbers, one table).",
+      "out": "dataset_src/originals/C_ev_fleet_technology.md",
+      "source_slug": "crs_R46231",
+      "source_title": "Electric Vehicles: A Primer on Technology and Selected Policy Issues (R46231)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R46231.html",
+      "published": "2020-02-14",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer)",
+      "subs": [
+        [
+          " (Figure 7)",
+          ""
+        ],
+        [
+          " (Table 2)",
+          ""
+        ]
+      ],
+      "notes": "For the sub_04 table, reuse the factual rows of the source's Table 2 (charging levels: Level 1 120 V AC, Level 2 240 V AC, Level 3 DC fast charging) rather than inventing figures. Source paragraph 184's last sentence continues in the next source paragraph, so it was dropped (incomplete sentence).",
+      "parts": [
+        {
+          "heading": "Vehicle options"
+        },
+        {
+          "p": 121
+        },
+        {
+          "p": 122
+        },
+        {
+          "heading": "Charging"
+        },
+        {
+          "p": 128
+        },
+        {
+          "p": 171,
+          "keep": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "heading": "Battery life"
+        },
+        {
+          "p": 184,
+          "keep": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "D",
+      "planned_use": "sub_07.docx (paraphrase source, no template). The human paraphrase of this text becomes sub_08.",
+      "out": "dataset_src/originals/D_supply_chain_bottlenecks.md",
+      "source_slug": "crs_IN11800",
+      "source_title": "Supply Chain Bottlenecks at U.S. Ports (IN11800)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/IN11800.html",
+      "published": "2021-11-10",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer)",
+      "subs": [
+        [
+          " (Figure 1)",
+          ""
+        ]
+      ],
+      "notes": "Chosen because each paragraph carries one distinct argument (demand shift, port gate hours, driver detention time), which makes the sub_08 paraphrase test meaningful.",
+      "parts": [
+        {
+          "p": 3,
+          "strip_prefix": "November 10, 2021"
+        },
+        {
+          "p": 4
+        },
+        {
+          "p": 31
+        },
+        {
+          "p": 34
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "E",
+      "planned_use": "sub_09.docx (negative control, explicit page breaks).",
+      "out": "dataset_src/originals/E_online_grocery_adoption.md",
+      "source_slug": "ers_snap_online_2021",
+      "source_title": "Online Supplemental Nutrition Assistance Program (SNAP) Purchasing Grew Substantially in 2020",
+      "publisher": "USDA Economic Research Service, Amber Waves",
+      "url": "https://www.ers.usda.gov/amber-waves/2021/july/online-supplemental-nutrition-assistance-program-snap-purchasing-grew-substantially-in-2020",
+      "published": "2021-07",
+      "licence": "Public domain (work of the U.S. federal government, USDA ERS)",
+      "subs": [],
+      "notes": "",
+      "parts": [
+        {
+          "p": 10
+        },
+        {
+          "p": 11
+        },
+        {
+          "p": 12
+        }
+      ],
+      "footnotes": false
+    },
+    {
+      "id": "F",
+      "planned_use": "sub_10.docx (negative control, explicit page breaks).",
+      "out": "dataset_src/originals/F_food_spending_shift.md",
+      "source_slug": "ers_food_spending_2021",
+      "source_title": "Food Spending by U.S. Consumers Fell Almost 8 Percent in 2020",
+      "publisher": "USDA Economic Research Service, Amber Waves",
+      "url": "https://www.ers.usda.gov/amber-waves/2021/october/food-spending-by-u-s-consumers-fell-almost-8-percent-in-2020",
+      "published": "2021-10",
+      "licence": "Public domain (work of the U.S. federal government, USDA ERS)",
+      "subs": [],
+      "notes": "",
+      "parts": [
+        {
+          "p": 13
+        },
+        {
+          "p": 14
+        },
+        {
+          "p": 17
+        },
+        {
+          "p": 20
+        }
+      ],
+      "footnotes": false
+    },
+    {
+      "id": "G",
+      "planned_use": "sub_11.docx base text (R4/R5). The Wikipedia paragraph (verbatim) and the human-paraphrased KB paragraph are inserted as separate, non-adjacent paragraphs.",
+      "out": "dataset_src/originals/G_food_price_inflation.md",
+      "source_slug": "crs_IN11945",
+      "source_title": "U.S. Food Price Inflation and Agriculture Policy (IN11945)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/IN11945.html",
+      "published": "2022-06-03",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer)",
+      "subs": [
+        [
+          " (Figure 1)",
+          ""
+        ],
+        [
+          " (Table 1)",
+          ""
+        ],
+        [
+          " (Table 2)",
+          ""
+        ]
+      ],
+      "notes": "Published before ChatGPT's release (Nov 2022).",
+      "parts": [
+        {
+          "p": 3,
+          "strip_prefix": "June 3, 2022"
+        },
+        {
+          "p": 64
+        },
+        {
+          "p": 65,
+          "strip_prefix": "U.S. Food Supply"
+        },
+        {
+          "p": 68,
+          "strip_prefix": "Drivers of U.S. Food Price Inflation"
+        },
+        {
+          "p": 115,
+          "strip_prefix": "Policy Considerations"
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "X1",
+      "planned_use": "SPARE 1, earmarked for sub_02.pdf's own original text (sub_02 = template + X1 + section 2 of A copied verbatim).",
+      "out": "dataset_src/originals/X1_spare_tier2_distribution.md",
+      "source_slug": "ita_india_distribution",
+      "source_title": "India Country Commercial Guide: Distribution and Sales Channels",
+      "publisher": "U.S. International Trade Administration (Department of Commerce)",
+      "url": "https://www.trade.gov/country-commercial-guides/india-distribution-and-sales-channels-0",
+      "published": "page revised 2025/2026 (franchising paragraphs carried over from earlier guide editions)",
+      "licence": "Public domain (work of the U.S. federal government, 17 U.S.C. 105)",
+      "subs": [
+        [
+          "For U.S. companies",
+          "For GreenCart"
+        ],
+        [
+          "U.S. brands are",
+          "New brands are"
+        ],
+        [
+          "U.S. franchisors should",
+          "Franchisors should"
+        ]
+      ],
+      "notes": "Uses the older franchising paragraphs (tier 2 and 3 cities), not the newer overview paragraphs, which read as possibly machine-assisted.",
+      "parts": [
+        {
+          "p": 44
+        },
+        {
+          "p": 135
+        },
+        {
+          "p": 136
+        },
+        {
+          "p": 137,
+          "strip_prefix": "Legal Framework:"
+        },
+        {
+          "p": 138,
+          "strip_prefix": "Linguistic and Cultural Differences:"
+        }
+      ],
+      "footnotes": false
+    },
+    {
+      "id": "X2",
+      "planned_use": "SPARE 2 (unassigned).",
+      "out": "dataset_src/originals/X2_spare_zero_emission_trucks.md",
+      "source_slug": "crs_IN11598",
+      "source_title": "Class 8 Truck Zero-Emission Routes (IN11598)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/IN11598.html",
+      "published": "2021-02-09",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer)",
+      "subs": [],
+      "notes": "Topic overlaps C (EVs) somewhat; prefer X3 if a second spare is needed for a negative control.",
+      "parts": [
+        {
+          "p": 3
+        },
+        {
+          "p": 5
+        },
+        {
+          "p": 16,
+          "strip_prefix": "Drayage Truckers May Be Early Adopters"
+        },
+        {
+          "p": 17
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "X3",
+      "planned_use": "SPARE 3 (unassigned).",
+      "out": "dataset_src/originals/X3_spare_mandi_sourcing.md",
+      "source_slug": "crs_R46713",
+      "source_title": "Farmer Protests in India (R46713)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R46713.html",
+      "published": "2021-03-01",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer). Contains short quotations of third parties, which are attributed in the text.",
+      "subs": [],
+      "notes": "India-specific (mandi / APMC system), useful as a sourcing-side answer.",
+      "parts": [
+        {
+          "p": 28
+        },
+        {
+          "p": 36
+        },
+        {
+          "p": 37
+        }
+      ],
+      "footnotes": true
+    }
+  ],
+  "case_sources": [
+    {
+      "id": "CS1",
+      "planned_use": "reference_corpus case source (parcel delivery network economics). Paragraph 3, sentences 2-4 ('Between 2008 and 2020, total mail volume decreased ...', 73 words) is the KB passage the human paraphrases for sub_11 (R5). Chosen because it is off-topic for original G, so G's own sentences cannot match it.",
+      "out": "reference_corpus/case_sources/CS1_crs_postal_parcels_2022.md",
+      "source_slug": "crs_R44603",
+      "source_title": "Reforming the U.S. Postal Service: Background and Issues for Congress (R44603)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R44603.html",
+      "published": "2022-02-10",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer: 'not subject to copyright protection in the United States')",
+      "subs": [],
+      "footnotes": true,
+      "notes": "Verbatim excerpt; inline run-in headings removed.",
+      "parts": [
+        {
+          "p": 6
+        },
+        {
+          "p": 7
+        },
+        {
+          "p": 31
+        },
+        {
+          "p": 51
+        },
+        {
+          "p": 60
+        }
+      ]
+    },
+    {
+      "id": "CS2",
+      "planned_use": "reference_corpus case source (EV battery supply chain)",
+      "out": "reference_corpus/case_sources/CS2_crs_ev_battery_minerals_2022.md",
+      "source_slug": "crs_R47227",
+      "source_title": "Critical Minerals in Electric Vehicle Batteries (R47227)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R47227.html",
+      "published": "2022-08-29",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer: 'not subject to copyright protection in the United States')",
+      "subs": [],
+      "notes": "Verbatim excerpt.",
+      "parts": [
+        {
+          "p": 9
+        },
+        {
+          "p": 10
+        },
+        {
+          "p": 11
+        },
+        {
+          "p": 26
+        },
+        {
+          "p": 50
+        }
+      ],
+      "footnotes": true
+    },
+    {
+      "id": "CS3",
+      "planned_use": "reference_corpus case source (digital payments / fintech)",
+      "out": "reference_corpus/case_sources/CS3_crs_fintech_overview_2020.md",
+      "source_slug": "crs_R46332",
+      "source_title": "Fintech: Overview of Innovative Financial Technology and Selected Policy Issues (R46332)",
+      "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+      "url": "https://www.everycrsreport.com/reports/R46332.html",
+      "published": "2020-04-28",
+      "licence": "Public domain (work of the U.S. Government; CRS disclaimer: 'not subject to copyright protection in the United States')",
+      "subs": [],
+      "notes": "Verbatim excerpt.",
+      "parts": [
+        {
+          "p": 29
+        },
+        {
+          "p": 34
+        },
+        {
+          "p": 35
+        },
+        {
+          "p": 36
+        }
+      ],
+      "footnotes": true
+    }
+  ],
+  "_dropped_case_sources": "Earlier drafts had ERS 2024 online grocery (topical twin of original E, the sub_09 negative control) and CRS IN11919 global food prices (topical twin of original G, the sub_11 base). Both were dropped so that KB matches on the graded set stay limited to the planted R4/R5 passages."
+}
