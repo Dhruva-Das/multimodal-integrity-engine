@@ -1,9 +1,9 @@
 # Multimodal Submission Integrity & Plagiarism Detection Engine
 
-## Architecture & Design Document (v1.1, design only, no code yet)
+## Architecture & Design Document (v1.1)
 
 - **Date:** 2026-12-16
-- **Status:** design for review. Nothing is built yet.
+- **Status:** original design. README.md and EVALUATION.md describe what was built.
 - **Constraints:** 100% local and open source, CPU-first (free Colab T4 optional), FastAPI as the service layer, Python CLI as the graded entry point.
 - **Source brief:** `ww.pdf`, "AI/ML Engineer: Multimodal Submission Integrity & Plagiarism Detection Engine".
 
