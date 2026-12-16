@@ -12,7 +12,7 @@ import logging
 
 from config.engine_config import AIConfig
 from models.document_models import Document
-from models.enums import AIBand
+from models.enums import AIBand, Flag
 from models.score_models import AIAssessment
 from services.ai_detection.classifier import get_classifier
 from services.ai_detection.combiner import load_calibration
@@ -41,6 +41,12 @@ def band_for(probability: float, tokens: int, cfg: AIConfig) -> AIBand:
 def assess_ai(doc: Document, cfg: AIConfig) -> AIAssessment:
     if not cfg.enabled:
         return AIAssessment(AIBand.DISABLED, None, note="AI detection disabled for this run")
+    if Flag.NON_ENGLISH in doc.flags:
+        return AIAssessment(
+            AIBand.DISABLED,
+            None,
+            note="the AI detectors are English-only; this text is not English",
+        )
     text = assessable_prose(doc)
     if not text:
         return AIAssessment(AIBand.INSUFFICIENT_TEXT, None, note="no assessable prose")

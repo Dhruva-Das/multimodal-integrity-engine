@@ -16,7 +16,7 @@ from pathlib import Path
 from config import settings
 from config.engine_config import EngineConfig, load_engine_config
 from models.document_models import Document, Issue
-from models.enums import Flag, IssueCode, Severity
+from models.enums import Flag, IssueCode, Modality, Severity
 from services.ai_detection.detector import assess_ai
 from services.external.knowledge_base import load_knowledge_base
 from services.external.web_cache import WebCache
@@ -28,6 +28,7 @@ from services.ingestion.file_sniffer import sniff
 from services.masking.mask_runner import apply_masks
 from services.matching.corpus import embed_documents
 from services.matching.matcher import MatchResult, run_matching
+from services.normalization.language_check import looks_non_english
 from services.normalization.segmenter import segment_document
 from services.reporting.annotator import write_highlighted_copy
 from services.reporting.json_report import build_json_report
@@ -76,6 +77,11 @@ def _stage(name: str, start: float) -> float:
     return now
 
 
+def _body_text(doc: Document) -> str:
+    body = [s.text for s in doc.sentences if s.kind == "body"]
+    return " ".join(body or [s.text for s in doc.sentences])
+
+
 def _post_extraction_flags(docs: list[Document]) -> None:
     by_sha: dict[str, list[Document]] = defaultdict(list)
     for d in docs:
@@ -94,6 +100,19 @@ def _post_extraction_flags(docs: list[Document]) -> None:
                     )
                 )
     for d in docs:
+        if (
+            not d.failed
+            and d.modality in (Modality.PDF, Modality.DOCX)
+            and looks_non_english(_body_text(d))
+        ):
+            d.add_issue(
+                Issue(
+                    IssueCode.NON_ENGLISH,
+                    Severity.WARNING,
+                    "text does not look like English; semantic matching and AI scores are unreliable",
+                    "segment",
+                )
+            )
         codes = {i.code for i in d.issues}
         if IssueCode.NON_ENGLISH in codes:
             d.flags.add(Flag.NON_ENGLISH)
