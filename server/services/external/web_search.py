@@ -25,6 +25,7 @@ from services.external.providers.tavily import TavilyProvider
 from services.external.providers.wikipedia import WikipediaProvider
 from services.external.text_document import document_from_text
 from services.external.web_cache import WebCache
+from services.normalization.match_text import normalize_for_matching
 from utils.text_metrics import containment, word_ngrams
 
 logger = logging.getLogger(__name__)
@@ -61,7 +62,9 @@ def default_providers(cfg: EngineConfig) -> list[SearchProvider]:
 
 
 def passes_download_filter(hit_text: str, doc_grams5: set, doc_grams4: set) -> bool:
-    tokens = hit_text.lower().split()
+    """Keep a page only if it shares real wording with the document (PAN download filter).
+    Both sides go through the same match-text normalisation."""
+    tokens = normalize_for_matching(hit_text).split()
     if word_ngrams(tokens, 5) & doc_grams5:
         return True
     g4 = word_ngrams(tokens, 4)
