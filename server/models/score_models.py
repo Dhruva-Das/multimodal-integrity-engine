@@ -42,6 +42,8 @@ class AIAssessment:
     probability: float | None  # 0-100, rounded to 5
     tokens_scored: int = 0
     classifier_score: float | None = None
+    zero_shot_criterion: float | None = None
+    zero_shot_prob: float | None = None
     model: str | None = None
     caveats: list[str] = field(default_factory=list)
     note: str | None = None

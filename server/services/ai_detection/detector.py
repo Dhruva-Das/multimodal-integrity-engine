@@ -15,7 +15,9 @@ from models.document_models import Document
 from models.enums import AIBand
 from models.score_models import AIAssessment
 from services.ai_detection.classifier import get_classifier
+from services.ai_detection.combiner import load_calibration
 from services.ai_detection.text_selection import assessable_prose
+from services.ai_detection.zero_shot import get_zero_shot
 
 logger = logging.getLogger(__name__)
 
@@ -55,21 +57,38 @@ def assess_ai(doc: Document, cfg: AIConfig) -> AIAssessment:
                 note=f"only {tokens} tokens of prose",
             )
         raw = clf.score(text)
+        crit = zs_prob = None
+        calibration = load_calibration() if cfg.zero_shot else None
+        if calibration is not None:
+            crit, _ = get_zero_shot(cfg.zero_shot_model).criterion(text)
+            zs_prob = calibration.zero_shot_prob(crit)
+            combined = calibration.combined(raw, crit, tokens)
+        else:
+            combined = raw
     except Exception as exc:  # a broken model download shouldn't sink the batch
         logger.exception("AI detector failed on %s", doc.doc_id)
         return AIAssessment(AIBand.DISABLED, None, note=f"detector error: {exc}")
 
-    pct = min(max(round(raw * 100 / 5) * 5, 5), 95)
+    pct = min(max(round(combined * 100 / 5) * 5, 5), 95)
     band = band_for(pct, tokens, cfg)
     note = None
     if band is AIBand.INSUFFICIENT_TEXT:
         note = f"{tokens} tokens is too short for a reliable verdict; score shown for reference"
+    elif zs_prob is not None and abs(raw - zs_prob) > cfg.disagreement:
+        band = AIBand.INCONCLUSIVE
+        note = (
+            f"the classifier ({raw:.2f}) and the zero-shot test ({zs_prob:.2f}) disagree, "
+            "so no verdict is given"
+        )
+    model = cfg.classifier + (f" + {cfg.zero_shot_model} (zero-shot)" if crit is not None else "")
     return AIAssessment(
         band,
         float(pct),
         tokens_scored=tokens,
         classifier_score=round(raw, 4),
-        model=cfg.classifier,
+        zero_shot_criterion=round(crit, 3) if crit is not None else None,
+        zero_shot_prob=round(zs_prob, 4) if zs_prob is not None else None,
+        model=model,
         caveats=CAVEATS,
         note=note,
     )
