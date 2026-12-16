@@ -13,7 +13,11 @@ from models.match_models import Match, SentenceEvidence
 from services.matching.attribution import other_sources
 from services.matching.candidates import find_candidates
 from services.matching.corpus import EmbeddedDoc, build_window_index
-from services.matching.evidence import apply_evidence_minimum, collect_evidence
+from services.matching.evidence import (
+    apply_evidence_minimum,
+    collect_evidence,
+    downgrade_isolated_paraphrases,
+)
 from services.matching.passages import build_matches, suspects_by_doc
 from services.representation.encoder import Encoder
 from services.representation.shingle_index import ShingleIndex
@@ -41,6 +45,7 @@ def run_matching(
     q_by_id = {q.doc_id: q for q in queries}
     s_by_id = {s.doc_id: s for s in sources}
     evidence = collect_evidence(cands, q_by_id, s_by_id, encoder, th, cfg.lexical)
+    evidence = downgrade_isolated_paraphrases(evidence, cfg.evidence)
     evidence = apply_evidence_minimum(evidence, q_by_id, cfg.evidence)
 
     matches = build_matches(

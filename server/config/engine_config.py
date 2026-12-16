@@ -92,6 +92,9 @@ class ModelThresholds(BaseModel):
 
 
 class LexicalConfig(BaseModel):
+    min_words_verbatim: int = 8
+    min_words_paraphrase: int = 12
+    lexical_min_cos: float = 0.5  # shared n-grams with unrelated meaning are generic phrases
     verbatim_containment: float = 0.80
     verbatim_lev: float = 0.90
     near_containment: float = 0.50
@@ -103,6 +106,7 @@ class EvidenceConfig(BaseModel):
     min_pair_words: int = 20
     min_single_verbatim_words: int = 12
     passage_gap_sentences: int = 1
+    isolated_paraphrase_min_cos: float = 0.88
 
 
 class MaskConfig(BaseModel):

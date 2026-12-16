@@ -86,7 +86,7 @@ def collect_evidence(
         audio = Modality.AUDIO in (q.doc.modality, src.doc.modality)
         counterpart_text = " ".join(src.doc.sentences[i].match_text for i in best_ids)
         cont, jac, lev = _lexical(sent.match_text, counterpart_text, audio)
-        label = label_pair(best_cos, cand.cos_window, cont, lev, th, lex)
+        label = label_pair(best_cos, cand.cos_window, cont, lev, th, lex, sent.n_words)
         if label is None:
             continue
         out.append(
@@ -105,6 +105,26 @@ def collect_evidence(
             )
         )
     return out
+
+
+def downgrade_isolated_paraphrases(
+    evidence: list[SentenceEvidence], cfg: EvidenceConfig
+) -> list[SentenceEvidence]:
+    """A lone paraphrased sentence is weak evidence; real paraphrase copying runs
+    over neighbouring sentences. Isolated ones become suspects unless very close."""
+    counted = {(e.query_doc, e.source_doc, e.query_sid) for e in evidence if e.label.counted}
+    gap = cfg.passage_gap_sentences + 1
+    for e in evidence:
+        if e.label is not MatchLabel.PARAPHRASE or e.cos >= cfg.isolated_paraphrase_min_cos:
+            continue
+        neighbours = any(
+            (e.query_doc, e.source_doc, e.query_sid + d) in counted
+            for d in range(-gap, gap + 1)
+            if d
+        )
+        if not neighbours:
+            e.label = MatchLabel.PARAPHRASE_SUSPECT
+    return evidence
 
 
 def apply_evidence_minimum(
