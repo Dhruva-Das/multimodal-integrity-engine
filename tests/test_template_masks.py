@@ -87,3 +87,13 @@ def test_citation_line_detection():
     assert is_citation_line("[3] World Bank, Logistics Performance Index, 2023.")
     assert is_citation_line("See https://doi.org/10.1016/j.jretai.2021.01.004 for details.")
     assert not is_citation_line("GreenCart grew 40% in 2023 because rider density improved.")
+    assert is_citation_line(
+        "Congressional Research Service (2021). Supply Chain Bottlenecks at U.S. Ports."
+    )
+    assert is_citation_line(
+        "USDA Economic Research Service (2021). Food Spending Fell in 2020. Amber Waves."
+    )
+    assert not is_citation_line(
+        "The Federal Maritime Commission (2015) studied delays at port truck gates."
+    )
+    assert not is_citation_line("Sales rose sharply (2021). Margins did not follow.")
