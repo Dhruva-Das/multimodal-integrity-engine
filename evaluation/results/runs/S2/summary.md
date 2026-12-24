@@ -20,4 +20,6 @@ Each cell is the % of the **row** document's assessable text found in the **colu
 
 - sub_07.docx, sub_08.docx
 
-_2 files · 21.1 s · engine 0.1.0 · config 5461ea6fdad9_
+Web not searched: External % covers the local reference library only.
+
+_2 files · 24.3 s · engine 0.1.0 · config 1c39f8f1eb3f_

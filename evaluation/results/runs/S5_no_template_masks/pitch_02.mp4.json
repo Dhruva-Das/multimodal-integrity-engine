@@ -53,9 +53,10 @@
   },
   "manifest": {
     "engine_version": "0.1.0",
-    "config_hash": "91a96b0ecb44",
+    "config_hash": "c653e0cf747d",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "file_sha256": "f10be7d75d9a3993979d21a23253abe18c7a98a123f0b1f82dc5cf24c6df896c",
     "extractor": "faster-whisper/small"
   }

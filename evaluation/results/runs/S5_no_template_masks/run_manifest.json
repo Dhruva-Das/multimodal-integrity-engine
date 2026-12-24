@@ -1,14 +1,15 @@
 {
   "engine_version": "0.1.0",
-  "config_hash": "91a96b0ecb44",
+  "config_hash": "c653e0cf747d",
   "embedder": "sentence-transformers/all-MiniLM-L6-v2",
   "ai_model": "tabularisai/ai-text-detection",
+  "web_search": "off",
   "documents": 15,
-  "elapsed_s": 97.2,
+  "elapsed_s": 96.1,
   "template_files": [],
   "reference_docs": 47,
   "web": null,
-  "generated_at": "2026-12-16T23:27:34",
+  "generated_at": "2026-12-24T23:47:55",
   "inputs": [
     {
       "file": "pitch_01.mp4",
@@ -197,6 +198,9 @@
       "passage_gap_sentences": 1,
       "isolated_paraphrase_min_cos": 0.88,
       "paraphrase_source_window": 8,
+      "min_shared_wording_peer": 0.25,
+      "min_shared_wording_external": 0.0,
+      "full_rewrite_coverage": 0.7,
       "verify": false,
       "cross_encoder": "cross-encoder/stsb-distilroberta-base",
       "cross_encoder_promote": 0.8

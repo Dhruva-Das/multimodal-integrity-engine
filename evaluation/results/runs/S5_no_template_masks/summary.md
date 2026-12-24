@@ -50,4 +50,6 @@ Each cell is the % of the **row** document's assessable text found in the **colu
 - pitch_03.mp4: SILENT_AUDIO
 - sub_05.pdf: EMPTY_FILE
 
-_15 files · 97.2 s · engine 0.1.0 · config 91a96b0ecb44_
+Web not searched: External % covers the local reference library only.
+
+_15 files · 96.1 s · engine 0.1.0 · config c653e0cf747d_

@@ -132,5 +132,6 @@ _6 smaller matches are listed in the table and JSON._
 ## Notes
 
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 91a96b0ecb44 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config c653e0cf747d · embedder sentence-transformers/all-MiniLM-L6-v2_

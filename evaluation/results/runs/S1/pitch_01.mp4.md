@@ -26,5 +26,6 @@ Peer 100.0% · External 0.0% · AI 15% (insufficient_text) · Excluded 0.0%
 
 - AI detector: 89 tokens is too short for a reliable verdict; score shown for reference
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_

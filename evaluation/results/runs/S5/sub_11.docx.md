@@ -37,5 +37,6 @@ Source link: https://www.everycrsreport.com/reports/R44603.html
 
 - Excluded from scoring: template (166 words)
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_
