@@ -68,7 +68,9 @@ def write_reference(path: Path, title: str, text: str) -> None:
     path.write_text(f"title: {title}\n{'=' * 40}\n{unwrap(text)}", encoding="utf-8")
 
 
-def run_batch(texts: dict[str, str], references: Path) -> dict[str, dict]:
+def run_batch(
+    texts: dict[str, str], references: Path, config: Path | None = None
+) -> dict[str, dict]:
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "in"
         src.mkdir()
@@ -79,6 +81,7 @@ def run_batch(texts: dict[str, str], references: Path) -> dict[str, dict]:
                 input_dir=src,
                 output_dir=Path(tmp) / "out",
                 reference_dir=references,
+                config_path=config,
                 offline=True,
                 ai_enabled=False,
                 workers=0,
@@ -440,9 +443,9 @@ def ai(dev: bool) -> tuple[dict, list[dict]]:
 TASKS = {"clough": clough, "cpc": cpc, "pan": pan, "ai": ai}
 
 
-def main() -> None:
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("task", choices=TASKS)
+def main(tasks: dict = TASKS, description: str | None = __doc__, seed: int = SEED) -> None:
+    p = argparse.ArgumentParser(description=description)
+    p.add_argument("task", choices=tasks)
     p.add_argument("--dev", action="store_true")
     args = p.parse_args()
     if settings.ENGINE_CONFIG_PATH:
@@ -465,12 +468,12 @@ def main() -> None:
         sys.exit("commit server/ and evaluation/ first, so the result names the code it tested")
 
     start = time.time()
-    summary, rows = TASKS[args.task](args.dev)
+    summary, rows = tasks[args.task](args.dev)
     result = {
         "task": args.task,
         "commit": commit,
         "config_hash": load_engine_config(None).config_hash(),
-        "seed": SEED,
+        "seed": seed,
         "seconds": round(time.time() - start),
         "summary": summary,
     }
