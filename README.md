@@ -71,9 +71,11 @@ cd server && python app.py         # Swagger UI at http://127.0.0.1:8080/docs
 | `GET /v1/batches/{id}` | Job status |
 | `GET /v1/batches/{id}/summary` | Batch summary |
 | `GET /v1/batches/{id}/reports/{document_id}?format=json\|md` | Individual report |
-| `GET /health` | Liveness check |
+| `GET /health` | `200` when the job database and batch runner are up, otherwise `503` |
 
-Set `AI_AUTH_TOKEN` in `.env` to enforce `Authorization: Bearer <token>`. To run in a container on port 8080, use `docker compose up --build`.
+Set `AI_AUTH_TOKEN` in `.env` to enforce `Authorization: Bearer <token>`. To run in a container on port 8080, use `docker compose up --build`. The port is published on localhost only, and models, batches and the cache are kept in mounted folders on the host.
+
+Batches are queued in SQLite (`data/batches/jobs.db`) and run one at a time. If the server is killed, waiting batches are kept and the one that was running starts again about 30 seconds after the last heartbeat. A crashed batch gets three attempts in total; bad input and timeouts are not retried. Each attempt writes to its own folder, and reports are served only once the batch is done. This makes the queue durable on one machine. Running several machines needs the broker and shared database described under scaling.
 
 ## Pipeline architecture
 
@@ -131,7 +133,7 @@ All planted relations and ground-truth spans are documented in `sample_submissio
 
 ## Scaling to 10,000 submissions
 
-The current prototype runs as a single process. Handling 10,000 submissions (assuming ~20-page PDFs plus 5-minute pitch videos) arriving in a pre-deadline spike doesn't require rewriting the core library—it mostly changes how work is queued and split across hardware.
+The current prototype runs on a single machine, one batch at a time. Handling 10,000 submissions (assuming ~20-page PDFs plus 5-minute pitch videos) arriving in a pre-deadline spike doesn't require rewriting the core library—it mostly changes how work is queued and split across hardware.
 
 **Where the actual bottleneck is:** 10k documents at 20–60 chunks each produces 0.2–0.6M chunks. At 384-d float32, the entire embedding matrix is only 0.3–0.9 GB (and a quarter of that in `int8`). An exact all-pairs matrix multiply at that size takes seconds on a single GPU or a few minutes on a beefy CPU node. Vector search isn't the problem; the real bottlenecks are hundreds of audio-hours of ASR, AI-detector forward passes, OCR on scanned PDFs, and ingress bandwidth during the deadline rush.
 
