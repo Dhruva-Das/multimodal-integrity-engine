@@ -38,3 +38,20 @@ def test_short_text_gets_no_verdict_and_long_text_gets_a_score():
     result = assess_ai(long, AIConfig())
     assert result.probability is not None and 5 <= result.probability <= 95
     assert result.tokens_scored > 200
+
+
+def test_disagreeing_detectors_add_a_note_but_keep_the_verdict(monkeypatch):
+    from types import SimpleNamespace
+
+    from services.ai_detection import detector
+
+    clf = SimpleNamespace(count_tokens=lambda t: 500, score=lambda t: 0.99)
+    cal = SimpleNamespace(zero_shot_prob=lambda c: 0.3, combined=lambda r, c, t: 0.85)
+    monkeypatch.setattr(detector, "get_classifier", lambda *a: clf)
+    monkeypatch.setattr(detector, "load_calibration", lambda: cal)
+    monkeypatch.setattr(
+        detector, "get_zero_shot", lambda name: SimpleNamespace(criterion=lambda t: (0.1, 500))
+    )
+    result = assess_ai(make_doc("l.docx", original_text(3, 40)), AIConfig())
+    assert result.band is AIBand.ELEVATED
+    assert "disagree" in result.note
