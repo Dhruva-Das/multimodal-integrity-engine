@@ -9,6 +9,12 @@ from services.external.providers.base import SearchHit
 
 API = "https://en.wikipedia.org/w/api.php"
 
+# Published limits per minute are 200 for clients whose User-Agent names a contact
+# (URL or email) and 10 for the rest; both intervals stay a little below that.
+# https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits
+INTERVAL_WITH_CONTACT = 0.35
+INTERVAL_ANONYMOUS = 6.5
+
 
 class WikipediaProvider:
     name = "wikipedia"
@@ -16,7 +22,9 @@ class WikipediaProvider:
     def __init__(self, contact: str | None = None, timeout: float = 15):
         ua = "integrity-engine/0.1 (educational project"
         ua += f"; {contact})" if contact else ")"
-        self.client = PoliteClient(httpx.Client(headers={"User-Agent": ua}, timeout=timeout))
+        interval = INTERVAL_WITH_CONTACT if contact else INTERVAL_ANONYMOUS
+        client = httpx.Client(headers={"User-Agent": ua}, timeout=timeout)
+        self.client = PoliteClient(client, min_interval=interval)
         self._pages: dict[str, SearchHit | None] = {}  # different queries often find the same page
 
     def available(self) -> bool:

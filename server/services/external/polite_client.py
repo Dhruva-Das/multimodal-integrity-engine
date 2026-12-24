@@ -14,9 +14,9 @@ class PoliteClient:
     def __init__(
         self,
         client: httpx.Client,
-        min_interval: float = 0.5,
+        min_interval: float,
         retries: int = 2,
-        max_wait: float = 30.0,
+        max_wait: float = 65.0,  # these limits are counted per minute
         sleep: Callable[[float], None] = time.sleep,
     ):
         self.client = client

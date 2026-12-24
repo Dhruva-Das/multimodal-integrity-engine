@@ -10,6 +10,7 @@ from services.external.knowledge_base import load_knowledge_base, parse_kb_file
 from services.external.polite_client import PoliteClient
 from services.external.providers.base import SearchHit
 from services.external.providers.mock import MockProvider
+from services.external.providers.wikipedia import WikipediaProvider
 from services.external.web_cache import WebCache
 from services.external.web_search import passes_download_filter, search_sources
 from tests.doc_factory import make_doc
@@ -139,3 +140,8 @@ def test_a_second_provider_covers_for_the_first(tmp_path):
     sources, log = search_sources([doc], EngineConfig(), providers, WebCache(tmp_path / "w.sqlite"))
     assert sources and log.unanswered == 0
     assert Flag.WEB_SEARCH_INCOMPLETE not in doc.flags
+
+
+def test_wikipedia_pace_stays_within_the_published_limits():
+    assert 60 / WikipediaProvider(None).client.min_interval < 10
+    assert 60 / WikipediaProvider("https://example.org/tool").client.min_interval < 200
