@@ -141,6 +141,25 @@ def downgrade_isolated_paraphrases(
     return evidence
 
 
+def downgrade_unsupported_paraphrases(
+    evidence: list[SentenceEvidence], cfg: EvidenceConfig
+) -> list[SentenceEvidence]:
+    """Same meaning in different words is expected when people answer the same question.
+
+    A document pair keeps its paraphrase matches only if at least one of its sentences
+    shares wording too. The others stay in the report as suspects for a reviewer."""
+    wording: dict[tuple[str, str], float] = {}
+    for e in evidence:
+        pair = (e.query_doc, e.source_doc)
+        wording[pair] = max(wording.get(pair, 0.0), e.containment)
+    for e in evidence:
+        external = e.source_kind is SourceKind.EXTERNAL
+        need = cfg.min_shared_wording_external if external else cfg.min_shared_wording_peer
+        if e.label is MatchLabel.PARAPHRASE and wording[e.query_doc, e.source_doc] < need:
+            e.label = MatchLabel.PARAPHRASE_SUSPECT
+    return evidence
+
+
 def apply_evidence_minimum(
     evidence: list[SentenceEvidence], queries: dict[str, EmbeddedDoc], cfg: EvidenceConfig
 ) -> list[SentenceEvidence]:

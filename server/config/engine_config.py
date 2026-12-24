@@ -113,6 +113,10 @@ class EvidenceConfig(BaseModel):
     # this many sentences of ours in the source (rules out topical hits stitched together
     # from all over a long article)
     paraphrase_source_window: int = 8
+    # a pair matched on meaning alone counts only if some sentence also shares this much
+    # wording (3-gram containment); otherwise two honest answers to one question match
+    min_shared_wording_peer: float = 0.25
+    min_shared_wording_external: float = 0.0
     verify: bool = False  # --verify: cross-encoder second look at suspects
     cross_encoder: str = "cross-encoder/stsb-distilroberta-base"
     cross_encoder_promote: float = 0.80
