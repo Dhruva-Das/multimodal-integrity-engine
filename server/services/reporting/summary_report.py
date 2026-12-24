@@ -115,6 +115,8 @@ def summary_markdown(summary: dict) -> str:
         out += ["", "## Skipped (not submissions)", ""]
         out += [f"- {s['file']}: {s['reason']}" for s in summary["skipped_files"]]
     run = summary["run"]
+    if run.get("web_search") == "off":
+        out += ["", "Web not searched: External % covers the local reference library only."]
     out += [
         "",
         f"_{run.get('documents')} files · {run.get('elapsed_s')} s · engine "

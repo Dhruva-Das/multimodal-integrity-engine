@@ -55,7 +55,7 @@ If teams submit multiple files (e.g., a written report and a pitch video), drop 
 
 ### Optional web search
 
-External checks always run against `reference_corpus/`. When network access is enabled, the engine also queries providers in order: the Wikipedia API (no key needed), Tavily (if `TAVILY_API_KEY` is set in `.env`; the free tier is sufficient), and finally a mock fallback so the code path stays testable offline. Responses are cached under `.cache/web`. Copy `.env.example` to `.env` for local secrets (`.env` is gitignored).
+External checks always run against `reference_corpus/`. Web search is added when `.env` (copied from `.env.example`, gitignored) has a `TAVILY_API_KEY`, a `WIKIPEDIA_USER_AGENT_CONTACT` (your own URL or email, which Wikipedia requires for a usable request rate), or both. It sends short phrases from each submission to those services. With neither set, the reports say that the web was not searched. If a search fails, the affected submission is flagged `WEB_SEARCH_INCOMPLETE`. Responses are cached under `.cache/web`.
 
 ### HTTP API & Docker
 

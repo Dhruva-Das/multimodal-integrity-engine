@@ -100,6 +100,8 @@ def build_markdown_report(r: dict) -> str:
     for issue in r["issues"]:
         out.append(f"- {issue['severity'].title()}: {issue['code']}: {issue['message']}")
     man = r["manifest"]
+    if man.get("web_search") == "off":
+        out.append("- Web not searched: external % covers the local reference library only")
     out += [
         "",
         f"_Engine {man.get('engine_version')} · config {man.get('config_hash')} · "

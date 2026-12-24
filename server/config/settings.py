@@ -44,6 +44,7 @@ class Settings(BaseSettings):
     # External search
     SEARCH_PROVIDER: str = "tavily"
     TAVILY_API_KEY: str | None = None
+    TAVILY_API_KEY_FALLBACK: str | None = None
     EXA_API_KEY: str | None = None
     WIKIPEDIA_USER_AGENT_CONTACT: str | None = None
     INTEGRITY_OFFLINE: bool = False

@@ -1,7 +1,7 @@
 """Find candidate external sources on the web for each submission.
 
 For each document: build a few queries, ask the providers in order
-(Wikipedia, then Tavily/Exa if a key is set, then the mock), keep only
+(Wikipedia if a contact is set, Tavily/Exa if a key is set, then the mock), keep only
 results whose text actually overlaps the document (the PAN "download filter"),
 fetch full text when the provider didn't return it, and turn each page into a
 reference Document. Everything is cached; any network problem just means
@@ -48,7 +48,8 @@ class WebSearchLog:
 def default_providers(cfg: EngineConfig) -> list[SearchProvider]:
     providers: list[SearchProvider] = []
     for name in cfg.external.providers:
-        if name == "wikipedia":
+        # without a contact Wikipedia allows 10 requests a minute, too few for a batch
+        if name == "wikipedia" and settings.WIKIPEDIA_USER_AGENT_CONTACT:
             providers.append(
                 WikipediaProvider(
                     settings.WIKIPEDIA_USER_AGENT_CONTACT, cfg.external.request_timeout_s
@@ -59,7 +60,10 @@ def default_providers(cfg: EngineConfig) -> list[SearchProvider]:
                 providers.append(ExaProvider(settings.EXA_API_KEY, cfg.external.request_timeout_s))
             else:
                 providers.append(
-                    TavilyProvider(settings.TAVILY_API_KEY, cfg.external.request_timeout_s)
+                    TavilyProvider(
+                        [settings.TAVILY_API_KEY, settings.TAVILY_API_KEY_FALLBACK],
+                        cfg.external.request_timeout_s,
+                    )
                 )
         elif name == "mock":
             providers.append(MockProvider())
