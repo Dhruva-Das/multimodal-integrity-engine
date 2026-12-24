@@ -37,7 +37,45 @@ Nine files share an identical hand-written case prompt and reference list at the
 
 ---
 
-## Results
+## Independent evaluation
+
+The 15 files above are a development set, so on 24 December 2026 the frozen engine was also run once on public data that played no part in building it. The [plan](evaluation/independent/PLAN.md), with samples, scores and rules, was pushed in commit `9f33ee5` before any of this data was scored. Nothing was tuned afterwards. Brackets are 95% intervals; per-item results are in `evaluation/independent/results/`.
+
+| Test | Result |
+|---|---|
+| Copied student answers flagged (Clough & Stevenson, whole class) | 55 of 57, 96% [88, 99] |
+| **Honest student answers flagged, same test** | **22 of 38, 58% [42, 72]** |
+| Reworded passages traced to their source (Webis-CPC-11) | 237 of 300, 79% [74, 83] |
+| Unrelated passages flagged, same test | 0 of 300, 0% [0, 1.3] |
+| Copied spans in documents, all types (PAN) | precision 0.92, recall 0.54, plagdet 0.64 [0.59, 0.68] |
+| LLM essays called AI (DACTYL) | 145 of 250, 58% [52, 64] |
+| Essays by English learners called AI, same test | 8 of 250, 3.2% [1.6, 6.2] |
+
+### What it shows
+
+**Honest answers to the same question are flagged far too often.** This is the most serious weakness found, and the 15 files did not show it. With the whole class in one batch, 22 of 38 honest answers were flagged, 12 of them HIGH. Checked one at a time, 11 of 38 were flagged, 2 of them HIGH. So about half the false alarms come from comparing classmates with each other, and the rest from overlap with the Wikipedia article on the topic. These are short answers defining textbook terms, where similar wording is hard to avoid. Longer business reports may do better, but this test can't show that.
+
+**Copying is found well unless the text is scrambled or condensed.** Heavily reworded student answers were flagged in 18 of 19 cases. By type of copying in the PAN documents:
+
+| Type | Pairs with copying | Flagged | Precision | Recall |
+|---|---|---|---|---|
+| Verbatim | 60 | 60 | 0.92 | 0.87 |
+| Machine-translated and back | 60 | 40 | 0.92 | 0.47 |
+| Randomly scrambled | 60 | 26 | 0.90 | 0.27 |
+| Summarised | 10 | 9 | 1.00 | 0.36 |
+
+Only 10 of the 60 sampled summary pairs contain copying, which was not known when the plan was written, so that row is weak evidence. None of the 110 pairs without copying was flagged (60 planned, plus those 50).
+
+**The AI score rarely accuses a human, but misses many LLM essays.** AUROC is 0.93 [0.90, 0.96], below the 0.986 measured on the development reference set. Detection varies by model: 26% of Claude 3.5 Haiku essays and 38% of Claude 3.5 Sonnet, against 76% for Gemini 1.5 Flash. Groups are small (14 to 34 essays). A further 77 of the 250 human essays were reported as inconclusive. Precision was 95%, but only because half the essays were AI-written. If 1 essay in 10 were, the same rates would give about 67%.
+
+### What it does not show
+
+- Speech transcription, PDF extraction and full-length business reports have no independent test.
+- Essays were fully human or fully AI-written. Edited AI drafts and LLM rewording were not tested, and the LLMs date from 2024.
+- Wrapped lines were joined before testing. The engine's loader for plain-text reference files treats each line as a paragraph, so a hard-wrapped `.txt` source is matched less well than shown here. This is a known bug.
+- The Clough texts came from a mirror, and overlap between the essays and the classifier's training data was only checked by sampling. The plan has the details.
+
+## Results on the development set
 
 ### Risk verdicts
 

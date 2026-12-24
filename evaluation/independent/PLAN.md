@@ -88,3 +88,12 @@ python evaluation/independent/run.py ai
 
 ## Log
 
+All times are IST on 24 December 2026. All four result files come from commit `9f33ee5` with configuration `5461ea6fdad9`.
+
+- **16:17** Clough, then Webis, run once. Both completed.
+- **16:46** Essay test started. Stopped at about 17:13, after at least 200 essays, because the laptop ran low on memory. Scores are only written at the end, so none were saved or seen.
+- **17:15** PAN test, run once out of order while memory was short. Completed.
+- **17:50** Essay test restarted. The laptop went to sleep seconds later and the script then hung on a dead network connection. No essay had been scored. Stopped.
+- **18:13** Essay test restarted with `HF_HUB_OFFLINE=1`, using the same cached models. Completed.
+- **Addition after seeing results:** only 10 of the 60 sampled PAN summary pairs contain copying. The planned "documents flagged" rate for that type (9 of 60) is therefore misleading, and EVALUATION.md reports 9 of 10 instead, with the other 50 counted as clean documents.
+- The script and engine were not changed between runs.

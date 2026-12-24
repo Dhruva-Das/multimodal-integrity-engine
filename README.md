@@ -112,7 +112,20 @@ discover -> extract -> normalise & segment -> mask shared text -> embed
 
 ## Evaluation summary
 
-Full methodology, ablations, and failure post-mortems are in [EVALUATION.md](EVALUATION.md). Running `python evaluation/evaluate.py` offline against `sample_submissions/dataset_manifest.json` gives:
+Full methodology, ablations, and failure post-mortems are in [EVALUATION.md](EVALUATION.md).
+
+**Independent data.** The frozen engine was run once on public datasets it had never seen, following a [plan](evaluation/independent/PLAN.md) published first:
+
+| Check | Result (95% interval) |
+|---|---|
+| Copied student answers flagged | 96% (88–99) |
+| Honest answers to the same question flagged | **58% (42–72), a known weakness** |
+| Reworded passages traced to their source | 79% (74–83) |
+| Unrelated passages flagged | 0 of 300 |
+| LLM essays called AI | 58% (52–64) |
+| Essays by English learners called AI | 3.2% (1.6–6.2) |
+
+**Development set.** The engine was built against these 15 files, so read the numbers as a regression check, not as expected accuracy. Running `python evaluation/evaluate.py` offline against `sample_submissions/dataset_manifest.json` gives:
 
 | Check | Result |
 |---|---|
@@ -165,6 +178,8 @@ On compute cost, 10k PDFs plus 10k five-minute videos work out to a few dozen GP
 
 ## Known limitations
 
+- **Honest answers to the same question get flagged.** In a class of short definition-style answers, 58% of the uncopied ones were rated MEDIUM or HIGH. Treat a peer match on such questions as a prompt to read both answers.
+- **Hard-wrapped `.txt` reference files match poorly.** The loader reads each line as a paragraph. Put each paragraph on one line.
 - **Frontier LLM prose evades open detectors.** The single LLM-written test submission (`sub_06`) scores `5%`, reinforcing why the AI signal is strictly advisory.
 - **Heavy typos degrade dense embeddings.** Misspellings fracture MiniLM's WordPiece tokens; `sub_08` still reaches `HIGH`, but only 51% of its paraphrased words cross the match threshold.
 - **Word-scrambled negatives (PAWS).** Sentence-level cosine on MiniLM struggles when two sentences share vocabulary but invert meaning. The `0.80` cosine floor and source-proximity neighbour check keep false positives down at the expense of some paraphrase recall.
