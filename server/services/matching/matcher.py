@@ -57,7 +57,7 @@ def run_matching(
         )
     evidence = downgrade_isolated_paraphrases(evidence, cfg.evidence)
     evidence = apply_evidence_minimum(evidence, q_by_id, cfg.evidence)
-    evidence = downgrade_unsupported_paraphrases(evidence, cfg.evidence)
+    evidence = downgrade_unsupported_paraphrases(evidence, q_by_id, cfg.evidence)
 
     matches = build_matches(
         evidence,

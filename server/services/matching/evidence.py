@@ -142,20 +142,28 @@ def downgrade_isolated_paraphrases(
 
 
 def downgrade_unsupported_paraphrases(
-    evidence: list[SentenceEvidence], cfg: EvidenceConfig
+    evidence: list[SentenceEvidence], queries: dict[str, EmbeddedDoc], cfg: EvidenceConfig
 ) -> list[SentenceEvidence]:
     """Same meaning in different words is expected when people answer the same question.
 
     A document pair keeps its paraphrase matches only if at least one of its sentences
-    shares wording too. The others stay in the report as suspects for a reviewer."""
+    shares wording too, or if they cover most of the submission (a full rewrite).
+    The others stay in the report as suspects for a reviewer."""
     wording: dict[tuple[str, str], float] = {}
+    covered: dict[tuple[str, str], int] = {}
     for e in evidence:
         pair = (e.query_doc, e.source_doc)
         wording[pair] = max(wording.get(pair, 0.0), e.containment)
+        if e.label.counted:
+            n_words = queries[e.query_doc].doc.sentences[e.query_sid].n_words
+            covered[pair] = covered.get(pair, 0) + n_words
     for e in evidence:
         external = e.source_kind is SourceKind.EXTERNAL
         need = cfg.min_shared_wording_external if external else cfg.min_shared_wording_peer
-        if e.label is MatchLabel.PARAPHRASE and wording[e.query_doc, e.source_doc] < need:
+        pair = (e.query_doc, e.source_doc)
+        if e.label is not MatchLabel.PARAPHRASE or wording[pair] >= need:
+            continue
+        if covered[pair] < cfg.full_rewrite_coverage * queries[e.query_doc].doc.assessable_words:
             e.label = MatchLabel.PARAPHRASE_SUSPECT
     return evidence
 

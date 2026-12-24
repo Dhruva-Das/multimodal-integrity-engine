@@ -117,6 +117,8 @@ class EvidenceConfig(BaseModel):
     # wording (3-gram containment); otherwise two honest answers to one question match
     min_shared_wording_peer: float = 0.25
     min_shared_wording_external: float = 0.0
+    # ... unless the match runs through most of the submission, as a full rewrite does
+    full_rewrite_coverage: float = 0.70
     verify: bool = False  # --verify: cross-encoder second look at suspects
     cross_encoder: str = "cross-encoder/stsb-distilroberta-base"
     cross_encoder_promote: float = 0.80
