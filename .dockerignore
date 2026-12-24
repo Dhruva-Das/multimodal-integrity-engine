@@ -1,6 +1,7 @@
 .venv
 .cache
 .env
+.env.*
 .git
 data
 data_raw
