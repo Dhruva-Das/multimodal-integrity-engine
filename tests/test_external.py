@@ -1,8 +1,13 @@
 from pathlib import Path
 
+import httpx
+import pytest
+
 from config.engine_config import EngineConfig, SegmentConfig
+from models.enums import Flag
 from services.external.keyphrases import build_queries
 from services.external.knowledge_base import load_knowledge_base, parse_kb_file
+from services.external.polite_client import PoliteClient
 from services.external.providers.base import SearchHit
 from services.external.providers.mock import MockProvider
 from services.external.web_cache import WebCache
@@ -79,3 +84,58 @@ def test_queries_include_exact_phrase():
     doc = make_doc("sub.docx", COPIED + " " + COPIED.replace("Indore", "Bhopal"))
     queries = build_queries(doc)
     assert queries and queries[0].startswith('"')
+
+
+def _polite(responses, **kwargs):
+    """PoliteClient over canned (status, headers) replies; also returns the waits it made."""
+    replies, waits = iter(responses), []
+
+    def handler(request):
+        status, headers = next(replies)
+        return httpx.Response(status, headers=headers)
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    return PoliteClient(client, min_interval=0, sleep=waits.append, **kwargs), waits
+
+
+def test_throttled_request_waits_as_long_as_asked():
+    client, waits = _polite([(429, {"retry-after": "7"}), (200, {})])
+    assert client.get("https://example.org", {}).status_code == 200
+    assert waits == [7]
+
+
+def test_long_block_is_not_waited_out():
+    client, waits = _polite([(429, {"retry-after": "600"})])
+    with pytest.raises(httpx.HTTPStatusError):
+        client.get("https://example.org", {})
+    assert waits == []
+
+
+class BrokenProvider:
+    name = "broken"
+    calls = 0
+
+    def available(self):
+        return True
+
+    def search(self, query, limit):
+        self.calls += 1
+        raise httpx.ConnectError("down")
+
+
+def test_unanswered_queries_flag_the_document_and_stop_the_provider(tmp_path):
+    docs = [make_doc(f"sub_{i}.docx", COPIED + f" Variant {i} differs a little.") for i in range(4)]
+    provider = BrokenProvider()
+    _, log = search_sources(docs, EngineConfig(), [provider], WebCache(tmp_path / "w.sqlite"))
+    assert provider.calls == 3
+    assert log.unanswered >= 4
+    assert all(Flag.WEB_SEARCH_INCOMPLETE in d.flags for d in docs)
+
+
+def test_a_second_provider_covers_for_the_first(tmp_path):
+    doc = make_doc("sub.docx", COPIED)
+    hit = SearchHit("Dark store", "https://example.org/d", "", WIKI.split("=" * 58)[1], "mock")
+    providers = [BrokenProvider(), MockProvider({"": [hit]})]
+    sources, log = search_sources([doc], EngineConfig(), providers, WebCache(tmp_path / "w.sqlite"))
+    assert sources and log.unanswered == 0
+    assert Flag.WEB_SEARCH_INCOMPLETE not in doc.flags

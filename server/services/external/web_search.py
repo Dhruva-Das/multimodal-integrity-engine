@@ -5,7 +5,8 @@ For each document: build a few queries, ask the providers in order
 results whose text actually overlaps the document (the PAN "download filter"),
 fetch full text when the provider didn't return it, and turn each page into a
 reference Document. Everything is cached; any network problem just means
-fewer sources, never a failed run.
+fewer sources, never a failed run. A document whose queries got no answer is
+flagged WEB_SEARCH_INCOMPLETE, so 0% external is not mistaken for a clean check.
 """
 
 from __future__ import annotations
@@ -16,6 +17,7 @@ from dataclasses import dataclass, field
 from config import settings
 from config.engine_config import EngineConfig
 from models.document_models import Document
+from models.enums import Flag
 from services.external.keyphrases import build_queries
 from services.external.page_fetcher import fetch_text
 from services.external.providers.base import SearchHit, SearchProvider
@@ -29,12 +31,15 @@ from services.normalization.match_text import normalize_for_matching
 from utils.text_metrics import containment, word_ngrams
 
 logger = logging.getLogger(__name__)
+GIVE_UP_AFTER = 3  # failures in a row before a provider is skipped for the rest of the run
 
 
 @dataclass
 class WebSearchLog:
     queries: int = 0
     cache_hits: int = 0
+    unanswered: int = 0  # queries that no provider answered
+    failures: dict[str, int] = field(default_factory=dict)  # current streak per provider
     providers_used: set[str] = field(default_factory=set)
     errors: list[str] = field(default_factory=list)
     sources: list[dict] = field(default_factory=list)
@@ -86,6 +91,10 @@ def search_sources(
         grams5, grams4 = word_ngrams(tokens, 5), word_ngrams(tokens, 4)
         for query in build_queries(doc, cfg.external.max_queries_per_doc):
             hits = _query(query, providers, cache, cfg, log)
+            if hits is None:
+                log.unanswered += 1
+                doc.flags.add(Flag.WEB_SEARCH_INCOMPLETE)
+                continue
             for hit in hits:
                 if hit.url in found:
                     continue
@@ -120,21 +129,32 @@ def _query(
     cache: WebCache,
     cfg: EngineConfig,
     log: WebSearchLog,
-) -> list[SearchHit]:
+) -> list[SearchHit] | None:
+    """Hits from all providers, or None when none of them could answer."""
     hits: list[SearchHit] = []
+    answered = False
     for provider in providers:
         cached = cache.get_hits(provider.name, query)
         if cached is not None:
             log.cache_hits += 1
+            answered = True
             hits.extend(cached)
+            continue
+        if log.failures.get(provider.name, 0) >= GIVE_UP_AFTER:
             continue
         try:
             result = provider.search(query, cfg.external.results_per_query)
             log.queries += 1
             log.providers_used.add(provider.name)
+            log.failures[provider.name] = 0
+            answered = True
             cache.put_hits(provider.name, query, result)
             hits.extend(result)
         except Exception as exc:  # quota, network, bad key: move on to the next provider
+            streak = log.failures.get(provider.name, 0) + 1
+            log.failures[provider.name] = streak
             log.errors.append(f"{provider.name}: {type(exc).__name__}")
             logger.info("provider %s failed for %r: %s", provider.name, query, exc)
-    return hits
+            if streak == GIVE_UP_AFTER:
+                logger.warning("provider %s keeps failing, skipped from here on", provider.name)
+    return hits if answered else None

@@ -186,9 +186,15 @@ def _external_sources(
         cache = WebCache(cache_root / "web.sqlite" if cache_root else None)
         web_docs, log = search_sources(active, cfg, default_providers(cfg), cache)
         kb_docs += web_docs
+        if log.unanswered:
+            logger.warning(
+                "web search incomplete: %s queries got no answer, see WEB_SEARCH_INCOMPLETE",
+                log.unanswered,
+            )
         info["web"] = {
             "queries": log.queries,
             "cache_hits": log.cache_hits,
+            "unanswered": log.unanswered,
             "providers": sorted(log.providers_used),
             "errors": log.errors[:20],
             "sources": log.sources,

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import httpx
 
+from services.external.polite_client import PoliteClient
 from services.external.providers.base import SearchHit
 
 API = "https://en.wikipedia.org/w/api.php"
@@ -15,7 +16,8 @@ class WikipediaProvider:
     def __init__(self, contact: str | None = None, timeout: float = 15):
         ua = "integrity-engine/0.1 (educational project"
         ua += f"; {contact})" if contact else ")"
-        self.client = httpx.Client(headers={"User-Agent": ua}, timeout=timeout)
+        self.client = PoliteClient(httpx.Client(headers={"User-Agent": ua}, timeout=timeout))
+        self._pages: dict[str, SearchHit | None] = {}  # different queries often find the same page
 
     def available(self) -> bool:
         return True
@@ -31,11 +33,12 @@ class WikipediaProvider:
                 "format": "json",
             },
         )
-        r.raise_for_status()
         titles = [h["title"] for h in r.json().get("query", {}).get("search", [])]
-        hits = []
-        # full-text extracts come back one page per request, so ask for each title separately
-        for title in titles:
+        return [page for title in titles if (page := self._page(title))]
+
+    def _page(self, title: str) -> SearchHit | None:
+        """Full text of one article (the API returns whole extracts one page at a time)."""
+        if title not in self._pages:
             r = self.client.get(
                 API,
                 params={
@@ -48,15 +51,15 @@ class WikipediaProvider:
                     "formatversion": 2,
                 },
             )
-            r.raise_for_status()
-            for page in r.json().get("query", {}).get("pages", []):
-                text = page.get("extract") or ""
-                if not text:
-                    continue
-                revid = (page.get("revisions") or [{}])[0].get("revid")
-                url = (
-                    f"https://en.wikipedia.org/w/index.php?title={page['title'].replace(' ', '_')}"
-                )
-                url += f"&oldid={revid}" if revid else ""
-                hits.append(SearchHit(page["title"], url, text[:500], text, self.name))
-        return hits
+            pages = r.json().get("query", {}).get("pages", [])
+            self._pages[title] = self._to_hit(pages[0]) if pages else None
+        return self._pages[title]
+
+    def _to_hit(self, page: dict) -> SearchHit | None:
+        text = page.get("extract") or ""
+        if not text:
+            return None
+        revid = (page.get("revisions") or [{}])[0].get("revid")
+        url = f"https://en.wikipedia.org/w/index.php?title={page['title'].replace(' ', '_')}"
+        url += f"&oldid={revid}" if revid else ""
+        return SearchHit(page["title"], url, text[:500], text, self.name)
