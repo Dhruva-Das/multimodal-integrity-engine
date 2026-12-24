@@ -1,0 +1,3650 @@
+{
+ "task": "ai",
+ "commit": "9f33ee5e03023a02d5795af68cfd984d664529e7",
+ "config_hash": "5461ea6fdad9",
+ "seed": 20261224,
+ "seconds": 2709,
+ "summary": {
+  "humans_called_ai": {
+   "hits": 8,
+   "n": 250,
+   "rate": 0.032,
+   "ci95": [
+    0.016,
+    0.062
+   ]
+  },
+  "ai_found": {
+   "hits": 145,
+   "n": 250,
+   "rate": 0.58,
+   "ci95": [
+    0.518,
+    0.64
+   ]
+  },
+  "precision": {
+   "hits": 145,
+   "n": 153,
+   "rate": 0.948,
+   "ci95": [
+    0.9,
+    0.973
+   ]
+  },
+  "auroc": {
+   "value": 0.931,
+   "ci95": [
+    0.904,
+    0.955
+   ]
+  },
+  "no_verdict": {
+   "human": 0,
+   "ai": 0
+  },
+  "ai_found_by_model": {
+   "DeepSeek-V3": {
+    "hits": 16,
+    "n": 22,
+    "rate": 0.727,
+    "ci95": [
+     0.518,
+     0.868
+    ]
+   },
+   "claude-3-5-haiku-20241022": {
+    "hits": 8,
+    "n": 31,
+    "rate": 0.258,
+    "ci95": [
+     0.137,
+     0.432
+    ]
+   },
+   "claude-3-5-sonnet-20241022": {
+    "hits": 8,
+    "n": 21,
+    "rate": 0.381,
+    "ci95": [
+     0.208,
+     0.591
+    ]
+   },
+   "gemini-1.5-flash": {
+    "hits": 16,
+    "n": 21,
+    "rate": 0.762,
+    "ci95": [
+     0.549,
+     0.894
+    ]
+   },
+   "gemini-1.5-pro": {
+    "hits": 22,
+    "n": 34,
+    "rate": 0.647,
+    "ci95": [
+     0.479,
+     0.785
+    ]
+   },
+   "gpt-4o-2024-11-20": {
+    "hits": 9,
+    "n": 14,
+    "rate": 0.643,
+    "ci95": [
+     0.388,
+     0.837
+    ]
+   },
+   "gpt-4o-mini": {
+    "hits": 21,
+    "n": 29,
+    "rate": 0.724,
+    "ci95": [
+     0.543,
+     0.853
+    ]
+   },
+   "llama-3.2-90b": {
+    "hits": 13,
+    "n": 25,
+    "rate": 0.52,
+    "ci95": [
+     0.335,
+     0.7
+    ]
+   },
+   "llama-3.3-70b": {
+    "hits": 11,
+    "n": 18,
+    "rate": 0.611,
+    "ci95": [
+     0.386,
+     0.797
+    ]
+   },
+   "mistral-large-latest": {
+    "hits": 10,
+    "n": 16,
+    "rate": 0.625,
+    "ci95": [
+     0.386,
+     0.815
+    ]
+   },
+   "mistral-small-latest": {
+    "hits": 11,
+    "n": 19,
+    "rate": 0.579,
+    "ci95": [
+     0.363,
+     0.769
+    ]
+   }
+  }
+ },
+ "items": [
+  {
+   "id": 204380,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205519,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205933,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206376,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 206025,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205040,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204036,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205192,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206032,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204606,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 203926,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206213,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 203911,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204751,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204249,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 204856,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205163,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205154,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 30.0
+  },
+  {
+   "id": 205971,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 204745,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206367,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206161,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 75.0
+  },
+  {
+   "id": 204862,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 204462,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205702,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205227,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204425,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 204443,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205794,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 206470,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206044,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 206399,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204060,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204464,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205209,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 10.0
+  },
+  {
+   "id": 206110,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204093,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204921,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204576,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 206351,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 205226,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205481,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204230,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204748,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 204385,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204721,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 60.0
+  },
+  {
+   "id": 204282,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205653,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204051,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204661,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 206069,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 206305,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205266,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205877,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206217,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205651,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204241,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204666,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205001,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204835,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205922,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204795,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205631,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205402,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204532,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 25.0
+  },
+  {
+   "id": 203914,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205638,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206429,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206066,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204993,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204175,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205248,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205853,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 205929,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205297,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 204992,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 10.0
+  },
+  {
+   "id": 205020,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204485,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 40.0
+  },
+  {
+   "id": 203976,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205098,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 5.0
+  },
+  {
+   "id": 206040,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204206,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206145,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205392,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204738,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204688,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205123,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205200,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204381,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204199,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204675,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 5.0
+  },
+  {
+   "id": 206157,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205878,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206095,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 203943,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204680,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204205,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206442,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 25.0
+  },
+  {
+   "id": 206244,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 10.0
+  },
+  {
+   "id": 206352,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 205884,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204998,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204195,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205529,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 204445,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205334,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 70.0
+  },
+  {
+   "id": 204063,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204961,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 205875,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 205331,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 206308,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206036,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205669,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206130,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204943,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205570,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205225,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 206220,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205457,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204796,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204384,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 205815,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 60.0
+  },
+  {
+   "id": 205124,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 75.0
+  },
+  {
+   "id": 205866,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206073,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205974,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205984,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206185,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 206230,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205677,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 205803,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 206076,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205861,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 50.0
+  },
+  {
+   "id": 204600,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204542,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204276,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205474,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204758,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205633,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204265,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 10.0
+  },
+  {
+   "id": 204353,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205306,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204495,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204817,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205151,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205609,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 70.0
+  },
+  {
+   "id": 204777,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204399,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205894,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205839,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 204112,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205511,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204642,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205593,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205363,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204292,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204312,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 40.0
+  },
+  {
+   "id": 205935,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204872,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 203995,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 25.0
+  },
+  {
+   "id": 205589,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205118,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 75.0
+  },
+  {
+   "id": 203994,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204187,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 40.0
+  },
+  {
+   "id": 205371,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 204720,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 204781,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 206209,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205788,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205356,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205389,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204318,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205067,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204778,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205288,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204460,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205528,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205002,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204461,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 85.0
+  },
+  {
+   "id": 206012,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205770,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 20.0
+  },
+  {
+   "id": 205466,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206254,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206007,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204530,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205254,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 206380,
+   "label": 0,
+   "model": "human",
+   "band": "ELEVATED",
+   "probability": 70.0
+  },
+  {
+   "id": 206243,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 205741,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 204655,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206369,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204977,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206316,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204293,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205504,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 30.0
+  },
+  {
+   "id": 206441,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204404,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204208,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204936,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 55.0
+  },
+  {
+   "id": 205055,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204510,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204582,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 30.0
+  },
+  {
+   "id": 204252,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205258,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 204577,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205459,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 205353,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205208,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204301,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205431,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205303,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204791,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205177,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 203993,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204364,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 10.0
+  },
+  {
+   "id": 206175,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204357,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 204538,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 206147,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 205856,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204558,
+   "label": 0,
+   "model": "human",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 5.0
+  },
+  {
+   "id": 204509,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206315,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 205375,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 65.0
+  },
+  {
+   "id": 204377,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 204506,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 10.0
+  },
+  {
+   "id": 204760,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 40.0
+  },
+  {
+   "id": 204988,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 205078,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 60.0
+  },
+  {
+   "id": 204478,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206422,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 204549,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 60.0
+  },
+  {
+   "id": 204179,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 206029,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205281,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205089,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205909,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204064,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 205972,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 204219,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 10.0
+  },
+  {
+   "id": 204588,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 204566,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206245,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 205760,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206259,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 204752,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 206437,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 206057,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 203957,
+   "label": 0,
+   "model": "human",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 205077,
+   "label": 0,
+   "model": "human",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 629463,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627608,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627660,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 627757,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 625371,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 60.0
+  },
+  {
+   "id": 625377,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 30.0
+  },
+  {
+   "id": 627755,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 30.0
+  },
+  {
+   "id": 629523,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 75.0
+  },
+  {
+   "id": 629557,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629555,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 90.0
+  },
+  {
+   "id": 629505,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 627579,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 629410,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627739,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 95.0
+  },
+  {
+   "id": 625398,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 625373,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 626835,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 629530,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 25.0
+  },
+  {
+   "id": 627173,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625454,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627655,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 627213,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 625334,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 627247,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 627781,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 629572,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 625529,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627223,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 625517,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 625417,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625347,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 65.0
+  },
+  {
+   "id": 629529,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627200,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 627180,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 25.0
+  },
+  {
+   "id": 628449,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 629446,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627205,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 75.0
+  },
+  {
+   "id": 629448,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628464,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627775,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627192,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 627217,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627731,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 625475,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625472,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627818,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 625444,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 628441,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627809,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 625368,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 35.0
+  },
+  {
+   "id": 629535,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625538,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627667,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 626827,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625451,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625496,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625413,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627627,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627623,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "INCONCLUSIVE",
+   "probability": 60.0
+  },
+  {
+   "id": 625317,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 626841,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627606,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 70.0
+  },
+  {
+   "id": 628420,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 625328,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 625350,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 625465,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 626820,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627783,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629579,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 627596,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 627641,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629500,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 90.0
+  },
+  {
+   "id": 629533,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628492,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627618,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627778,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 625429,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 625340,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 50.0
+  },
+  {
+   "id": 629425,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627746,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627750,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 629577,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 626866,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 628502,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625558,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 627211,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627636,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629546,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625514,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625559,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627735,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 628453,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625495,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625569,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 629513,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 70.0
+  },
+  {
+   "id": 625374,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 625434,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627214,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629570,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 75.0
+  },
+  {
+   "id": 629580,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629438,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627581,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628479,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625523,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 627179,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629492,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625542,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628469,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629540,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629531,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627797,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 625530,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628487,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627226,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 628425,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 626789,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 55.0
+  },
+  {
+   "id": 628504,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627805,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627240,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627801,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627645,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 628488,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628462,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625435,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629511,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627580,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627789,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 626846,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 55.0
+  },
+  {
+   "id": 629482,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 627683,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 625535,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628470,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629521,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627714,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 65.0
+  },
+  {
+   "id": 628491,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628503,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 625469,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627812,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 628421,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627770,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 629486,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629496,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 626819,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 625547,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 629541,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627234,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 627761,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629510,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 627708,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627577,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627175,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627715,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 626825,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 629522,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 80.0
+  },
+  {
+   "id": 625500,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627726,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629573,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628474,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627773,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629495,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 75.0
+  },
+  {
+   "id": 625479,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629504,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627716,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 25.0
+  },
+  {
+   "id": 627184,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625539,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 65.0
+  },
+  {
+   "id": 629476,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 629509,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 85.0
+  },
+  {
+   "id": 629550,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 627765,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625567,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 45.0
+  },
+  {
+   "id": 629449,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627763,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 55.0
+  },
+  {
+   "id": 629571,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625407,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625433,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 625324,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 628440,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625321,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627600,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628498,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629412,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627630,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625524,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 625415,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 626793,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "INCONCLUSIVE",
+   "probability": 15.0
+  },
+  {
+   "id": 627672,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625501,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 60.0
+  },
+  {
+   "id": 629578,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628456,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 629421,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 628499,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627767,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 625544,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625394,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 75.0
+  },
+  {
+   "id": 627717,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627741,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INSUFFICIENT_TEXT",
+   "probability": 95.0
+  },
+  {
+   "id": 625511,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627758,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627719,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 628438,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 626858,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625409,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625438,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628481,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625416,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628429,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625419,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627617,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625521,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 626854,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627686,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627792,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627225,
+   "label": 1,
+   "model": "llama-3.3-70b",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625342,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 20.0
+  },
+  {
+   "id": 627754,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 625447,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 628437,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 627628,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 629501,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625326,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "LOW",
+   "probability": 25.0
+  },
+  {
+   "id": 627569,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627776,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 70.0
+  },
+  {
+   "id": 625370,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 628450,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 65.0
+  },
+  {
+   "id": 626851,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625546,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627582,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627637,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "INCONCLUSIVE",
+   "probability": 5.0
+  },
+  {
+   "id": 626797,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625339,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "LOW",
+   "probability": 20.0
+  },
+  {
+   "id": 629497,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625327,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 625513,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "INCONCLUSIVE",
+   "probability": 55.0
+  },
+  {
+   "id": 627689,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 10.0
+  },
+  {
+   "id": 629567,
+   "label": 1,
+   "model": "gemini-1.5-pro",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627690,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "LOW",
+   "probability": 15.0
+  },
+  {
+   "id": 627558,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 626853,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 627586,
+   "label": 1,
+   "model": "gemini-1.5-flash",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627732,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 629494,
+   "label": 1,
+   "model": "gpt-4o-2024-11-20",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 626829,
+   "label": 1,
+   "model": "mistral-large-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  },
+  {
+   "id": 625508,
+   "label": 1,
+   "model": "llama-3.2-90b",
+   "band": "LOW",
+   "probability": 5.0
+  },
+  {
+   "id": 625336,
+   "label": 1,
+   "model": "claude-3-5-sonnet-20241022",
+   "band": "ELEVATED",
+   "probability": 90.0
+  },
+  {
+   "id": 625467,
+   "label": 1,
+   "model": "DeepSeek-V3",
+   "band": "INCONCLUSIVE",
+   "probability": 80.0
+  },
+  {
+   "id": 627671,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 85.0
+  },
+  {
+   "id": 627698,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 80.0
+  },
+  {
+   "id": 628435,
+   "label": 1,
+   "model": "gpt-4o-mini",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627808,
+   "label": 1,
+   "model": "claude-3-5-haiku-20241022",
+   "band": "INCONCLUSIVE",
+   "probability": 85.0
+  },
+  {
+   "id": 627718,
+   "label": 1,
+   "model": "mistral-small-latest",
+   "band": "ELEVATED",
+   "probability": 95.0
+  }
+ ]
+}

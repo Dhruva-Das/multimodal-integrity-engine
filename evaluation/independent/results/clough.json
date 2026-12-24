@@ -1,0 +1,1851 @@
+{
+ "task": "clough",
+ "commit": "9f33ee5e03023a02d5795af68cfd984d664529e7",
+ "config_hash": "5461ea6fdad9",
+ "seed": 20261224,
+ "seconds": 955,
+ "summary": {
+  "whole_class": {
+   "flagged_by_category": {
+    "cut": {
+     "hits": 18,
+     "n": 19,
+     "rate": 0.947,
+     "ci95": [
+      0.754,
+      0.991
+     ]
+    },
+    "light": {
+     "hits": 19,
+     "n": 19,
+     "rate": 1.0,
+     "ci95": [
+      0.832,
+      1.0
+     ]
+    },
+    "heavy": {
+     "hits": 18,
+     "n": 19,
+     "rate": 0.947,
+     "ci95": [
+      0.754,
+      0.991
+     ]
+    },
+    "non": {
+     "hits": 22,
+     "n": 38,
+     "rate": 0.579,
+     "ci95": [
+      0.422,
+      0.721
+     ]
+    }
+   },
+   "auroc_external": {
+    "value": 0.955,
+    "ci95": [
+     0.921,
+     0.988
+    ]
+   },
+   "precision": {
+    "hits": 55,
+    "n": 77,
+    "rate": 0.714,
+    "ci95": [
+     0.605,
+     0.803
+    ]
+   },
+   "recall": {
+    "hits": 55,
+    "n": 57,
+    "rate": 0.965,
+    "ci95": [
+     0.881,
+     0.99
+    ]
+   }
+  },
+  "one_at_a_time": {
+   "flagged_by_category": {
+    "cut": {
+     "hits": 17,
+     "n": 19,
+     "rate": 0.895,
+     "ci95": [
+      0.686,
+      0.971
+     ]
+    },
+    "light": {
+     "hits": 19,
+     "n": 19,
+     "rate": 1.0,
+     "ci95": [
+      0.832,
+      1.0
+     ]
+    },
+    "heavy": {
+     "hits": 18,
+     "n": 19,
+     "rate": 0.947,
+     "ci95": [
+      0.754,
+      0.991
+     ]
+    },
+    "non": {
+     "hits": 11,
+     "n": 38,
+     "rate": 0.289,
+     "ci95": [
+      0.17,
+      0.448
+     ]
+    }
+   },
+   "auroc_external": {
+    "value": 0.955,
+    "ci95": [
+     0.921,
+     0.988
+    ]
+   },
+   "precision": {
+    "hits": 54,
+    "n": 65,
+    "rate": 0.831,
+    "ci95": [
+     0.722,
+     0.903
+    ]
+   },
+   "recall": {
+    "hits": 54,
+    "n": 57,
+    "rate": 0.947,
+    "ci95": [
+     0.856,
+     0.982
+    ]
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "g0pA_taska",
+   "student": "g0pA",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 11.1,
+   "peer": 25.0,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 11.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g0pA_taskb",
+   "student": "g0pA",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.7,
+   "peer": 93.7,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 93.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g0pA_taskc",
+   "student": "g0pA",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.4,
+   "peer": 92.4,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 92.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g0pA_taskd",
+   "student": "g0pA",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 54.4,
+   "peer": 75.1,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 54.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g0pA_taske",
+   "student": "g0pA",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 37.0,
+   "peer": 61.9,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 37.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g0pB_taska",
+   "student": "g0pB",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pB_taskb",
+   "student": "g0pB",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 0.0,
+   "peer": 19.1,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pB_taskc",
+   "student": "g0pB",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 78.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g0pB_taskd",
+   "student": "g0pB",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 76.4,
+   "peer": 76.4,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 76.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g0pB_taske",
+   "student": "g0pB",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 74.8,
+   "peer": 74.8,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 74.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g0pC_taska",
+   "student": "g0pC",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 28.6,
+   "peer": 68.9,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 28.6,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g0pC_taskb",
+   "student": "g0pC",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pC_taskc",
+   "student": "g0pC",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pC_taskd",
+   "student": "g0pC",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g0pC_taske",
+   "student": "g0pC",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 90.1,
+   "peer": 90.1,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 90.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g0pD_taska",
+   "student": "g0pD",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g0pD_taskb",
+   "student": "g0pD",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.2,
+   "peer": 91.2,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 91.2,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g0pD_taskc",
+   "student": "g0pD",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 76.2,
+   "peer": 76.2,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 76.2,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g0pD_taskd",
+   "student": "g0pD",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pD_taske",
+   "student": "g0pD",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pE_taska",
+   "student": "g0pE",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g0pE_taskb",
+   "student": "g0pE",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g0pE_taskc",
+   "student": "g0pE",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pE_taskd",
+   "student": "g0pE",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 50.8,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g0pE_taske",
+   "student": "g0pE",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g1pA_taska",
+   "student": "g1pA",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 10.2,
+   "peer": 35.4,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 10.2,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g1pA_taskb",
+   "student": "g1pA",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 35.6,
+   "peer": 50.7,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 35.6,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g1pA_taskc",
+   "student": "g1pA",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 36.8,
+   "peer": 69.8,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 36.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g1pA_taskd",
+   "student": "g1pA",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 53.3,
+   "peer": 53.3,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 53.3,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g1pA_taske",
+   "student": "g1pA",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 14.1,
+   "peer": 14.1,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 14.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g1pB_taska",
+   "student": "g1pB",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g1pB_taskb",
+   "student": "g1pB",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g1pB_taskc",
+   "student": "g1pB",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 66.1,
+   "peer": 85.5,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 66.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g1pB_taskd",
+   "student": "g1pB",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 57.7,
+   "peer": 57.7,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 57.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g1pB_taske",
+   "student": "g1pB",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 63.0,
+   "peer": 73.6,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 63.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g1pD_taska",
+   "student": "g1pD",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 71.4,
+   "peer": 71.4,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 71.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g1pD_taskb",
+   "student": "g1pD",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 30.6,
+   "peer": 80.2,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 30.6,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g1pD_taskc",
+   "student": "g1pD",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 61.9,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g1pD_taskd",
+   "student": "g1pD",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g1pD_taske",
+   "student": "g1pD",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 20.3,
+   "peer": 38.6,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 20.3,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g2pA_taska",
+   "student": "g2pA",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pA_taskb",
+   "student": "g2pA",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 57.7,
+   "peer": 80.4,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 57.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g2pA_taskc",
+   "student": "g2pA",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.0,
+   "peer": 87.0,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 87.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g2pA_taskd",
+   "student": "g2pA",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 32.3,
+   "peer": 64.6,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 32.3,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g2pA_taske",
+   "student": "g2pA",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 19.2,
+   "peer": 45.3,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 19.2,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g2pB_taska",
+   "student": "g2pB",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 41.8,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pB_taskb",
+   "student": "g2pB",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 0.0,
+   "peer": 22.2,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pB_taskc",
+   "student": "g2pB",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 22.9,
+   "peer": 75.6,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 22.9,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g2pB_taskd",
+   "student": "g2pB",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g2pB_taske",
+   "student": "g2pB",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g2pC_taska",
+   "student": "g2pC",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 65.0,
+   "peer": 65.0,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 65.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g2pC_taskb",
+   "student": "g2pC",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 54.9,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pC_taskc",
+   "student": "g2pC",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 23.3,
+   "peer": 40.1,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 23.3,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g2pC_taskd",
+   "student": "g2pC",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 31.1,
+   "peer": 92.9,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 31.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g2pC_taske",
+   "student": "g2pC",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 66.0,
+   "peer": 95.0,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 66.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g2pE_taska",
+   "student": "g2pE",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.3,
+   "peer": 93.3,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 93.3,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g2pE_taskb",
+   "student": "g2pE",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g2pE_taskc",
+   "student": "g2pE",
+   "category": "cut",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pE_taskd",
+   "student": "g2pE",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 49.1,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g2pE_taske",
+   "student": "g2pE",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 64.4,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g3pA_taska",
+   "student": "g3pA",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 23.1,
+   "peer": 45.2,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 23.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g3pA_taskb",
+   "student": "g3pA",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 86.1,
+   "peer": 82.8,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 86.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g3pA_taskc",
+   "student": "g3pA",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 64.8,
+   "peer": 94.5,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 64.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g3pA_taskd",
+   "student": "g3pA",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 94.9,
+   "peer": 98.0,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 94.9,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g3pA_taske",
+   "student": "g3pA",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 13.7,
+   "peer": 30.2,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 13.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g3pB_taska",
+   "student": "g3pB",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 18.7,
+   "peer": 18.7,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 18.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g3pB_taskb",
+   "student": "g3pB",
+   "category": "non",
+   "label": 0,
+   "risk": "HIGH",
+   "external": 33.9,
+   "peer": 51.0,
+   "excluded": 0.0,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 33.9,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g3pB_taskc",
+   "student": "g3pB",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 27.4,
+   "peer": 59.5,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 27.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g3pB_taskd",
+   "student": "g3pB",
+   "category": "light",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 34.8,
+   "peer": 34.8,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 34.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g3pB_taske",
+   "student": "g3pB",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g3pC_taska",
+   "student": "g3pC",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g3pC_taskb",
+   "student": "g3pC",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g3pC_taskc",
+   "student": "g3pC",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g3pC_taskd",
+   "student": "g3pC",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.4,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 92.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g3pC_taske",
+   "student": "g3pC",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 100.0,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g4pB_taska",
+   "student": "g4pB",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pB_taskb",
+   "student": "g4pB",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pB_taskc",
+   "student": "g4pB",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 62.8,
+   "peer": 87.4,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 62.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g4pB_taskd",
+   "student": "g4pB",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.1,
+   "peer": 88.9,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 84.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g4pB_taske",
+   "student": "g4pB",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.7,
+   "peer": 73.1,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 91.7,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g4pC_taska",
+   "student": "g4pC",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 93.3,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 100.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g4pC_taskb",
+   "student": "g4pC",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 0.0,
+   "peer": 29.1,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pC_taskc",
+   "student": "g4pC",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 0.0,
+   "peer": 24.4,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pC_taskd",
+   "student": "g4pC",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 97.9,
+   "peer": 97.9,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 97.9,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g4pC_taske",
+   "student": "g4pC",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 96.1,
+   "peer": 91.3,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 96.1,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g4pD_taska",
+   "student": "g4pD",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 58.9,
+   "peer": 58.9,
+   "excluded": 0.0,
+   "top_source": "kb:a.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 58.9,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:a.txt"
+   }
+  },
+  {
+   "id": "g4pD_taskb",
+   "student": "g4pD",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 0.0,
+   "peer": 70.7,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pD_taskc",
+   "student": "g4pD",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pD_taskd",
+   "student": "g4pD",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 12.0,
+   "peer": 33.8,
+   "excluded": 0.0,
+   "top_source": "kb:d.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 12.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:d.txt"
+   }
+  },
+  {
+   "id": "g4pD_taske",
+   "student": "g4pD",
+   "category": "heavy",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 62.4,
+   "peer": 62.4,
+   "excluded": 0.0,
+   "top_source": "kb:e.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 62.4,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:e.txt"
+   }
+  },
+  {
+   "id": "g4pE_taska",
+   "student": "g4pE",
+   "category": "heavy",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pE_taskb",
+   "student": "g4pE",
+   "category": "light",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.2,
+   "peer": 64.8,
+   "excluded": 24.5,
+   "top_source": "kb:b.txt",
+   "alone": {
+    "risk": "HIGH",
+    "external": 92.2,
+    "peer": 0.0,
+    "excluded": 24.5,
+    "top_source": "kb:b.txt"
+   }
+  },
+  {
+   "id": "g4pE_taskc",
+   "student": "g4pE",
+   "category": "cut",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 28.8,
+   "peer": 51.0,
+   "excluded": 0.0,
+   "top_source": "kb:c.txt",
+   "alone": {
+    "risk": "MEDIUM",
+    "external": 28.8,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": "kb:c.txt"
+   }
+  },
+  {
+   "id": "g4pE_taskd",
+   "student": "g4pE",
+   "category": "non",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "g4pE_taske",
+   "student": "g4pE",
+   "category": "non",
+   "label": 0,
+   "risk": "MEDIUM",
+   "external": 0.0,
+   "peer": 20.5,
+   "excluded": 0.0,
+   "top_source": null,
+   "alone": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  }
+ ]
+}
