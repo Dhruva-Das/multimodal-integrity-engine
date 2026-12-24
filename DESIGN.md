@@ -532,7 +532,7 @@ This runs **before** windows exist, at sentence level, with purely lexical featu
 - **Stretch:**
   - Fast-DetectGPT analytic criterion on `Qwen/Qwen2.5-0.5B` (one forward pass; Apache-2.0, ungated) as an independent zero-shot signal;
   - logistic combiner `[logit S1, z S2, log len]`;
-  - "INCONCLUSIVE" when the two signals disagree by > 0.4;
+  - a note in the report when the two signals disagree by > 0.4;
   - stylometric features (MTLD, sentence-length CV) as explanation only.
 - **Output:**
   - `ai_generated_probability` = P(AI) × 100, rounded to 5 and clipped to 5–95. It is `null` if < 50 assessable tokens; this is documented as an assumption.

@@ -310,7 +310,7 @@ included:
 - **Wikipedia drift.** Articles change. Everything is pinned by revision ID; the R4 anchor uses Dark store revision 1364091527.
 - **Small n.** 50 AI-reference docs and ~600 calibration pairs give wide intervals. Report confidence intervals rather than point estimates.
 
-The data for the independent evaluation (Clough & Stevenson, Webis-CPC-11, PAN 2013/2014, DACTYL) is described in `evaluation/independent/PLAN.md`. It must not be used for tuning.
+The data for the independent evaluation (Clough & Stevenson, Webis-CPC-11, PAN 2013/2014, DACTYL) is described in `evaluation/independent/PLAN.md` and `RETEST_PLAN.md`. It must not be used for tuning.
 
 ## 6. Reproduce / next steps
 

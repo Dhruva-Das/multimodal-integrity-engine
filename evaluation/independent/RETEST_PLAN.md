@@ -54,3 +54,6 @@ python evaluation/independent/retest.py essays
 ## Log
 
 - The script was tried only on invented text and on Clough and Webis texts scored in the first evaluation.
+- 24 December 2026: all three tests ran once at commit `fc00fe5`, without interruption. The plan was committed locally first and not published until afterwards.
+- Results are in `results/classmates.json`, `rewording.json` and `essays.json`, and are discussed in [EVALUATION.md](../../EVALUATION.md). The `classmates` and `essays` conditions were not met. For `rewording` the loss is small but one-sided: 10 of 300 catches were lost and none gained. It is reported as the price of the first fix.
+- **Check after seeing results:** the 21 honest essays rated HIGH were compared with their classmates for shared eight-word runs. The highest overlap was 7%, so none looks copied. No count was changed.
