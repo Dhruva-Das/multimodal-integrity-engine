@@ -36,6 +36,11 @@ class Settings(BaseSettings):
     DATA_DIR: Path = PROJECT_DIR / "data" / "batches"
     ENGINE_CONFIG_PATH: Path | None = None
 
+    # Batch queue
+    JOB_MAX_ATTEMPTS: int = Field(default=3, ge=1)
+    JOB_STALE_SECONDS: float = Field(default=30, ge=5)
+    JOB_TIMEOUT_SECONDS: float = Field(default=4 * 3600, gt=0)
+
     # External search
     SEARCH_PROVIDER: str = "tavily"
     TAVILY_API_KEY: str | None = None

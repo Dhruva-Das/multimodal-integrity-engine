@@ -1,4 +1,5 @@
 import logging
+import secrets
 
 from fastapi import Request
 from fastapi.responses import JSONResponse
@@ -12,7 +13,7 @@ PUBLIC_PATHS = {"/", "/health", "/docs", "/redoc", "/openapi.json", "/favicon.ic
 
 
 class TokenAuthMiddleware(BaseHTTPMiddleware):
-    """Checks the Authorization header against AI_AUTH_TOKEN.
+    """Expects 'Authorization: Bearer <AI_AUTH_TOKEN>'.
 
     If no token is configured the check is skipped, which is what you want
     when running the engine locally.
@@ -23,12 +24,14 @@ class TokenAuthMiddleware(BaseHTTPMiddleware):
         if not expected or request.url.path in PUBLIC_PATHS:
             return await call_next(request)
 
-        token = request.headers.get("Authorization")
-        if token != expected:
+        scheme, _, token = request.headers.get("Authorization", "").partition(" ")
+        valid = secrets.compare_digest(token.strip().encode(), expected.encode())
+        if scheme.lower() != "bearer" or not valid:
             client = request.client.host if request.client else "unknown"
             logger.warning("rejected request to %s from %s", request.url.path, client)
             return JSONResponse(
                 status_code=401,
+                headers={"WWW-Authenticate": "Bearer"},
                 content={
                     "status": "ERROR",
                     "statusCode": 401,

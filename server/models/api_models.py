@@ -16,5 +16,6 @@ class BatchStatus(BaseModel):
     created_at: float
     started_at: float | None = None
     finished_at: float | None = None
+    attempts: int = 0
     error: str | None = None
     reports: list[str] = []
