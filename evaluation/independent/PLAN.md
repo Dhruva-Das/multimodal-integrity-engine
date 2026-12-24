@@ -74,6 +74,16 @@ First 16 characters of each file's SHA-256:
 | DACTYL test.parquet | `479de73bc1b412a3` |
 | DACTYL sample.jsonl | `4c2758e3ce5fcf9a` |
 
+Where each file comes from, and the name `run.py` expects under `data_raw/independent/`:
+
+| Source | Local path |
+|---|---|
+| [Clough mirror](https://s3.amazonaws.com/video.udacity-data.com/topher/2019/January/5c4147f9_data/data.zip) | `clough/mirror.zip` |
+| [Webis-CPC-11, Zenodo 3251771](https://zenodo.org/records/3251771) | `cpc11/a.zip` |
+| [PAN 2014, Zenodo 3716022](https://zenodo.org/records/3716022) | `pan14/a.zip` |
+| [PAN 2013, Zenodo 3715980](https://zenodo.org/records/3715980), unpacked once | the two inner corpus zips, in `pan13/` |
+| [DACTYL](https://huggingface.co/datasets/ShantanuT01/DACTYL) `test.parquet` | `dactyl/test.parquet` |
+
 The data stays out of the repository. Clough is CC BY-NC-SA, Webis-CPC-11 is CC BY, DACTYL is MIT, and the PAN records state no licence.
 
 ## Commands
@@ -96,4 +106,6 @@ All times are IST on 24 December 2026. All four result files come from commit `9
 - **17:50** Essay test restarted. The laptop went to sleep seconds later and the script then hung on a dead network connection. No essay had been scored. Stopped.
 - **18:13** Essay test restarted with `HF_HUB_OFFLINE=1`, using the same cached models. Completed.
 - **Addition after seeing results:** only 10 of the 60 sampled PAN summary pairs contain copying. The planned "documents flagged" rate for that type (9 of 60) is therefore misleading, and EVALUATION.md reports 9 of 10 instead, with the other 50 counted as clean documents.
+- **Diagnostic after seeing results:** the two copied Clough answers that scored 0% were rerun alone to rule out a script fault. Both were read correctly. EVALUATION.md explains why they were missed.
+- The `no_verdict` count in `ai.json` is 0 because short essays still get a raw score. By band, 23 essays (12 human, 11 LLM) had too little text for a verdict. They stay in the planned denominators.
 - The script and engine were not changed between runs.

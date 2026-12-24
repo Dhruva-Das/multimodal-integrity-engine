@@ -2,7 +2,7 @@
 
 ## Setup & reproducibility
 
-All numbers below were generated offline (local reference corpus only, no web search) on CPU at commit `7f9e0b7`:
+The development-set numbers below were generated offline (local reference corpus only, no web search) on CPU at commit `7f9e0b7`:
 
 ```bash
 python evaluation/evaluate.py
@@ -39,7 +39,7 @@ Nine files share an identical hand-written case prompt and reference list at the
 
 ## Independent evaluation
 
-The 15 files above are a development set, so on 24 December 2026 the frozen engine was also run once on public data that played no part in building it. The [plan](evaluation/independent/PLAN.md), with samples, scores and rules, was pushed in commit `9f33ee5` before any of this data was scored. Nothing was tuned afterwards. Brackets are 95% intervals; per-item results are in `evaluation/independent/results/`.
+The 15 files above are a development set, so on 24 December 2026 the frozen engine was also tested on public data that played no part in building it, with one completed run per test. The [plan](evaluation/independent/PLAN.md), with samples, scores and rules, was pushed in commit `9f33ee5` before any of this data was scored. Nothing was tuned afterwards. Brackets are 95% intervals; per-item results are in `evaluation/independent/results/`.
 
 | Test | Result |
 |---|---|
@@ -55,7 +55,7 @@ The 15 files above are a development set, so on 24 December 2026 the frozen engi
 
 **Honest answers to the same question are flagged far too often.** This is the most serious weakness found, and the 15 files did not show it. With the whole class in one batch, 22 of 38 honest answers were flagged, 12 of them HIGH. Checked one at a time, 11 of 38 were flagged, 2 of them HIGH. So about half the false alarms come from comparing classmates with each other, and the rest from overlap with the Wikipedia article on the topic. These are short answers defining textbook terms, where similar wording is hard to avoid. Longer business reports may do better, but this test can't show that.
 
-**Copying is found well unless the text is scrambled or condensed.** Heavily reworded student answers were flagged in 18 of 19 cases. By type of copying in the PAN documents:
+**Copying is found well unless the text is scrambled or condensed.** Heavily reworded student answers were flagged in 18 of 19 cases. Of the two copied answers that were missed, one (`g4pE_taska`) is a thorough rewrite sharing 3% of its three-word phrases with the source. The other (`g2pE_taskc`) copies a different Wikipedia article that was not in the test library, so an offline run had nothing to match it to. By type of copying in the PAN documents:
 
 | Type | Pairs with copying | Flagged | Precision | Recall |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ The 15 files above are a development set, so on 24 December 2026 the frozen engi
 
 Only 10 of the 60 sampled summary pairs contain copying, which was not known when the plan was written, so that row is weak evidence. None of the 110 pairs without copying was flagged (60 planned, plus those 50).
 
-**The AI score rarely accuses a human, but misses many LLM essays.** AUROC is 0.93 [0.90, 0.96], below the 0.986 measured on the development reference set. Detection varies by model: 26% of Claude 3.5 Haiku essays and 38% of Claude 3.5 Sonnet, against 76% for Gemini 1.5 Flash. Groups are small (14 to 34 essays). A further 77 of the 250 human essays were reported as inconclusive. Precision was 95%, but only because half the essays were AI-written. If 1 essay in 10 were, the same rates would give about 67%.
+**The AI score rarely accuses a human, but misses many LLM essays.** AUROC is 0.93 [0.90, 0.96], below the 0.986 measured on the development reference set. Detection varies by model: 26% of Claude 3.5 Haiku essays and 38% of Claude 3.5 Sonnet, against 76% for Gemini 1.5 Flash. Groups are small (14 to 34 essays). A further 77 of the 250 human essays were reported as inconclusive. Another 23 essays (12 human, 11 LLM) were too short for a verdict and count as not flagged. Precision was 95%, but only because half the essays were AI-written. If 1 essay in 10 were, the same rates would give about 67%.
 
 ### What it does not show
 

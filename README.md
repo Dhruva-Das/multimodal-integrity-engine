@@ -114,7 +114,7 @@ discover -> extract -> normalise & segment -> mask shared text -> embed
 
 Full methodology, ablations, and failure post-mortems are in [EVALUATION.md](EVALUATION.md).
 
-**Independent data.** The frozen engine was run once on public datasets it had never seen, following a [plan](evaluation/independent/PLAN.md) published first:
+**Independent data.** The frozen engine was tested on public datasets that played no part in building or tuning it, with one completed run per test and a [plan](evaluation/independent/PLAN.md) published first:
 
 | Check | Result (95% interval) |
 |---|---|
