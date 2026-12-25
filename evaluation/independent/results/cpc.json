@@ -1,0 +1,5447 @@
+{
+ "task": "cpc",
+ "commit": "9f33ee5e03023a02d5795af68cfd984d664529e7",
+ "config_hash": "5461ea6fdad9",
+ "seed": 20261224,
+ "seconds": 804,
+ "summary": {
+  "medium_threshold_pct": 10,
+  "found": {
+   "hits": 237,
+   "n": 300,
+   "rate": 0.79,
+   "ci95": [
+    0.74,
+    0.832
+   ]
+  },
+  "found_right_source": {
+   "hits": 237,
+   "n": 300,
+   "rate": 0.79,
+   "ci95": [
+    0.74,
+    0.832
+   ]
+  },
+  "false_alarms": {
+   "hits": 0,
+   "n": 300,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.013
+   ]
+  },
+  "median_external_pct_of_paraphrases": 62.5,
+  "auroc_external": {
+   "value": 0.903,
+   "ci95": [
+    0.881,
+    0.923
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "2616",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 38.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2616.txt"
+  },
+  {
+   "id": "903",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7255",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 65.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7255.txt"
+  },
+  {
+   "id": "3012",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 80.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3012.txt"
+  },
+  {
+   "id": "6747",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 27.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6747.txt"
+  },
+  {
+   "id": "6506",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 80.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6506.txt"
+  },
+  {
+   "id": "5736",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 88.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5736.txt"
+  },
+  {
+   "id": "3045",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1395",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3321",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 19.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3321.txt"
+  },
+  {
+   "id": "3879",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 73.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3879.txt"
+  },
+  {
+   "id": "1687",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 98.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1687.txt"
+  },
+  {
+   "id": "2904",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 33.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2904.txt"
+  },
+  {
+   "id": "1951",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1873",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6161",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 8.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6161.txt"
+  },
+  {
+   "id": "4523",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4523.txt"
+  },
+  {
+   "id": "6968",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 63.5,
+   "peer": 0.0,
+   "excluded": 12.1,
+   "top_source": "kb:6968.txt"
+  },
+  {
+   "id": "6186",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 41.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6186.txt"
+  },
+  {
+   "id": "7278",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 79.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7278.txt"
+  },
+  {
+   "id": "5271",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 36.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5271.txt"
+  },
+  {
+   "id": "5987",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 51.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5987.txt"
+  },
+  {
+   "id": "2845",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 80.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2845.txt"
+  },
+  {
+   "id": "4453",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4453.txt"
+  },
+  {
+   "id": "7826",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7826.txt"
+  },
+  {
+   "id": "2117",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2117.txt"
+  },
+  {
+   "id": "3658",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 33.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3658.txt"
+  },
+  {
+   "id": "2241",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 51.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2241.txt"
+  },
+  {
+   "id": "4908",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 75.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4908.txt"
+  },
+  {
+   "id": "7430",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.2,
+   "peer": 0.0,
+   "excluded": 1.9,
+   "top_source": "kb:7430.txt"
+  },
+  {
+   "id": "1137",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6489",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6489.txt"
+  },
+  {
+   "id": "1697",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5822",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5822.txt"
+  },
+  {
+   "id": "6610",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 32.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6610.txt"
+  },
+  {
+   "id": "3553",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 62.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3553.txt"
+  },
+  {
+   "id": "1752",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5043",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 77.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5043.txt"
+  },
+  {
+   "id": "6454",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 21.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6454.txt"
+  },
+  {
+   "id": "7722",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 39.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7722.txt"
+  },
+  {
+   "id": "3921",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 70.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3921.txt"
+  },
+  {
+   "id": "1699",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 74.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1699.txt"
+  },
+  {
+   "id": "4195",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4195.txt"
+  },
+  {
+   "id": "3812",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 56.8,
+   "peer": 0.0,
+   "excluded": 14.7,
+   "top_source": "kb:3812.txt"
+  },
+  {
+   "id": "1963",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1963.txt"
+  },
+  {
+   "id": "4924",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4924.txt"
+  },
+  {
+   "id": "617",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6066",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 17.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6066.txt"
+  },
+  {
+   "id": "2160",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 48.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2160.txt"
+  },
+  {
+   "id": "4085",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 98.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4085.txt"
+  },
+  {
+   "id": "2846",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6501",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 71.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6501.txt"
+  },
+  {
+   "id": "5268",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5268.txt"
+  },
+  {
+   "id": "2852",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 86.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2852.txt"
+  },
+  {
+   "id": "5749",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 11.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5749.txt"
+  },
+  {
+   "id": "5852",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 19.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5852.txt"
+  },
+  {
+   "id": "4448",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 21.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4448.txt"
+  },
+  {
+   "id": "3048",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3048.txt"
+  },
+  {
+   "id": "2581",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 34.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2581.txt"
+  },
+  {
+   "id": "5982",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5982.txt"
+  },
+  {
+   "id": "4273",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 16.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4273.txt"
+  },
+  {
+   "id": "2654",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 74.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2654.txt"
+  },
+  {
+   "id": "4996",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 79.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4996.txt"
+  },
+  {
+   "id": "2294",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5926",
+   "label": 1,
+   "risk": "LOW",
+   "external": 4.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5926.txt"
+  },
+  {
+   "id": "6446",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 82.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6446.txt"
+  },
+  {
+   "id": "5025",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5025.txt"
+  },
+  {
+   "id": "3065",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 33.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3065.txt"
+  },
+  {
+   "id": "2346",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2497",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 95.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2497.txt"
+  },
+  {
+   "id": "3992",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 96.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3992.txt"
+  },
+  {
+   "id": "7292",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 70.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7292.txt"
+  },
+  {
+   "id": "4778",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1867",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5898",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 30.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5898.txt"
+  },
+  {
+   "id": "1562",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 60.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1562.txt"
+  },
+  {
+   "id": "3370",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3358",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 42.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3358.txt"
+  },
+  {
+   "id": "5336",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 82.0,
+   "peer": 0.0,
+   "excluded": 17.1,
+   "top_source": "kb:5336.txt"
+  },
+  {
+   "id": "2578",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2578.txt"
+  },
+  {
+   "id": "6015",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 43.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6015.txt"
+  },
+  {
+   "id": "6700",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 67.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6700.txt"
+  },
+  {
+   "id": "1472",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4988",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4988.txt"
+  },
+  {
+   "id": "4844",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4844.txt"
+  },
+  {
+   "id": "6483",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6483.txt"
+  },
+  {
+   "id": "5373",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5373.txt"
+  },
+  {
+   "id": "3344",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3344.txt"
+  },
+  {
+   "id": "3772",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 52.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3772.txt"
+  },
+  {
+   "id": "1419",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1419.txt"
+  },
+  {
+   "id": "1730",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1730.txt"
+  },
+  {
+   "id": "6534",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 38.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6534.txt"
+  },
+  {
+   "id": "3733",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 97.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3733.txt"
+  },
+  {
+   "id": "2857",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2857.txt"
+  },
+  {
+   "id": "2465",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 59.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2465.txt"
+  },
+  {
+   "id": "3782",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 68.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3782.txt"
+  },
+  {
+   "id": "4004",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4004.txt"
+  },
+  {
+   "id": "1587",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 61.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1587.txt"
+  },
+  {
+   "id": "1637",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 82.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1637.txt"
+  },
+  {
+   "id": "5089",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 97.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5089.txt"
+  },
+  {
+   "id": "4740",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 56.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4740.txt"
+  },
+  {
+   "id": "4963",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4963.txt"
+  },
+  {
+   "id": "6640",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6640.txt"
+  },
+  {
+   "id": "605",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1482",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5737",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 67.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5737.txt"
+  },
+  {
+   "id": "7665",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7055",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 72.3,
+   "peer": 0.0,
+   "excluded": 5.4,
+   "top_source": "kb:7055.txt"
+  },
+  {
+   "id": "1554",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 74.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1554.txt"
+  },
+  {
+   "id": "3969",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 50.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3969.txt"
+  },
+  {
+   "id": "5961",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 92.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5961.txt"
+  },
+  {
+   "id": "4561",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 56.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4561.txt"
+  },
+  {
+   "id": "4455",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 66.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4455.txt"
+  },
+  {
+   "id": "4655",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4655.txt"
+  },
+  {
+   "id": "1306",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1306.txt"
+  },
+  {
+   "id": "5850",
+   "label": 1,
+   "risk": "LOW",
+   "external": 4.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5850.txt"
+  },
+  {
+   "id": "2792",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5592",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 52.2,
+   "peer": 0.0,
+   "excluded": 6.9,
+   "top_source": "kb:5592.txt"
+  },
+  {
+   "id": "1898",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1898.txt"
+  },
+  {
+   "id": "3089",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3825",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 82.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3825.txt"
+  },
+  {
+   "id": "2253",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 49.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2253.txt"
+  },
+  {
+   "id": "6438",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 61.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6438.txt"
+  },
+  {
+   "id": "2052",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7567",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 85.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7567.txt"
+  },
+  {
+   "id": "3134",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3134.txt"
+  },
+  {
+   "id": "5019",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 43.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5019.txt"
+  },
+  {
+   "id": "2277",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2277.txt"
+  },
+  {
+   "id": "4941",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 75.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4941.txt"
+  },
+  {
+   "id": "6459",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 9.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6459.txt"
+  },
+  {
+   "id": "4587",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 11.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4587.txt"
+  },
+  {
+   "id": "2372",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 39.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2372.txt"
+  },
+  {
+   "id": "6364",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 56.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6364.txt"
+  },
+  {
+   "id": "6815",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 40.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6815.txt"
+  },
+  {
+   "id": "2044",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2044.txt"
+  },
+  {
+   "id": "3247",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3247.txt"
+  },
+  {
+   "id": "6101",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 61.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6101.txt"
+  },
+  {
+   "id": "6531",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6531.txt"
+  },
+  {
+   "id": "7655",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 71.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7655.txt"
+  },
+  {
+   "id": "2451",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7485",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 51.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7485.txt"
+  },
+  {
+   "id": "7147",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 65.4,
+   "peer": 0.0,
+   "excluded": 8.8,
+   "top_source": "kb:7147.txt"
+  },
+  {
+   "id": "6512",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 51.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6512.txt"
+  },
+  {
+   "id": "2159",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2159.txt"
+  },
+  {
+   "id": "2960",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 67.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2960.txt"
+  },
+  {
+   "id": "6166",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 86.0,
+   "peer": 0.0,
+   "excluded": 10.3,
+   "top_source": "kb:6166.txt"
+  },
+  {
+   "id": "2417",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 57.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2417.txt"
+  },
+  {
+   "id": "5385",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4938",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 23.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4938.txt"
+  },
+  {
+   "id": "6394",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6394.txt"
+  },
+  {
+   "id": "1611",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 63.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1611.txt"
+  },
+  {
+   "id": "7441",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 48.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7441.txt"
+  },
+  {
+   "id": "7370",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2890",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1859",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1859.txt"
+  },
+  {
+   "id": "3102",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4166",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 20.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4166.txt"
+  },
+  {
+   "id": "5670",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 94.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5670.txt"
+  },
+  {
+   "id": "2512",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 37.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2512.txt"
+  },
+  {
+   "id": "2753",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 73.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2753.txt"
+  },
+  {
+   "id": "2534",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4890",
+   "label": 1,
+   "risk": "LOW",
+   "external": 4.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4890.txt"
+  },
+  {
+   "id": "1779",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1779.txt"
+  },
+  {
+   "id": "2312",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3836",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3836.txt"
+  },
+  {
+   "id": "1528",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 69.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1528.txt"
+  },
+  {
+   "id": "5437",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 58.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5437.txt"
+  },
+  {
+   "id": "4515",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 57.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4515.txt"
+  },
+  {
+   "id": "6324",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6324.txt"
+  },
+  {
+   "id": "7479",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 75.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7479.txt"
+  },
+  {
+   "id": "1704",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3625",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 97.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3625.txt"
+  },
+  {
+   "id": "1890",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 90.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1890.txt"
+  },
+  {
+   "id": "3369",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 80.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3369.txt"
+  },
+  {
+   "id": "3865",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3865.txt"
+  },
+  {
+   "id": "5970",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3927",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 85.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3927.txt"
+  },
+  {
+   "id": "7297",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 66.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7297.txt"
+  },
+  {
+   "id": "4550",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 24.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4550.txt"
+  },
+  {
+   "id": "7457",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 53.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7457.txt"
+  },
+  {
+   "id": "4874",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6865",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 96.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6865.txt"
+  },
+  {
+   "id": "4817",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 31.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4817.txt"
+  },
+  {
+   "id": "4057",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4057.txt"
+  },
+  {
+   "id": "3586",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1962",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1962.txt"
+  },
+  {
+   "id": "2556",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2556.txt"
+  },
+  {
+   "id": "3373",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3373.txt"
+  },
+  {
+   "id": "2621",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2621.txt"
+  },
+  {
+   "id": "3632",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6894",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6894.txt"
+  },
+  {
+   "id": "2624",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2784",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4213",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 41.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4213.txt"
+  },
+  {
+   "id": "4621",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 76.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4621.txt"
+  },
+  {
+   "id": "5700",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2074",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2074.txt"
+  },
+  {
+   "id": "1953",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1953.txt"
+  },
+  {
+   "id": "2518",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4018",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 64.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4018.txt"
+  },
+  {
+   "id": "2325",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3172",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3172.txt"
+  },
+  {
+   "id": "4063",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 89.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4063.txt"
+  },
+  {
+   "id": "7775",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7775.txt"
+  },
+  {
+   "id": "3919",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 79.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3919.txt"
+  },
+  {
+   "id": "2541",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 70.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2541.txt"
+  },
+  {
+   "id": "4067",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 90.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4067.txt"
+  },
+  {
+   "id": "2766",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1715",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1715.txt"
+  },
+  {
+   "id": "6117",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 98.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6117.txt"
+  },
+  {
+   "id": "2902",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 38.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2902.txt"
+  },
+  {
+   "id": "5755",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 45.5,
+   "peer": 0.0,
+   "excluded": 6.5,
+   "top_source": "kb:5755.txt"
+  },
+  {
+   "id": "3145",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2635",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2635.txt"
+  },
+  {
+   "id": "1934",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3654",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 39.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3654.txt"
+  },
+  {
+   "id": "4498",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1842",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1842.txt"
+  },
+  {
+   "id": "6957",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 90.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6957.txt"
+  },
+  {
+   "id": "2257",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 50.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2257.txt"
+  },
+  {
+   "id": "3548",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 26.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3548.txt"
+  },
+  {
+   "id": "6535",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 93.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6535.txt"
+  },
+  {
+   "id": "4367",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 85.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4367.txt"
+  },
+  {
+   "id": "5265",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 20.8,
+   "peer": 0.0,
+   "excluded": 10.1,
+   "top_source": "kb:5265.txt"
+  },
+  {
+   "id": "2517",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 65.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2517.txt"
+  },
+  {
+   "id": "6365",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 86.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6365.txt"
+  },
+  {
+   "id": "1139",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1139.txt"
+  },
+  {
+   "id": "3502",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 70.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3502.txt"
+  },
+  {
+   "id": "3211",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 63.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3211.txt"
+  },
+  {
+   "id": "2128",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 40.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2128.txt"
+  },
+  {
+   "id": "3244",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 50.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3244.txt"
+  },
+  {
+   "id": "4358",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3298",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3298.txt"
+  },
+  {
+   "id": "4114",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 59.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4114.txt"
+  },
+  {
+   "id": "4902",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 66.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4902.txt"
+  },
+  {
+   "id": "5572",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 94.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5572.txt"
+  },
+  {
+   "id": "4869",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4869.txt"
+  },
+  {
+   "id": "7657",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1440",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2124",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2124.txt"
+  },
+  {
+   "id": "2633",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4256",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4256.txt"
+  },
+  {
+   "id": "3496",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 99.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3496.txt"
+  },
+  {
+   "id": "6107",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 37.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6107.txt"
+  },
+  {
+   "id": "3355",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 50.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3355.txt"
+  },
+  {
+   "id": "4922",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 16.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4922.txt"
+  },
+  {
+   "id": "4971",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 80.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4971.txt"
+  },
+  {
+   "id": "1847",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1847.txt"
+  },
+  {
+   "id": "1796",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 75.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1796.txt"
+  },
+  {
+   "id": "3595",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 36.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3595.txt"
+  },
+  {
+   "id": "3940",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 86.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3940.txt"
+  },
+  {
+   "id": "4872",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 30.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4872.txt"
+  },
+  {
+   "id": "3531",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2090",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1932",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1774",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4986",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 91.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4986.txt"
+  },
+  {
+   "id": "2084",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1606",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 69.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1606.txt"
+  },
+  {
+   "id": "5165",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 12.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5165.txt"
+  },
+  {
+   "id": "6738",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6738.txt"
+  },
+  {
+   "id": "6001",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 94.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6001.txt"
+  },
+  {
+   "id": "1492",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1492.txt"
+  },
+  {
+   "id": "3767",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 77.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3767.txt"
+  },
+  {
+   "id": "6891",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 44.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6891.txt"
+  },
+  {
+   "id": "4658",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4658.txt"
+  },
+  {
+   "id": "4516",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 30.9,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4516.txt"
+  },
+  {
+   "id": "4459",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 62.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4459.txt"
+  },
+  {
+   "id": "6485",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6485.txt"
+  },
+  {
+   "id": "7606",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1875",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 77.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1875.txt"
+  },
+  {
+   "id": "2167",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 50.5,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2167.txt"
+  },
+  {
+   "id": "7849",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 55.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7849.txt"
+  },
+  {
+   "id": "4264",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 57.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4264.txt"
+  },
+  {
+   "id": "5886",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 5.8,
+   "top_source": "kb:5886.txt"
+  },
+  {
+   "id": "7487",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 83.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7487.txt"
+  },
+  {
+   "id": "1503",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:1503.txt"
+  },
+  {
+   "id": "2129",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7851",
+   "label": 1,
+   "risk": "MEDIUM",
+   "external": 16.2,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7851.txt"
+  },
+  {
+   "id": "7466",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2874",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2874.txt"
+  },
+  {
+   "id": "5832",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 77.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:5832.txt"
+  },
+  {
+   "id": "2509",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 100.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2509.txt"
+  },
+  {
+   "id": "7818",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 35.6,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:7818.txt"
+  },
+  {
+   "id": "2215",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 82.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2215.txt"
+  },
+  {
+   "id": "4412",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 27.7,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4412.txt"
+  },
+  {
+   "id": "1886",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2668",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 59.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2668.txt"
+  },
+  {
+   "id": "3589",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 96.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3589.txt"
+  },
+  {
+   "id": "2435",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 78.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:2435.txt"
+  },
+  {
+   "id": "4968",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 63.9,
+   "peer": 0.0,
+   "excluded": 20.4,
+   "top_source": "kb:4968.txt"
+  },
+  {
+   "id": "1597",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3525",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 94.4,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3525.txt"
+  },
+  {
+   "id": "4503",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 84.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:4503.txt"
+  },
+  {
+   "id": "6151",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 85.7,
+   "peer": 0.0,
+   "excluded": 6.6,
+   "top_source": "kb:6151.txt"
+  },
+  {
+   "id": "3687",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 87.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3687.txt"
+  },
+  {
+   "id": "6277",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 19.1,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:6277.txt"
+  },
+  {
+   "id": "6323",
+   "label": 1,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3516",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 76.8,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3516.txt"
+  },
+  {
+   "id": "3864",
+   "label": 1,
+   "risk": "HIGH",
+   "external": 76.3,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": "kb:3864.txt"
+  },
+  {
+   "id": "2998",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5827",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2612",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6064",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4349",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6292",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3167",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2279",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4460",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1967",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1557",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2399",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4642",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2333",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6603",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7207",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4966",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5602",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4352",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3180",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3558",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3186",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3304",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 15.5,
+   "top_source": null
+  },
+  {
+   "id": "4989",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2088",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2559",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6704",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 5.4,
+   "top_source": null
+  },
+  {
+   "id": "2014",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7340",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5005",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2213",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4854",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7220",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4683",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5949",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7172",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 10.4,
+   "top_source": null
+  },
+  {
+   "id": "6835",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1892",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5503",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4544",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5000",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4253",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2301",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6695",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2363",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1552",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7286",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3005",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5725",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1043",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3335",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6474",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6553",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1771",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3395",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4485",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2243",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2825",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6593",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3735",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5225",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4687",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4376",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1944",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6660",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7250",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1706",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4046",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2109",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6800",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4480",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6823",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5226",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 5.0,
+   "top_source": null
+  },
+  {
+   "id": "4012",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4650",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "756",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2297",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 3.4,
+   "top_source": null
+  },
+  {
+   "id": "5135",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5765",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2798",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4405",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4277",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2107",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6104",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4155",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6265",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4030",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1936",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2087",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4625",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1703",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3903",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3010",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3488",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1757",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5172",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3256",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1474",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4025",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3666",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6487",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2953",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4728",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7639",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4804",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3761",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1490",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4347",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3916",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2375",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1922",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4703",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4062",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3856",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6222",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5198",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2131",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6546",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1254",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7092",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6134",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7642",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5750",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4630",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 5.0,
+   "top_source": null
+  },
+  {
+   "id": "1592",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3510",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2085",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1938",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1985",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1538",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2234",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6759",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 3.5,
+   "top_source": null
+  },
+  {
+   "id": "3110",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7239",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3410",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2054",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2278",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4682",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2276",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6816",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2662",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7741",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3676",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4512",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6511",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2143",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4648",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3987",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7162",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3726",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1775",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3274",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2180",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4446",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4019",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1427",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3141",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1978",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2448",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2709",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7816",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1871",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4188",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7244",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5620",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6736",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7763",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7107",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1723",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2966",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2584",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2947",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4496",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3191",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6327",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5966",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2391",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2969",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2265",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1696",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2219",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5471",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2780",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4701",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2236",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 48.9,
+   "top_source": null
+  },
+  {
+   "id": "5952",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7804",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2941",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7401",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2939",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4508",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2604",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3318",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1673",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2322",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2733",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6296",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3977",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7541",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5977",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3820",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2873",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1803",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7043",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5029",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2135",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3154",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1207",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1205",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1433",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3964",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2280",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2826",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6172",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2453",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6879",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2002",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2558",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2440",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4088",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7388",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4547",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5708",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3577",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7140",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7007",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3049",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1543",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3571",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2185",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3053",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4387",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 7.3,
+   "top_source": null
+  },
+  {
+   "id": "4517",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5666",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2535",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3840",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3326",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6154",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3504",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2883",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5858",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3469",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1956",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4381",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 6.5,
+   "top_source": null
+  },
+  {
+   "id": "5904",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6472",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4013",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3312",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 8.6,
+   "top_source": null
+  },
+  {
+   "id": "3301",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3797",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4903",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2022",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1834",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7021",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6549",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6052",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2965",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4574",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2377",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3099",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3742",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1755",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2553",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2918",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4385",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6419",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4622",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6570",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2778",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7356",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1605",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6677",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2836",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3408",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3444",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6113",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5903",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4511",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4095",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2514",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "7175",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4229",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6477",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6341",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6862",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3895",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "3383",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2492",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6518",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6945",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5001",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1802",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "6578",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1056",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "4955",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2262",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "1946",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "2722",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5648",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  },
+  {
+   "id": "5821",
+   "label": 0,
+   "risk": "LOW",
+   "external": 0.0,
+   "peer": 0.0,
+   "excluded": 0.0,
+   "top_source": null
+  }
+ ]
+}

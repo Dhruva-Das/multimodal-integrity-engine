@@ -24,33 +24,27 @@ async def create_batch(
     offline: bool = Form(False),
     no_ai: bool = Form(False),
 ):
-    runner = _runner(request)
-    batch_id, root = runner.new_batch()
+    batch_id, root = _runner(request).new_batch()
     names = [await save_upload(f, root / "input") for f in files]
-    args: list[str] = []
-    for t in template or []:
-        saved = await save_upload(t, root / "template")
-        args += ["--template", str(root / "template" / saved)]
-    if offline:
-        args.append("--offline")
-    if no_ai:
-        args.append("--no-ai")
-    runner.submit(batch_id, names, args)
+    templates = [await save_upload(t, root / "template") for t in template or []]
+    options = {"templates": templates, "offline": offline, "no_ai": no_ai}
+    # the 202 is only sent once the job is on disk
+    request.app.state.job_store.add(batch_id, names, options)
     return BatchCreated(batch_id=batch_id, status="queued", files=names)
 
 
 @router.get("/{batch_id}", response_model=BatchStatus)
 def get_batch(batch_id: str, request: Request):
-    status = _runner(request).status(batch_id)
-    if status is None:
+    job = request.app.state.job_store.get(batch_id)
+    if job is None:
         raise HTTPException(404, "batch not found")
-    return BatchStatus(**status)
+    return BatchStatus(**job)
 
 
 @router.get("/{batch_id}/summary")
 def get_summary(batch_id: str, request: Request):
-    root = _runner(request).batch_dir(batch_id)
-    path = root / "reports" / "summary.json" if root else None
+    folder = _runner(request).reports_dir(batch_id)
+    path = folder / "summary.json" if folder else None
     if path is None or not path.exists():
         raise HTTPException(404, "summary not ready")
     return json.loads(path.read_text(encoding="utf-8"))
@@ -63,10 +57,10 @@ def get_report(
     request: Request,
     format: str = Query("json", pattern="^(json|md)$"),
 ):
-    root = _runner(request).batch_dir(batch_id)
-    if root is None:
-        raise HTTPException(404, "batch not found")
-    path = root / "reports" / f"{report_stem(document_id)}.{format}"
+    folder = _runner(request).reports_dir(batch_id)
+    if folder is None:
+        raise HTTPException(404, "batch not found or not finished")
+    path = folder / f"{report_stem(document_id)}.{format}"
     if not path.exists():
         raise HTTPException(404, "report not found")
     if format == "md":

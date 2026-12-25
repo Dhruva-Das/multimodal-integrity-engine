@@ -1,10 +1,10 @@
 # sub_02.pdf: integrity risk HIGH
 
-Peer 16.4% · External 0.0% · AI 15% (inconclusive) · Excluded 21.1%
+Peer 16.4% · External 0.0% · AI 15% (low) · Excluded 21.1%
 
 **Why:** 102-word matched passage and overall 16.4% >= 15%.
 
-16.4% of this document's assessable text (102 of 622 words) matches other sources (peer 16.4%, external 0.0%). Main sources: sub_01.pdf (102 words), sub_12.docx (102 words). Largest overlap: p.3 ¶1 l.1–7 matches p.2 ¶2 l.14–20 in sub_01.pdf (copied word for word). 21.1% of the text was excluded as template. AI-generation likelihood 15% (inconclusive); advisory only. Verdict HIGH: 102-word matched passage and overall 16.4% >= 15%.
+16.4% of this document's assessable text (102 of 622 words) matches other sources (peer 16.4%, external 0.0%). Main sources: sub_01.pdf (102 words), sub_12.docx (102 words). Largest overlap: p.3 ¶1 l.1–7 matches p.2 ¶2 l.14–20 in sub_01.pdf (copied word for word). 21.1% of the text was excluded as template. AI-generation likelihood 15% (low); advisory only. Verdict HIGH: 102-word matched passage and overall 16.4% >= 15%.
 
 ## Matches
 
@@ -41,8 +41,9 @@ Also found in: sub_01.pdf
 ## Notes
 
 - Excluded from scoring: template (166 words)
-- AI detector: the classifier (0.00) and the zero-shot test (0.41) disagree, so no verdict is given
+- AI detector: the classifier (0.00) and the zero-shot test (0.41) disagree, so read this score with extra care
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
 - Flag: RING_MEMBER
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_

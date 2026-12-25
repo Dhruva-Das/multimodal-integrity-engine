@@ -1,10 +1,10 @@
 # sub_12.docx: integrity risk HIGH
 
-Peer 98.2% · External 0.0% · AI 20% (inconclusive) · Excluded 27.3%
+Peer 98.2% · External 0.0% · AI 20% (low) · Excluded 27.3%
 
 **Why:** overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.
 
-98.2% of this document's assessable text (434 of 442 words) matches other sources (peer 98.2%, external 0.0%). Main sources: sub_01.pdf (434 words), sub_02.pdf (102 words). Largest overlap: p.2 ¶7–9 matches p.2 ¶1 l.1–32 in sub_01.pdf (copied word for word). 27.3% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict HIGH: overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.
+98.2% of this document's assessable text (434 of 442 words) matches other sources (peer 98.2%, external 0.0%). Main sources: sub_01.pdf (434 words), sub_02.pdf (102 words). Largest overlap: p.2 ¶7–9 matches p.2 ¶1 l.1–32 in sub_01.pdf (copied word for word). 27.3% of the text was excluded as template. AI-generation likelihood 20% (low); advisory only. Verdict HIGH: overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.
 
 ## Matches
 
@@ -43,8 +43,9 @@ Also found in: sub_01.pdf
 ## Notes
 
 - Excluded from scoring: template (166 words)
-- AI detector: the classifier (0.00) and the zero-shot test (0.44) disagree, so no verdict is given
+- AI detector: the classifier (0.00) and the zero-shot test (0.44) disagree, so read this score with extra care
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
 - Flag: RING_MEMBER
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_

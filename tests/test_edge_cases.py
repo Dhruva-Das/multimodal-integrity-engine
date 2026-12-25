@@ -191,3 +191,24 @@ def test_empty_folder_cli_exits_cleanly(tmp_path):
         text=True,
     )
     assert proc.returncode == 2 and "no submissions" in proc.stdout
+
+
+def test_slow_worker_shutdown_does_not_lose_the_batch(tmp_path, monkeypatch):
+    """A busy machine once took over 3 s to end a worker, which failed a finished batch."""
+    import pebble.pool.process as pool_process
+
+    calls = []
+    real_stop = pool_process.stop_process
+
+    def slow_stop(process):
+        real_stop(process)
+        calls.append(process.pid)
+        raise RuntimeError("Unable to terminate PID")
+
+    monkeypatch.setattr(pool_process, "stop_process", slow_stop)
+    _pdf(tmp_path / "a.pdf")
+    docs = extract_all(
+        discover(tmp_path, EngineConfig().discover).candidates, EngineConfig(), workers=1
+    )
+    assert calls and not docs[0].issues
+    assert "Dark stores" in " ".join(u.text for u in docs[0].meta["units"])

@@ -1176,9 +1176,10 @@
   },
   "manifest": {
     "engine_version": "0.1.0",
-    "config_hash": "91a96b0ecb44",
+    "config_hash": "c653e0cf747d",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "file_sha256": "8780622be7ef2d9899cab30346c4dcc395f08fe03e6591fc64b68b2378f49935",
     "extractor": "lxml-docx-walker"
   }

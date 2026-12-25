@@ -179,16 +179,26 @@ def _external_sources(
 ) -> tuple[list[Document], dict]:
     kb_dir = opts.reference_dir or Path(cfg.external.kb_dir)
     kb_docs = load_knowledge_base(kb_dir, cfg.segment)
-    info: dict = {"reference_docs": len(kb_docs), "web": None}
+    info: dict = {"reference_docs": len(kb_docs), "web_search": "off", "web": None}
     online = not (opts.offline or settings.INTEGRITY_OFFLINE or cfg.external.online == "off")
-    if online:
+    providers = default_providers(cfg) if online else []
+    if online and not providers:
+        logger.warning("no web search provider configured, using the local reference corpus only")
+    if providers:
         cache_root = opts.cache_dir / "web" if opts.cache_dir else None
         cache = WebCache(cache_root / "web.sqlite" if cache_root else None)
-        web_docs, log = search_sources(active, cfg, default_providers(cfg), cache)
+        web_docs, log = search_sources(active, cfg, providers, cache)
         kb_docs += web_docs
+        if log.unanswered:
+            logger.warning(
+                "web search incomplete: %s queries got no answer, see WEB_SEARCH_INCOMPLETE",
+                log.unanswered,
+            )
+        info["web_search"] = "incomplete" if log.unanswered else "complete"
         info["web"] = {
             "queries": log.queries,
             "cache_hits": log.cache_hits,
+            "unanswered": log.unanswered,
             "providers": sorted(log.providers_used),
             "errors": log.errors[:20],
             "sources": log.sources,
@@ -254,6 +264,7 @@ def run_pipeline(opts: RunOptions) -> BatchResult:
         "config_hash": cfg.config_hash(),
         "embedder": cfg.embedder.name,
         "ai_model": cfg.ai.classifier if cfg.ai.enabled else None,
+        "web_search": external_info.get("web_search", "off"),
     }
     reports = []
     for d in docs:

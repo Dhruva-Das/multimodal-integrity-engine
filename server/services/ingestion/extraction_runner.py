@@ -12,8 +12,9 @@ import hashlib
 import logging
 import os
 from concurrent.futures import TimeoutError as FutureTimeout
+from contextlib import contextmanager
 
-from pebble import ProcessPool
+from pebble import CONSTS, ProcessPool
 
 from config.engine_config import EngineConfig
 from models.document_models import Document, ExtractionResult, Issue
@@ -24,6 +25,23 @@ from utils.hashing import sha256_file
 
 logger = logging.getLogger(__name__)
 STAGE = "extract"
+
+# Windows can need more than pebble's default 3 s to end a worker holding a loaded model
+CONSTS.term_timeout = 15
+
+
+@contextmanager
+def _worker_pool(size: int):
+    """A pool whose slow shutdown can't lose results that were already collected."""
+    pool = ProcessPool(max_workers=size)
+    try:
+        yield pool
+    finally:
+        pool.close()
+        try:
+            pool.join()
+        except RuntimeError as exc:
+            logger.warning("an extraction worker was slow to exit: %s", exc)
 
 
 def _issue(code, severity, message, hint=None) -> Issue:
@@ -204,8 +222,8 @@ def extract_all(
     n_doc_workers = max(1, min(workers, len(doc_jobs), os.cpu_count() or 1))
 
     with (
-        ProcessPool(max_workers=n_doc_workers) as doc_pool,
-        ProcessPool(max_workers=1) as media_pool,
+        _worker_pool(n_doc_workers) as doc_pool,
+        _worker_pool(1) as media_pool,
     ):
         futures = []
         for doc, cand, key in doc_jobs + media_jobs:

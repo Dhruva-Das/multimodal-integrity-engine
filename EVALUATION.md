@@ -2,7 +2,7 @@
 
 ## Setup & reproducibility
 
-All numbers below were generated offline (local reference corpus only, no web search) on CPU at commit `7f9e0b7`:
+The development-set numbers below were generated offline (local reference corpus only, no web search) on CPU at commit `7f9e0b7`:
 
 ```bash
 python evaluation/evaluate.py
@@ -37,7 +37,69 @@ Nine files share an identical hand-written case prompt and reference list at the
 
 ---
 
-## Results
+## Independent evaluation
+
+The 15 files above are a development set, so on 24 December 2026 the frozen engine was also tested on public data that played no part in building it, with one completed run per test. The [plan](evaluation/independent/PLAN.md), with samples, scores and rules, was pushed in commit `9f33ee5` before any of this data was scored. These numbers describe the engine at that commit. Two of the problems they show were then fixed and [re-tested on fresh data](#re-test-after-two-fixes). Brackets are 95% intervals; per-item results are in `evaluation/independent/results/`.
+
+| Test | Result |
+|---|---|
+| Copied student answers flagged (Clough & Stevenson, whole class) | 55 of 57, 96% [88, 99] |
+| **Honest student answers flagged, same test** | **22 of 38, 58% [42, 72]** |
+| Reworded passages traced to their source (Webis-CPC-11) | 237 of 300, 79% [74, 83] |
+| Unrelated passages flagged, same test | 0 of 300, 0% [0, 1.3] |
+| Copied spans in documents, all types (PAN) | precision 0.92, recall 0.54, plagdet 0.64 [0.59, 0.68] |
+| LLM essays called AI (DACTYL) | 145 of 250, 58% [52, 64] |
+| Essays by English learners called AI, same test | 8 of 250, 3.2% [1.6, 6.2] |
+
+### What it shows
+
+**Honest answers to the same question are flagged far too often.** This is the most serious weakness found, and the 15 files did not show it. With the whole class in one batch, 22 of 38 honest answers were flagged, 12 of them HIGH. Checked one at a time, 11 of 38 were flagged, 2 of them HIGH. So about half the false alarms come from comparing classmates with each other, and the rest from overlap with the Wikipedia article on the topic. These are short answers defining textbook terms, where similar wording is hard to avoid. Longer business reports may do better, but this test can't show that.
+
+**Copying is found well unless the text is scrambled or condensed.** Heavily reworded student answers were flagged in 18 of 19 cases. Of the two copied answers that were missed, one (`g4pE_taska`) is a thorough rewrite sharing 3% of its three-word phrases with the source. The other (`g2pE_taskc`) copies a different Wikipedia article that was not in the test library, so an offline run had nothing to match it to. By type of copying in the PAN documents:
+
+| Type | Pairs with copying | Flagged | Precision | Recall |
+|---|---|---|---|---|
+| Verbatim | 60 | 60 | 0.92 | 0.87 |
+| Machine-translated and back | 60 | 40 | 0.92 | 0.47 |
+| Randomly scrambled | 60 | 26 | 0.90 | 0.27 |
+| Summarised | 10 | 9 | 1.00 | 0.36 |
+
+Only 10 of the 60 sampled summary pairs contain copying, which was not known when the plan was written, so that row is weak evidence. None of the 110 pairs without copying was flagged (60 planned, plus those 50).
+
+**The AI score rarely accuses a human, but misses many LLM essays.** AUROC is 0.93 [0.90, 0.96], below the 0.986 measured on the development reference set. Detection varies by model: 26% of Claude 3.5 Haiku essays and 38% of Claude 3.5 Sonnet, against 76% for Gemini 1.5 Flash. Groups are small (14 to 34 essays). A further 77 of the 250 human essays were reported as inconclusive. Another 23 essays (12 human, 11 LLM) were too short for a verdict and count as not flagged. Precision was 95%, but only because half the essays were AI-written. If 1 essay in 10 were, the same rates would give about 67%.
+
+### What it does not show
+
+- Speech transcription, PDF extraction and full-length business reports have no independent test.
+- Essays were fully human or fully AI-written. Edited AI drafts and LLM rewording were not tested, and the LLMs date from 2024.
+- Wrapped lines were joined before testing. The engine's loader for plain-text reference files treats each line as a paragraph, so a hard-wrapped `.txt` source is matched less well than shown here. This is a known bug.
+- The Clough texts came from a mirror, and overlap between the essays and the classifier's training data was only checked by sampling. The plan has the details.
+
+## Re-test after two fixes
+
+The first evaluation pointed at two rules, not at the models:
+
+- **Classmates.** 187 of the 189 matches behind the flagged honest answers rested on meaning alone. A match like that now counts between two submissions only if one of its sentences also shares wording (3-gram containment of at least 0.25), or if it covers at least 70% of the submission. Otherwise it is listed as a suspect.
+- **AI verdict.** The verdict was withheld whenever the two detectors disagreed. That hid 43 LLM essays scoring 70 or more and protected one human. The combined score now decides, and the report notes the disagreement.
+
+Both were then tested on texts the first evaluation had not used, under the old and the new rule. The [plan](evaluation/independent/RETEST_PLAN.md) was committed before scoring (`fc00fe5`), but unlike the first one it was not published beforehand.
+
+| Test | Old rule | New rule |
+|---|---|---|
+| **Honest essays on the same topic flagged** (300 students, 10 topics) | 135, 45% [40, 51] | **62, 21% [17, 26]** |
+| Of those, rated HIGH | 45, 15% [11, 20] | 21, 7% [5, 11] |
+| Reworded classmate caught (300 pairs) | 236, 79% [74, 83] | 226, 75% [70, 80] |
+| Reworded passage matched to the wrong student | 0 | 0 |
+| LLM essays called AI (250) | 143, 57% [51, 63] | 182, 73% [67, 78] |
+| Essays by English learners called AI (250) | 2, 0.8% [0.2, 2.9] | 4, 1.6% [0.6, 4.0] |
+
+- **One honest student in five is still flagged.** That is too many to act on without reading both texts. The 21 HIGH essays share at most 7% of their eight-word runs with any classmate, so these are real false alarms and not hidden copying. One of them has 93% of its text matched on meaning.
+- **The first fix has a price.** Ten rewordings caught before are now missed and none were gained, some with up to 70% of the text matched. A single reworded paragraph inside a longer report was not tested, and the new rule is likely to be weaker there.
+- **Detection still depends on the model.** Llama 3.3 70B essays are found 38% of the time and Claude 3.5 Sonnet 54%, against 95% for DeepSeek V3 (22 to 26 essays each). If 1 essay in 10 were AI-written, about 83% of the essays called AI would be.
+- **Outside sources are unaffected.** Their rule did not change, and 50 rerun passages scored the same as before. False alarms from overlap with a reference article therefore remain. On the Clough answers, which were used to develop the fix, 13 of 38 honest ones are still flagged.
+- Students on one topic are not independent samples, so the real uncertainty in the first two rows is somewhat wider than the intervals.
+
+## Results on the development set
 
 ### Risk verdicts
 
@@ -176,7 +238,7 @@ Adding spell-normalisation prior to embedding and running the cross-encoder auto
 
 Overall F0.5 is essentially flat across the sweep, and low-overlap precision plateaus near `0.50` even around `0.65` because of PAWS-style hard negatives. In an academic integrity setting, a false accusation is far more damaging than missing a loose paraphrase, so I biased conservative at `0.80`—which held up at `1.00` pair precision on the graded set.
 
-**Combined AI score vs. classifier alone.** Adding the zero-shot Qwen curvature feature improves ranking AUROC from `0.959` to `0.986` at equal precision (`0.96`). At the `0.70` threshold the standalone classifier catches 2 more positives out of 35, which is within noise at this sample size, while having an independent second signal gives us a principled way to abstain when the two models disagree.
+**Combined AI score vs. classifier alone.** Adding the zero-shot Qwen curvature feature improves ranking AUROC from `0.959` to `0.986` at equal precision (`0.96`). At the `0.70` threshold the standalone classifier catches 2 more positives out of 35, which is within noise at this sample size, while the second signal gives an independent check: when the two disagree, the report says so. Withholding the verdict in that case was tried first and cost more than it protected (see the re-test above).
 
 **Whisper `small` (`int8`) on CPU.** Hits `0.000` normalised WER on both test clips, including 10 dB SNR noise. `--asr-fast` (`base`) is wired up for constrained machines (not benchmarked here), and GPU environments automatically promote to `large-v3-turbo`.
 

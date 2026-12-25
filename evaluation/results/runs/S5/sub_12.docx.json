@@ -118,7 +118,7 @@
   ],
   "multimodal_matches": [],
   "external_matches": [],
-  "explanations": "98.2% of this document's assessable text (434 of 442 words) matches other sources (peer 98.2%, external 0.0%). Main sources: sub_01.pdf (434 words), sub_02.pdf (102 words). Largest overlap: p.2 ¶7–9 matches p.2 ¶1 l.1–32 in sub_01.pdf (copied word for word). 27.3% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict HIGH: overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.",
+  "explanations": "98.2% of this document's assessable text (434 of 442 words) matches other sources (peer 98.2%, external 0.0%). Main sources: sub_01.pdf (434 words), sub_02.pdf (102 words). Largest overlap: p.2 ¶7–9 matches p.2 ¶1 l.1–32 in sub_01.pdf (copied word for word). 27.3% of the text was excluded as template. AI-generation likelihood 20% (low); advisory only. Verdict HIGH: overall match 98.2% >= 35%; 434-word matched passage and overall 98.2% >= 15%.",
   "status": "ok",
   "file_type": "docx",
   "overall_match_percentage": 98.2,
@@ -161,13 +161,13 @@
     }
   ],
   "ai_assessment": {
-    "band": "INCONCLUSIVE",
+    "band": "LOW",
     "tokens_scored": 543,
     "classifier_score": 0.002,
     "zero_shot_criterion": -0.201,
     "zero_shot_prob": 0.4381,
     "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
-    "note": "the classifier (0.00) and the zero-shot test (0.44) disagree, so no verdict is given",
+    "note": "the classifier (0.00) and the zero-shot test (0.44) disagree, so read this score with extra care",
     "caveats": [
       "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
       "Text from the newest models, or text run through paraphrasing tools, is often missed.",
@@ -189,9 +189,10 @@
   },
   "manifest": {
     "engine_version": "0.1.0",
-    "config_hash": "5461ea6fdad9",
+    "config_hash": "1c39f8f1eb3f",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "file_sha256": "038dcc927dcafc09fc269e727d6e01bfcedc504a709543cc419da69c9e22ab8e",
     "extractor": "lxml-docx-walker"
   }

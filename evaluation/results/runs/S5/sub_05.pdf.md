@@ -11,5 +11,6 @@ No matching passages were found.
 ## Notes
 
 - Error: EMPTY_FILE: file is empty (0 bytes)
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_

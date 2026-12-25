@@ -3,9 +3,23 @@ services:
     container_name: integrity-engine
     build: .
     ports:
-      - "8080:8080"
+      # local machine only; set AI_AUTH_TOKEN before publishing it more widely
+      - "127.0.0.1:8080:8080"
     env_file:
-      - .env
+      - path: .env
+        required: false
+    environment:
+      # .env holds the settings for running outside Docker, these win over it
+      SERVER_HOST: 0.0.0.0
+      SERVER_PORT: "8080"
     volumes:
-      - ./server/ML_MODELS:/app/ML_MODELS
-      - ./data:/data
+      - ./server/ML_MODELS:/app/server/ML_MODELS
+      - ./data:/app/data
+      - ./.cache:/app/.cache
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8080/health', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 60s
+      retries: 3

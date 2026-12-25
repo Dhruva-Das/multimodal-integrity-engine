@@ -1,0 +1,1616 @@
+{
+ "task": "pan",
+ "commit": "9f33ee5e03023a02d5795af68cfd984d664529e7",
+ "config_hash": "5461ea6fdad9",
+ "seed": 20261224,
+ "seconds": 2087,
+ "summary": {
+  "verbatim": {
+   "precision": 0.915,
+   "recall": 0.867,
+   "granularity": 1.066,
+   "plagdet": 0.851,
+   "plagdet_ci95": [
+    0.789,
+    0.904
+   ],
+   "documents_flagged": {
+    "hits": 60,
+    "n": 60,
+    "rate": 1.0,
+    "ci95": [
+     0.94,
+     1.0
+    ]
+   }
+  },
+  "random": {
+   "precision": 0.898,
+   "recall": 0.266,
+   "granularity": 1.107,
+   "plagdet": 0.382,
+   "plagdet_ci95": [
+    0.281,
+    0.48
+   ],
+   "documents_flagged": {
+    "hits": 26,
+    "n": 60,
+    "rate": 0.433,
+    "ci95": [
+     0.316,
+     0.559
+    ]
+   }
+  },
+  "translation": {
+   "precision": 0.915,
+   "recall": 0.474,
+   "granularity": 1.104,
+   "plagdet": 0.582,
+   "plagdet_ci95": [
+    0.477,
+    0.671
+   ],
+   "documents_flagged": {
+    "hits": 40,
+    "n": 60,
+    "rate": 0.667,
+    "ci95": [
+     0.541,
+     0.773
+    ]
+   }
+  },
+  "summary": {
+   "precision": 1.0,
+   "recall": 0.36,
+   "granularity": 1.111,
+   "plagdet": 0.491,
+   "plagdet_ci95": [
+    0.308,
+    0.684
+   ],
+   "documents_flagged": {
+    "hits": 9,
+    "n": 60,
+    "rate": 0.15,
+    "ci95": [
+     0.081,
+     0.261
+    ]
+   }
+  },
+  "all_with_clean_documents": {
+   "precision": 0.917,
+   "recall": 0.538,
+   "granularity": 1.087,
+   "plagdet": 0.639,
+   "plagdet_ci95": [
+    0.587,
+    0.682
+   ],
+   "documents_flagged": {
+    "hits": 135,
+    "n": 300,
+    "rate": 0.45,
+    "ci95": [
+     0.395,
+     0.507
+    ]
+   }
+  },
+  "clean_documents_flagged": {
+   "hits": 0,
+   "n": 60,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.06
+   ]
+  },
+  "sentences_located": 0.9963
+ },
+ "items": [
+  {
+   "id": "suspicious-document00073-source-document01529",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00245-source-document03302",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00315-source-document01309",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00396-source-document01993",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00332-source-document00864",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00166-source-document00214",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00018-source-document00854",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00195-source-document00119",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00446-source-document01311",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00496-source-document01142",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00332-source-document01886",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00088-source-document01671",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00003-source-document02263",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00369-source-document02240",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00003-source-document00547",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00108-source-document02908",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00053-source-document01454",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00121-source-document02609",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00483-source-document00851",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00470-source-document02392",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00187-source-document02110",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00186-source-document02387",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00322-source-document00650",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00108-source-document02569",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00408-source-document00536",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00396-source-document01284",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00366-source-document02695",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00121-source-document03173",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00496-source-document00223",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00082-source-document00484",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00289-source-document00230",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00196-source-document01656",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00078-source-document01007",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00423-source-document02732",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00078-source-document02660",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00304-source-document02419",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00404-source-document00792",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00332-source-document03048",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00398-source-document02328",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00025-source-document02303",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00082-source-document01570",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00195-source-document03115",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00347-source-document00881",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00028-source-document01258",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00143-source-document00019",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00087-source-document01636",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00433-source-document01598",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00393-source-document02882",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00196-source-document01465",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00239-source-document00550",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00050-source-document01788",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00108-source-document02649",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00073-source-document01999",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00104-source-document01847",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00055-source-document02139",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00273-source-document02856",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00025-source-document01803",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00470-source-document03007",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00093-source-document01377",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00340-source-document00491",
+   "kind": "none",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00066-source-document02320",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00281-source-document01512",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00485-source-document02558",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00337-source-document01336",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00415-source-document02559",
+   "kind": "verbatim",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00351-source-document02933",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00198-source-document00245",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00014-source-document02592",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00220-source-document00490",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00449-source-document00243",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00477-source-document00767",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00351-source-document02993",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00126-source-document02058",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00002-source-document02203",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00388-source-document00985",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00001-source-document01256",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00148-source-document01592",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00047-source-document03162",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00157-source-document02582",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00463-source-document02281",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00451-source-document03165",
+   "kind": "verbatim",
+   "matches": 4
+  },
+  {
+   "id": "suspicious-document00211-source-document00752",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00211-source-document00021",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00343-source-document00980",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00144-source-document01720",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00432-source-document03336",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00415-source-document02126",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00377-source-document02269",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00158-source-document00504",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00473-source-document02204",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00076-source-document00940",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00299-source-document00979",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00221-source-document02369",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00075-source-document01166",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00438-source-document02368",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00075-source-document02242",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00324-source-document02360",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00430-source-document00167",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00353-source-document02415",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00417-source-document02606",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00016-source-document02671",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00076-source-document01262",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00221-source-document00088",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00373-source-document01774",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00020-source-document02015",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00175-source-document01680",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00125-source-document01839",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00445-source-document03234",
+   "kind": "verbatim",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00415-source-document00838",
+   "kind": "verbatim",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00221-source-document02349",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00272-source-document01647",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00047-source-document00900",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00144-source-document01784",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00068-source-document00385",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00141-source-document00323",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00056-source-document01520",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00294-source-document02415",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00016-source-document01582",
+   "kind": "verbatim",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00453-source-document01379",
+   "kind": "verbatim",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00490-source-document00597",
+   "kind": "verbatim",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00080-source-document02799",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00251-source-document01760",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00484-source-document00062",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00305-source-document02604",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00355-source-document03015",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00318-source-document00479",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00174-source-document01014",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00034-source-document01188",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00200-source-document03128",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00421-source-document01228",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00465-source-document01330",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00318-source-document00689",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00117-source-document03269",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00007-source-document02855",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00345-source-document02956",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00006-source-document00860",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00131-source-document02587",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00060-source-document01967",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00153-source-document02719",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00454-source-document01728",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00442-source-document03249",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00191-source-document02785",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00190-source-document01430",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00317-source-document00158",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00131-source-document02464",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00382-source-document02913",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00355-source-document02465",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00330-source-document01958",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00161-source-document00299",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00465-source-document00430",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00098-source-document02096",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00278-source-document02455",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00203-source-document02976",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00091-source-document02588",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00407-source-document02135",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00096-source-document01407",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00288-source-document02108",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00372-source-document00345",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00318-source-document01741",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00358-source-document02513",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00040-source-document00193",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00098-source-document02264",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00202-source-document01620",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00326-source-document00242",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00042-source-document01448",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00163-source-document01341",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00114-source-document00821",
+   "kind": "random",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00416-source-document01298",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00355-source-document01077",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00203-source-document02877",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00243-source-document02196",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00052-source-document03231",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00131-source-document02504",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00090-source-document00130",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00130-source-document02449",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00062-source-document01815",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00275-source-document00396",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00038-source-document00401",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00443-source-document00509",
+   "kind": "random",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00484-source-document01913",
+   "kind": "random",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00153-source-document00587",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00633-source-document01908",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01617-source-document00713",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01383-source-document03003",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00913-source-document02667",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01046-source-document00553",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00940-source-document00300",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00469-source-document00948",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00057-source-document00271",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00550-source-document01277",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01617-source-document02128",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01214-source-document00625",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01374-source-document02494",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00940-source-document00451",
+   "kind": "translation",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00320-source-document01785",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00014-source-document01061",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01006-source-document02505",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01640-source-document00216",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00005-source-document02918",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00355-source-document03161",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00138-source-document01499",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01647-source-document00235",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00431-source-document00745",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01310-source-document01019",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01274-source-document01092",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00536-source-document01102",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01784-source-document02937",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00535-source-document00511",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00937-source-document00377",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00355-source-document02770",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01472-source-document01228",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01123-source-document02732",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01041-source-document02913",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document01001-source-document01316",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00431-source-document00981",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01374-source-document01699",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00249-source-document01888",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00747-source-document02650",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00564-source-document00645",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00214-source-document00602",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01188-source-document00140",
+   "kind": "translation",
+   "matches": 3
+  },
+  {
+   "id": "suspicious-document00234-source-document01447",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00823-source-document01257",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01109-source-document01885",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00940-source-document01384",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01081-source-document00088",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00059-source-document00282",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00249-source-document02072",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00550-source-document02278",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00971-source-document01808",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00059-source-document02794",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00434-source-document01132",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00304-source-document02222",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01209-source-document03027",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document01041-source-document00681",
+   "kind": "translation",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document00564-source-document00579",
+   "kind": "translation",
+   "matches": 4
+  },
+  {
+   "id": "suspicious-document00627-source-document02252",
+   "kind": "translation",
+   "matches": 4
+  },
+  {
+   "id": "suspicious-document00138-source-document00128",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00355-source-document03032",
+   "kind": "translation",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00153-source-document01126",
+   "kind": "translation",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00382-source-document02552",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01280-source-document02085",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01608-source-document01775",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01681-source-document02146",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00889-source-document00273",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00109-source-document01183",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01034-source-document00154",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01686-source-document00006",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00559-source-document01131",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00011-source-document00842",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01820-source-document02507",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00001-source-document02285",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00677-source-document02180",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00285-source-document02865",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00763-source-document00859",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01008-source-document01873",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00996-source-document01930",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01642-source-document00895",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00674-source-document00341",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01781-source-document00717",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00766-source-document02511",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00446-source-document00759",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01423-source-document00806",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01068-source-document00496",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00421-source-document02885",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00436-source-document00154",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01502-source-document02114",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01694-source-document01985",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00137-source-document03121",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00448-source-document03125",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01049-source-document02337",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01749-source-document02507",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00170-source-document01150",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00802-source-document00929",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00533-source-document01940",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01066-source-document01183",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01253-source-document00505",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00269-source-document02850",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00675-source-document03013",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00391-source-document02736",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00661-source-document00229",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00308-source-document02085",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document01385-source-document01713",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00133-source-document02710",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00609-source-document02058",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01718-source-document00505",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01099-source-document01883",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01570-source-document00354",
+   "kind": "summary",
+   "matches": 2
+  },
+  {
+   "id": "suspicious-document01824-source-document00894",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01384-source-document01624",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00280-source-document01461",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00613-source-document02327",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00860-source-document02373",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00735-source-document01853",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01600-source-document00588",
+   "kind": "summary",
+   "matches": 1
+  },
+  {
+   "id": "suspicious-document00709-source-document03013",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01369-source-document00318",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document01198-source-document01624",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00504-source-document00837",
+   "kind": "summary",
+   "matches": 0
+  },
+  {
+   "id": "suspicious-document00002-source-document02373",
+   "kind": "summary",
+   "matches": 0
+  }
+ ]
+}

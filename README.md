@@ -55,7 +55,7 @@ If teams submit multiple files (e.g., a written report and a pitch video), drop 
 
 ### Optional web search
 
-External checks always run against `reference_corpus/`. When network access is enabled, the engine also queries providers in order: the Wikipedia API (no key needed), Tavily (if `TAVILY_API_KEY` is set in `.env`; the free tier is sufficient), and finally a mock fallback so the code path stays testable offline. Responses are cached under `.cache/web`. Copy `.env.example` to `.env` for local secrets (`.env` is gitignored).
+External checks always run against `reference_corpus/`. Web search is added when `.env` (copied from `.env.example`, gitignored) has a `TAVILY_API_KEY`, a `WIKIPEDIA_USER_AGENT_CONTACT` (your own URL or email, which Wikipedia requires for a usable request rate), or both. It sends short phrases from each submission to those services. With neither set, the reports say that the web was not searched. If a search fails, the affected submission is flagged `WEB_SEARCH_INCOMPLETE`. Responses are cached under `.cache/web`.
 
 ### HTTP API & Docker
 
@@ -71,9 +71,11 @@ cd server && python app.py         # Swagger UI at http://127.0.0.1:8080/docs
 | `GET /v1/batches/{id}` | Job status |
 | `GET /v1/batches/{id}/summary` | Batch summary |
 | `GET /v1/batches/{id}/reports/{document_id}?format=json\|md` | Individual report |
-| `GET /health` | Liveness check |
+| `GET /health` | `200` when the job database and batch runner are up, otherwise `503` |
 
-Set `AI_AUTH_TOKEN` in `.env` to enforce `Authorization: Bearer <token>`. To run in a container on port 8080, use `docker compose up --build`.
+Set `AI_AUTH_TOKEN` in `.env` to enforce `Authorization: Bearer <token>`. To run in a container on port 8080, use `docker compose up --build`. The port is published on localhost only, and models, batches and the cache are kept in mounted folders on the host.
+
+Batches are queued in SQLite (`data/batches/jobs.db`) and run one at a time. If the server is killed, waiting batches are kept and the one that was running starts again about 30 seconds after the last heartbeat. A crashed batch gets three attempts in total; bad input and timeouts are not retried. Each attempt writes to its own folder, and reports are served only once the batch is done. This makes the queue durable on one machine. Running several machines needs the broker and shared database described under scaling.
 
 ## Pipeline architecture
 
@@ -95,11 +97,11 @@ discover -> extract -> normalise & segment -> mask shared text -> embed
 
 5. **Embedding & indexing.** Sentences and windows are embedded with `sentence-transformers/all-MiniLM-L6-v2` (384-d, L2-normalised so inner product equals cosine similarity) and indexed in FAISS `IndexFlatIP`. Retrieval uses `range_search` instead of fixed `top-k`—when several submissions share similar phrasing, fixed `top-k` fills up quickly and crowds out genuine matches. Word-shingle hashing runs in parallel to catch short verbatim overlaps that dense embeddings occasionally smooth over. Self-matches and same-submitter files are filtered out.
 
-6. **Alignment & classification.** Each query sentence is aligned to its best counterpart (either a single sentence or two adjacent sentences) in candidate sources without enforcing document order, catching reordered paraphrases. Pairs are labelled using cosine similarity plus lexical features (3-gram containment, Jaccard, Levenshtein) into `VERBATIM`, `NEAR_VERBATIM`, `PARAPHRASE`, and `PARAPHRASE_SUSPECT` (reported for visibility, excluded from scores). To keep topically similar documents from accumulating noise, any paraphrase below `0.88` cosine only counts if a neighbouring sentence also aligns within the same region of the source. Adjacent counted hits are merged into passages. Cross-modal matching runs through the exact same alignment path against transcript sentences.
+6. **Alignment & classification.** Each query sentence is aligned to its best counterpart (either a single sentence or two adjacent sentences) in candidate sources without enforcing document order, catching reordered paraphrases. Pairs are labelled using cosine similarity plus lexical features (3-gram containment, Jaccard, Levenshtein) into `VERBATIM`, `NEAR_VERBATIM`, `PARAPHRASE`, and `PARAPHRASE_SUSPECT` (reported for visibility, excluded from scores). To keep topically similar documents from accumulating noise, any paraphrase below `0.88` cosine only counts if a neighbouring sentence also aligns within the same region of the source. Between two submissions, a match on meaning alone also needs some shared wording, or has to cover at least 70% of the text, because honest answers to one question often say the same thing. Adjacent counted hits are merged into passages. Cross-modal matching runs through the exact same alignment path against transcript sentences.
 
 7. **External similarity.** Runs the same matching logic against the local corpus (44 pinned CC BY-SA Wikipedia articles and 3 public-domain CRS reports) plus web results fetched from distinctive document phrases.
 
-8. **AI-generation likelihood.** Combines two open signals via a logistic calibrator (`server/config/ai_calibration.json`): sliding 512-token windows from `tabularisai/ai-text-detection` and a Fast-DetectGPT-style curvature score from `Qwen/Qwen2.5-0.5B` (falling back to the classifier alone if the Qwen weights are unavailable). Only unmasked student prose is scored—templates, tables, and quotes are excluded. The detector abstains under 200 tokens, on non-English text, or when the two signals strongly disagree, and returns `null` below 50 tokens.
+8. **AI-generation likelihood.** Combines two open signals via a logistic calibrator (`server/config/ai_calibration.json`): sliding 512-token windows from `tabularisai/ai-text-detection` and a Fast-DetectGPT-style curvature score from `Qwen/Qwen2.5-0.5B` (falling back to the classifier alone if the Qwen weights are unavailable). Only unmasked student prose is scored—templates, tables, and quotes are excluded. The detector abstains under 200 tokens and on non-English text, notes when the two signals strongly disagree, and returns `null` below 50 tokens.
 
 9. **Scoring & risk tiers.** Peer and external similarity percentages represent the fraction of unmasked document words covered by counted matches.
    - `HIGH`: ≥ 35% overall similarity, or an ≥ 80-word matched passage with ≥ 15% overall similarity.
@@ -110,7 +112,23 @@ discover -> extract -> normalise & segment -> mask shared text -> embed
 
 ## Evaluation summary
 
-Full methodology, ablations, and failure post-mortems are in [EVALUATION.md](EVALUATION.md). Running `python evaluation/evaluate.py` offline against `sample_submissions/dataset_manifest.json` gives:
+Full methodology, ablations, and failure post-mortems are in [EVALUATION.md](EVALUATION.md).
+
+**Independent data.** The frozen engine was tested on public datasets that played no part in building or tuning it, with one completed run per test and a [plan](evaluation/independent/PLAN.md) published first. Two weaknesses it found were then fixed and [re-tested](evaluation/independent/RETEST_PLAN.md) on texts it had not used:
+
+| Check | Result (95% interval) |
+|---|---|
+| Copied student answers flagged | 96% (88–99) |
+| Reworded passages traced to their source | 79% (74–83) |
+| Unrelated passages flagged | 0 of 300 |
+| *Re-test:* honest essays on the same topic flagged | **21% (17–26), a known weakness**; 45% before the fix |
+| *Re-test:* reworded classmate caught | 75% (70–80); 79% before the fix |
+| *Re-test:* LLM essays called AI | 73% (67–78); 57% before the fix |
+| *Re-test:* essays by English learners called AI | 1.6% (0.6–4.0); 0.8% before the fix |
+
+The first three rows were measured before the fixes. The rule for outside sources has not changed since.
+
+**Development set.** The engine was built against these 15 files, so read the numbers as a regression check, not as expected accuracy. Running `python evaluation/evaluate.py` offline against `sample_submissions/dataset_manifest.json` gives:
 
 | Check | Result |
 |---|---|
@@ -131,7 +149,7 @@ All planted relations and ground-truth spans are documented in `sample_submissio
 
 ## Scaling to 10,000 submissions
 
-The current prototype runs as a single process. Handling 10,000 submissions (assuming ~20-page PDFs plus 5-minute pitch videos) arriving in a pre-deadline spike doesn't require rewriting the core library—it mostly changes how work is queued and split across hardware.
+The current prototype runs on a single machine, one batch at a time. Handling 10,000 submissions (assuming ~20-page PDFs plus 5-minute pitch videos) arriving in a pre-deadline spike doesn't require rewriting the core library—it mostly changes how work is queued and split across hardware.
 
 **Where the actual bottleneck is:** 10k documents at 20–60 chunks each produces 0.2–0.6M chunks. At 384-d float32, the entire embedding matrix is only 0.3–0.9 GB (and a quarter of that in `int8`). An exact all-pairs matrix multiply at that size takes seconds on a single GPU or a few minutes on a beefy CPU node. Vector search isn't the problem; the real bottlenecks are hundreds of audio-hours of ASR, AI-detector forward passes, OCR on scanned PDFs, and ingress bandwidth during the deadline rush.
 
@@ -163,6 +181,8 @@ On compute cost, 10k PDFs plus 10k five-minute videos work out to a few dozen GP
 
 ## Known limitations
 
+- **Honest answers to the same question get flagged.** About 1 in 5 honest essays on a shared topic is still rated MEDIUM or HIGH. Short definition-style answers do worse. Treat a peer match as a prompt to read both texts, never as proof.
+- **Hard-wrapped `.txt` reference files match poorly.** The loader reads each line as a paragraph. Put each paragraph on one line.
 - **Frontier LLM prose evades open detectors.** The single LLM-written test submission (`sub_06`) scores `5%`, reinforcing why the AI signal is strictly advisory.
 - **Heavy typos degrade dense embeddings.** Misspellings fracture MiniLM's WordPiece tokens; `sub_08` still reaches `HIGH`, but only 51% of its paraphrased words cross the match threshold.
 - **Word-scrambled negatives (PAWS).** Sentence-level cosine on MiniLM struggles when two sentences share vocabulary but invert meaning. The `0.80` cosine floor and source-proximity neighbour check keep false positives down at the expense of some paraphrase recall.

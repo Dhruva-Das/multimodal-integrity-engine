@@ -1,0 +1,5475 @@
+{
+ "task": "classmates",
+ "commit": "fc00fe5830b9940bc59e695e9050465f0768383d",
+ "config_hash": "1c39f8f1eb3f",
+ "seed": 20261225,
+ "seconds": 755,
+ "summary": {
+  "old": {
+   "honest_flagged": {
+    "hits": 135,
+    "n": 300,
+    "rate": 0.45,
+    "ci95": [
+     0.395,
+     0.507
+    ]
+   },
+   "honest_high": {
+    "hits": 45,
+    "n": 300,
+    "rate": 0.15,
+    "ci95": [
+     0.114,
+     0.195
+    ]
+   },
+   "flagged_by_topic": {
+    "grades for extracurricular activities": 8,
+    "success and failure": 17,
+    "career commitment": 15,
+    "distance learning": 12,
+    "community service": 6,
+    "extended school day": 18,
+    "working with a group or alone": 22,
+    "positive attitudes": 16,
+    "trying something beyond what you have mastered": 7,
+    "four-day work week": 14
+   }
+  },
+  "new": {
+   "honest_flagged": {
+    "hits": 62,
+    "n": 300,
+    "rate": 0.207,
+    "ci95": [
+     0.165,
+     0.256
+    ]
+   },
+   "honest_high": {
+    "hits": 21,
+    "n": 300,
+    "rate": 0.07,
+    "ci95": [
+     0.046,
+     0.105
+    ]
+   },
+   "flagged_by_topic": {
+    "grades for extracurricular activities": 2,
+    "success and failure": 5,
+    "career commitment": 7,
+    "distance learning": 7,
+    "community service": 1,
+    "extended school day": 6,
+    "working with a group or alone": 12,
+    "positive attitudes": 12,
+    "trying something beyond what you have mastered": 5,
+    "four-day work week": 5
+   }
+  }
+ },
+ "items": [
+  {
+   "id": "205222",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "203987",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206142",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 15.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205026",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206116",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 26.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 26.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205018",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 42.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 42.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204154",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204430",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 46.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205559",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206041",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205796",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204415",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205577",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205890",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204471",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204875",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204684",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206425",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 27.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205716",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206431",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206416",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206443",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204519",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206173",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206458",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 48.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204304",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204316",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204387",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205723",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205404",
+   "topic": "grades for extracurricular activities",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206190",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.8,
+    "excluded": 3.2,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 3.2,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205298",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 12.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204820",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "203950",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206083",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 27.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204294",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204177",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205430",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205362",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205066",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206202",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204512",
+   "topic": "success and failure",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 32.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 32.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205446",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 21.6,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 21.6,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205307",
+   "topic": "success and failure",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 46.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204586",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205453",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206118",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206207",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 5.7,
+    "excluded": 3.5,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 3.5,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205156",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204762",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 23.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204697",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 30.3,
+    "excluded": 5.1,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 30.3,
+    "excluded": 5.1,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204271",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 15.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205708",
+   "topic": "success and failure",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 47.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205987",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 8.3,
+    "excluded": 2.1,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 2.1,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205496",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.5,
+    "excluded": 5.3,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 9.3,
+    "excluded": 5.3,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206404",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204709",
+   "topic": "success and failure",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 46.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 12.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205121",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205850",
+   "topic": "success and failure",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205956",
+   "topic": "success and failure",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204203",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204643",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205041",
+   "topic": "career commitment",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 47.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 47.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205285",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205282",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205823",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.4,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205787",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206114",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206309",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 7.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 7.9,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205634",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 8.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206011",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205864",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204814",
+   "topic": "career commitment",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 38.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204504",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204975",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 22.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204613",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205771",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206192",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205954",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205832",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205212",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204395",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205679",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205323",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205336",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 28.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 28.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205736",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 22.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 12.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204033",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 7.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204991",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 24.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204624",
+   "topic": "career commitment",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205426",
+   "topic": "career commitment",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204373",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 42.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 42.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206471",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 20.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 20.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204607",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 24.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 24.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206304",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 51.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205765",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 16.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 16.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205438",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205314",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 39.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 39.9,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206449",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 92.7,
+    "excluded": 22.6,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 92.7,
+    "excluded": 22.6,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206183",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 8.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204291",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205851",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206478",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 23.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 15.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204477",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 5.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204270",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206481",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204423",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205276",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206215",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204222",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206392",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204938",
+   "topic": "distance learning",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 46.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206093",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204394",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206400",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 4.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 4.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204157",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205598",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205604",
+   "topic": "distance learning",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 7.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206412",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205524",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205881",
+   "topic": "distance learning",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206055",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204830",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206426",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205926",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206357",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205995",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204225",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204972",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206459",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205595",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205467",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205271",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205686",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205304",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 12.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205497",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206288",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206450",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206167",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 28.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206445",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206433",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206267",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204614",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205613",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204779",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205072",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 29.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206296",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204272",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205146",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 26.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 26.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206284",
+   "topic": "community service",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 29.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204740",
+   "topic": "community service",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204904",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204458",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 27.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204054",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206355",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206134",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206117",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 48.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206154",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 22.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204017",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205280",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205224",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 64.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 50.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205964",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 33.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 33.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205509",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 43.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 21.4,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "203918",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 25.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205680",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206172",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206101",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 28.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204171",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 7.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204692",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204640",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 19.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205657",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 34.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206251",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204080",
+   "topic": "extended school day",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 44.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 44.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205581",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 28.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206006",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204646",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205573",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205552",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206146",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205022",
+   "topic": "extended school day",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 9.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204236",
+   "topic": "extended school day",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205870",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 12.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205155",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 40.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 40.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205423",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 45.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206137",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206024",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 52.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206042",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 44.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.9,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204419",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204508",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 14.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204030",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205780",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205859",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206181",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 34.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205706",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 28.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204543",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205605",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205661",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 2.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 2.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204832",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 31.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 14.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204456",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205197",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 54.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 50.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206189",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 9.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205554",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 45.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204223",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 8.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 8.9,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204106",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204671",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205632",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204846",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205012",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 36.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 31.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204197",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 8.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205606",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 14.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204232",
+   "topic": "working with a group or alone",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206033",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 60.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 60.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204717",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204261",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206184",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205158",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205312",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206106",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 51.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 51.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206102",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 37.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 26.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205975",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 33.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 33.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205234",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205480",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 9.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 9.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204350",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204979",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204729",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205817",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204138",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205250",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 3.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 3.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204784",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205229",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 66.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 59.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204309",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204447",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 18.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205835",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204164",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 69.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 69.6,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205959",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205857",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 24.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 24.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206056",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 13.2,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204967",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204383",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 34.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.8,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205448",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 15.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205445",
+   "topic": "positive attitudes",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204090",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 9.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 9.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206019",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205764",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205574",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.4,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205766",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 14.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206388",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206177",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205216",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204865",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 5.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 5.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206278",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204672",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204615",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205628",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205133",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204837",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204008",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204531",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204962",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 17.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205035",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206285",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204648",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 4.3,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 4.3,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205757",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 25.1,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 25.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204892",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204072",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 3.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 3.4,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206203",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206248",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205887",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 6.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205931",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205019",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205820",
+   "topic": "trying something beyond what you have mastered",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204768",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 35.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204772",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206306",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205778",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 10.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205994",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204957",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205688",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205578",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 14.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204159",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 31.6,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205370",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 47.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205599",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 60.5,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 60.5,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206150",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 7.8,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "203955",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.9,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 16.9,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205344",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204635",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204218",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204421",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 29.7,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 29.7,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206356",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205571",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205998",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 41.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 41.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206037",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 11.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205106",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204730",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 31.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "MEDIUM",
+    "external": 0.0,
+    "peer": 21.1,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205309",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204610",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 17.4,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "204428",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206081",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "HIGH",
+    "external": 0.0,
+    "peer": 68.2,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "206229",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "203964",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  },
+  {
+   "id": "205135",
+   "topic": "four-day work week",
+   "old": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   },
+   "new": {
+    "risk": "LOW",
+    "external": 0.0,
+    "peer": 0.0,
+    "excluded": 0.0,
+    "top_source": null
+   }
+  }
+ ]
+}

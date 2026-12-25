@@ -1,10 +1,10 @@
 # sub_03.pdf: integrity risk MEDIUM
 
-Peer 16.2% · External 0.0% · AI 20% (inconclusive) · Excluded 27.8%
+Peer 16.2% · External 0.0% · AI 20% (low) · Excluded 27.8%
 
 **Why:** overall match 16.2% >= 10%; 70-word matched passage >= 40.
 
-16.2% of this document's assessable text (70 of 431 words) matches other sources (peer 16.2%, external 0.0%). Main sources: pitch_01.mp4 (70 words). Largest overlap: p.2 ¶3 l.20–25 matches 00:00:00 - 00:00:32 in pitch_01.mp4 (copied word for word). 27.8% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict MEDIUM: overall match 16.2% >= 10%; 70-word matched passage >= 40.
+16.2% of this document's assessable text (70 of 431 words) matches other sources (peer 16.2%, external 0.0%). Main sources: pitch_01.mp4 (70 words). Largest overlap: p.2 ¶3 l.20–25 matches 00:00:00 - 00:00:32 in pitch_01.mp4 (copied word for word). 27.8% of the text was excluded as template. AI-generation likelihood 20% (low); advisory only. Verdict MEDIUM: overall match 16.2% >= 10%; 70-word matched passage >= 40.
 
 ## Matches
 
@@ -29,7 +29,8 @@ Peer 16.2% · External 0.0% · AI 20% (inconclusive) · Excluded 27.8%
 ## Notes
 
 - Excluded from scoring: template (166 words)
-- AI detector: the classifier (0.00) and the zero-shot test (0.54) disagree, so no verdict is given
+- AI detector: the classifier (0.00) and the zero-shot test (0.54) disagree, so read this score with extra care
 - AI detectors misclassify some human writing, especially non-native English and formulaic business prose.
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 5461ea6fdad9 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config 1c39f8f1eb3f · embedder sentence-transformers/all-MiniLM-L6-v2_

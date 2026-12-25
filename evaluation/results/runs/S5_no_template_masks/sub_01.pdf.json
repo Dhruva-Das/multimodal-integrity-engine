@@ -1313,9 +1313,10 @@
   },
   "manifest": {
     "engine_version": "0.1.0",
-    "config_hash": "91a96b0ecb44",
+    "config_hash": "c653e0cf747d",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "file_sha256": "f0fb7a043e3383d2dcd76adf899496b1baf8b2362106b9d0aab2800772c21b52",
     "extractor": "pdfminer.six+pypdfium2"
   }

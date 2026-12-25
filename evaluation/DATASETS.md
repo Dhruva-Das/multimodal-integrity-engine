@@ -310,6 +310,8 @@ included:
 - **Wikipedia drift.** Articles change. Everything is pinned by revision ID; the R4 anchor uses Dark store revision 1364091527.
 - **Small n.** 50 AI-reference docs and ~600 calibration pairs give wide intervals. Report confidence intervals rather than point estimates.
 
+The data for the independent evaluation (Clough & Stevenson, Webis-CPC-11, PAN 2013/2014, DACTYL) is described in `evaluation/independent/PLAN.md` and `RETEST_PLAN.md`. It must not be used for tuning.
+
 ## 6. Reproduce / next steps
 
 ```bash
@@ -329,6 +331,6 @@ Next steps:
 
 1. The human writes the three texts in §4.
 2. `scripts/build_dataset.py` turns `dataset_src/` into the 15 files and the manifest. Use the anchors given in §2.
-3. Optionally add ~50 Webis-CPC-11 passage pairs (CC BY 4.0, 19.5 MB) to calibration.
+3. Do not add Webis-CPC-11 to calibration: it is now independent test data.
 4. Decide the online-search policy for the graded run (see §5).
 5. Generate `tests/edge_cases/` from the recipes in §3.4.

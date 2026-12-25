@@ -1314,10 +1314,10 @@
   "threshold_sweep": {
     "pairs": 731,
     "by_set": {
-      "mutations": 300,
       "stsb": 131,
+      "mrpc": 100,
       "paws": 200,
-      "mrpc": 100
+      "mutations": 300
     },
     "sweep": [
       {
@@ -2777,5 +2777,5 @@
       }
     ]
   },
-  "elapsed_s": 606.5
+  "elapsed_s": 643.9
 }

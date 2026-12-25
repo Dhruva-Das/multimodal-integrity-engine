@@ -11,5 +11,6 @@ No matching passages were found.
 ## Notes
 
 - Error: SILENT_AUDIO: audio track is silent (peak -200.0 dBFS)
+- Web not searched: external % covers the local reference library only
 
-_Engine 0.1.0 · config 91a96b0ecb44 · embedder sentence-transformers/all-MiniLM-L6-v2_
+_Engine 0.1.0 · config c653e0cf747d · embedder sentence-transformers/all-MiniLM-L6-v2_

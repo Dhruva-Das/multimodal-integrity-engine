@@ -330,11 +330,12 @@
   "skipped_files": [],
   "run": {
     "engine_version": "0.1.0",
-    "config_hash": "91a96b0ecb44",
+    "config_hash": "c653e0cf747d",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "documents": 15,
-    "elapsed_s": 97.2,
+    "elapsed_s": 96.1,
     "template_files": [],
     "reference_docs": 47,
     "web": null

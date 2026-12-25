@@ -85,10 +85,10 @@ def assess_ai(doc: Document, cfg: AIConfig) -> AIAssessment:
     if band is AIBand.INSUFFICIENT_TEXT:
         note = f"{tokens} tokens is too short for a reliable verdict; score shown for reference"
     elif zs_prob is not None and abs(raw - zs_prob) > cfg.disagreement:
-        band = AIBand.INCONCLUSIVE
+        # the combined score already weighs both signals, so this informs but doesn't overrule
         note = (
             f"the classifier ({raw:.2f}) and the zero-shot test ({zs_prob:.2f}) disagree, "
-            "so no verdict is given"
+            "so read this score with extra care"
         )
     model = cfg.classifier + (f" + {cfg.zero_shot_model} (zero-shot)" if crit is not None else "")
     return AIAssessment(

@@ -58,7 +58,7 @@
     }
   ],
   "external_matches": [],
-  "explanations": "16.2% of this document's assessable text (70 of 431 words) matches other sources (peer 16.2%, external 0.0%). Main sources: pitch_01.mp4 (70 words). Largest overlap: p.2 ¶3 l.20–25 matches 00:00:00 - 00:00:32 in pitch_01.mp4 (copied word for word). 27.8% of the text was excluded as template. AI-generation likelihood 20% (inconclusive); advisory only. Verdict MEDIUM: overall match 16.2% >= 10%; 70-word matched passage >= 40.",
+  "explanations": "16.2% of this document's assessable text (70 of 431 words) matches other sources (peer 16.2%, external 0.0%). Main sources: pitch_01.mp4 (70 words). Largest overlap: p.2 ¶3 l.20–25 matches 00:00:00 - 00:00:32 in pitch_01.mp4 (copied word for word). 27.8% of the text was excluded as template. AI-generation likelihood 20% (low); advisory only. Verdict MEDIUM: overall match 16.2% >= 10%; 70-word matched passage >= 40.",
   "status": "ok",
   "file_type": "pdf",
   "overall_match_percentage": 16.2,
@@ -83,13 +83,13 @@
     }
   ],
   "ai_assessment": {
-    "band": "INCONCLUSIVE",
+    "band": "LOW",
     "tokens_scored": 555,
     "classifier_score": 0.001,
     "zero_shot_criterion": 0.298,
     "zero_shot_prob": 0.536,
     "model": "tabularisai/ai-text-detection + Qwen/Qwen2.5-0.5B (zero-shot)",
-    "note": "the classifier (0.00) and the zero-shot test (0.54) disagree, so no verdict is given",
+    "note": "the classifier (0.00) and the zero-shot test (0.54) disagree, so read this score with extra care",
     "caveats": [
       "AI detectors misclassify some human writing, especially non-native English and formulaic business prose.",
       "Text from the newest models, or text run through paraphrasing tools, is often missed.",
@@ -108,9 +108,10 @@
   },
   "manifest": {
     "engine_version": "0.1.0",
-    "config_hash": "5461ea6fdad9",
+    "config_hash": "1c39f8f1eb3f",
     "embedder": "sentence-transformers/all-MiniLM-L6-v2",
     "ai_model": "tabularisai/ai-text-detection",
+    "web_search": "off",
     "file_sha256": "33b677d3e0e0ac407c12f152ad27c8e6c660ad023bc6940f25f41af60e06d8cb",
     "extractor": "pdfminer.six+pypdfium2"
   }
